@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-29",
+  "hour": "04",
+  "updatedAt": "2026-11-29T04:15:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "內塔尼亞胡提出輪任總理方案　願讓主要對手艾森科特先行出任",
+          "summary": "以色列看守政府總理內塔尼亞胡星期六在社交媒體提出聯合政府方案，稱面對「存在性危險」，願打破由最大政黨出任總理的慣例，同意由獲總統授權組閣的主要對手、中間派領袖艾森科特先出任總理，自己先擔任交替總理；艾森科特回應，若利庫德黨有誠意，邀請內塔尼亞胡及其團隊當晚展開加緊談判，並稱會在24小時內檢驗對方是否認真，利庫德則表示兩人將於星期日會面；前總理拉皮德等批評此議是拖延手法。",
+          "time_hkt": "2026-11-29T00:21:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first"
+            },
+            {
+              "name": "金融時報",
+              "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "英國就業及退休保障部確認退休金及福利系統遭網絡攻擊　付款將如常發放",
+          "summary": "英國就業及退休保障部星期六確認，早前導致網上退休金及福利服務下線的事件屬網絡攻擊而非意外，該部大臣表示有人試圖未經授權進入部門系統，當局已把面向公眾的服務下線以保護市民個人資料，目前沒有證據顯示個人資料外洩，並強調常規福利及退休金付款會如常發放，部分申領人反映的延誤據報與事件無關；服務何時恢復仍未有時間表，當局表明在確認系統安全前不會重新上線，國家網絡安全中心等正協助調查。",
+          "time_hkt": "2026-11-29T00:25:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
+            },
+            {
+              "name": "金融時報",
+              "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4"
+            },
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/business/uk-pensions-department-says-cyberattack-hit-services-payments-unaffected-6589671"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
