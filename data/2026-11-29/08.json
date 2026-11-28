@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "hour": "08",
+  "updatedAt": "2026-11-29T08:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "東涌綫頭班車起恢復正常服務　延綫第三次道岔安裝工序順利完成",
+          "summary": "港鐵表示，東涌綫延綫第三次道岔（波口）安裝工序已順利完成，工程人員亦已完成詳細檢查及測試，東涌綫今日由頭班車起全綫恢復正常服務；為配合該項工程，東涌綫來往東涌站及欣澳站的列車服務昨晚提早於約11時完結。香港電台、無綫新聞、商業電台及東網等均有報道。",
+          "time_hkt": "2026-11-29T05:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879628-20261129.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1208982-%E6%B8%AF%E9%90%B5%E6%9D%B1%E6%B6%8C%E7%B6%AB%E4%BE%86%E5%BE%80%E6%9D%B1%E6%B6%8C%E7%AB%99%E5%88%97%E8%BB%8A%E6%9C%8D%E5%8B%99%E6%81%A2%E5%BE%A9%E6%AD%A3%E5%B8%B8%E6%9C%8D%E5%8B%99"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2661847"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261129/bkn-20261129051142850-1129_00822_001.html"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "特朗普家族支持的WLFI代幣急跌逾五成　World Liberty歸咎幣安自動平倉",
+          "summary": "特朗普及其家族支持的加密貨幣公司World Liberty Financial的管治代幣WLFI星期六急跌逾50%，一度低見約0.016美元；該公司指幣安自動結算及平倉相關永續合約引發跌勢，幣安則表示知悉有關報道，並正檢視市場活動及執行數據。CNBC、華盛頓郵報及CoinDesk等均有報道。",
+          "time_hkt": "2026-11-29T05:25:00+08:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+            },
+            {
+              "name": "華盛頓郵報",
+              "url": "https://www.washingtonpost.com/business/2026/11/28/trump-backed-crypto-token-plunges-by-more-than-50-percent-overnight/"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "華盛頓郵報：伊朗曾利用馬斯克旗下星鏈支援對美軍的攻擊",
+          "summary": "《華盛頓郵報》星期六引述知情人士報道，今年3月初美以對伊朗展開打擊後，伊朗曾利用太空探索科技公司的星鏈衛星互聯網作指揮控制，並用於監督攻擊無人機行動；報道指行政總裁馬斯克得悉兩宗未經授權使用後感到震怒，公司其後收緊經轉售商購買的審查，五角大樓發言人則表示不掌握相關報告，亦未有就伊朗有否使用星鏈置評。報道並未證實3月1日造成6名美軍死亡的科威特舒艾巴港無人機襲擊是否用上星鏈。華盛頓郵報、CNBC及TechCrunch等均有報道。",
+          "time_hkt": "2026-11-29T06:28:00+08:00",
+          "sources": [
+            {
+              "name": "華盛頓郵報",
+              "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
