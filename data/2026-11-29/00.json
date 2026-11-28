@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29",
+  "hour": "00",
+  "updatedAt": "2026-11-29T00:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "食環署指小販管理主任職系人員涉假借工會會務騙取暫離崗位　已報警",
+          "summary": "食物環境衞生署星期六表示，有小販管理主任職系人員涉嫌假借參與工會會務，以欺詐手段騙取部門批准暫離工作崗位，署方因事件可能涉及刑事罪行已報警，並在不影響警方調查的前提下展開紀律調查，亦會檢視相關申請及管理安排；南華早報指，有本地電視節目播出相關人員涉嫌在當值時間購物及到健身室的片段後，署方採取上述行動。香港電台、香港01、無綫新聞及南華早報等均有報道。",
+          "time_hkt": "2026-11-28T20:08:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879613-20261128.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416025/%E9%A3%9F%E7%92%B0%E7%BD%B2%E5%B0%8F%E8%B2%A9%E7%AE%A1%E7%90%86%E4%B8%BB%E4%BB%BB%E6%B6%89%E5%80%9F%E5%B7%A5%E6%9C%83%E6%9C%83%E5%8B%99%E9%A8%99%E5%8F%96%E6%9A%AB%E9%9B%A2%E5%B7%A5%E4%BD%9C%E5%B4%97%E4%BD%8D-%E7%BD%B2%E6%96%B9%E5%B7%B2%E5%A0%B1%E8%AD%A6"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1208964-%E9%A3%9F%E7%92%B0%E7%BD%B2%E6%8C%87%E6%9C%89%E8%81%B7%E5%93%A1%E6%B6%89%E5%81%87%E5%80%9F%E5%8F%83%E8%88%87%E5%B7%A5%E6%9C%83%E6%9C%83%E5%8B%99%E9%A8%99%E5%8F%96%E6%9A%AB%E9%9B%A2%E5%B4%97%E4%BD%8D%E5%B7%B2%E7%B6%93%E5%A0%B1%E8%AD%A6"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3376151/hong-kong-hygiene-authorities-report-staff-police-over-alleged-leave-abuse"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "台灣「九合一」開票完成　民進黨縣市長增至10席創十年最佳　國民黨11席",
+          "summary": "台灣「九合一」地方選舉星期六深夜完成開票，民進黨取得10席縣市長、較上屆5席接近倍增，屬十年來最佳表現；國民黨獲11席，無黨籍高虹安當選新竹市長。國民黨守住台北、新北及桃園，尋求連任的蔣萬安當選台北市長；民進黨則攻下執政八年的台中（何欣純擊敗江啟臣），並拿下宜蘭及新竹縣等地，雲林縣劉建國僅以173票之差當選。衛報、南華早報、香港01及美聯社等均有報道。",
+          "time_hkt": "2026-11-28T23:21:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/china/politics/article/3376143/taiwan-elections-kmts-johnny-chiang-loses-key-taichung-race-possible-2028-blow"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60416041/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89-%E5%8F%B0%E4%B8%AD%E6%84%8F%E5%A4%96%E8%97%8D%E5%A4%A9%E8%AE%8A%E7%B6%A0%E5%9C%B0-%E6%B1%9F%E5%95%9F%E8%87%A3%E8%88%87%E7%9B%A7%E7%A7%80%E7%87%95%E4%B8%89%E5%BA%A6%E9%9E%A0%E8%BA%AC%E8%87%B4%E6%AD%89"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "緬甸軍方空襲婚禮場地　目擊者稱約20人死亡包括兒童",
+          "summary": "目擊者及救援組織表示，緬甸軍方星期六在撣邦與克倫尼邦交界地區，向一處為兩名流離失所者籌備婚禮的場地發動空襲，約20至21人死亡（其中包括5名兒童）、逾40人受傷，並指救援人員抵達後再有第二枚炸彈落下；同日西部若開邦另有空襲據報造成約9人死亡，媒體未能向緬甸軍方取得評論。南華早報、亞洲新聞台及法新社等均有報道。",
+          "time_hkt": "2026-11-28T21:07:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses"
+            },
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/asia/myanmar-airstrike-3-days-scores-dead-6589506"
+            },
+            {
+              "name": "法新社",
+              "url": "https://www.afp.com/en/three-myanmar-airstrikes-3-days-leave-scores-dead"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
