@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-29",
+  "hour": "20",
+  "updatedAt": "2026-11-29T20:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "青衣油庫附近鐵皮貨倉三級火　消防調派19車為油庫降溫　下午7時09分火勢被包圍",
+          "summary": "青衣南青南街與青衣路交界一間物流公司鐵皮倉今日下午5時36分起火，並於下午5時53分升為三級；為防止火勢蔓延至附近油庫，消防處特別調派19輛消防車為油庫射水降溫，並啟動油庫水簾系統及水炮，火勢於下午7時09分被包圍，暫未接獲受傷報告，期間約10人自行疏散，現場曾傳出爆炸聲。政府新聞公報、香港電台、無綫新聞、香港01及南華早報等均有報道。",
+          "time_hkt": "2026-11-29T18:04:29+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900570.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879671-20261129.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1209052-%E9%9D%92%E8%A1%A3%E4%B8%89%E7%B4%9A%E7%81%AB%E6%B2%B9%E5%BA%AB%E6%97%81%E9%90%B5%E7%9A%AE%E5%80%89%E5%A4%A7%E9%87%8F%E6%BF%83%E7%85%99%E5%B8%83%E6%BB%BF%E4%B8%8A%E7%A9%BA%E6%9A%AB%E6%9C%AA%E6%9C%89%E4%BA%BA%E5%8F%97%E5%82%B7"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416220/%E9%9D%92%E8%A1%A3%E4%B8%89%E7%B4%9A%E7%81%AB-%E6%9C%89%E7%89%87-%E9%9D%92%E8%A1%A3%E6%B2%B9%E5%BA%AB%E9%99%84%E8%BF%91%E7%89%A9%E6%B5%81%E5%85%AC%E5%8F%B8%E9%90%B5%E7%9A%AE%E5%80%89%E9%99%B7%E7%81%AB%E6%B5%B7-%E9%BB%91%E7%85%99%E6%B2%96%E5%A4%A9"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3376187/large-fire-breaks-out-warehouse-hong-kongs-tsing-yi"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202611/29/AP6b0c0484e4b028ec019613b3.html"
+            },
+            {
+              "name": "星島日報",
+              "url": "https://www.stheadline.com/breaking-news/3642382/"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261129/bkn-20261129175057611-1129_00822_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "國際刑警組織第94屆全體大會明起一連四日在港舉行　約160個成員包括66名警隊首長出席",
+          "summary": "國際刑警組織第94屆全體大會將於明日（11月30日）至12月3日在灣仔會展舉行，為該大會首次在香港舉辦；發言人表示目前約有160個成員派代表、約740人與會，包括來自各地的66名警隊首長。香港警務處今日發布預熱短片，處長周一鳴率團視察會展，國際刑警組織主席及秘書長亦到場巡視，秘書長形容今次將是歷來最出色的全體大會之一。香港電台、香港01及無綫新聞均有報道。",
+          "time_hkt": "2026-11-29T18:44:01+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879670-20261129.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416226/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83%E6%98%8E%E8%88%89%E8%A1%8C-%E8%AD%A6%E7%99%BC%E7%9F%AD%E7%89%87%E7%A8%B1%E6%95%B4%E8%A3%9D%E5%BE%85%E7%99%BC-%E9%AB%98%E5%B1%A4%E8%AE%9A%E6%AD%B7%E4%BE%86%E6%9C%80%E5%87%BA%E8%89%B2%E4%B9%8B%E4%B8%80"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1209048-%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83%E6%98%8E%E8%B5%B7%E6%9C%83%E5%B1%95%E8%88%89%E8%A1%8C%E5%91%A8%E4%B8%80%E9%B3%B4%E5%88%B0%E5%A0%B4%E8%A6%96%E5%AF%9F%E5%AE%89%E6%8E%92"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "澤連斯基稱願沿接觸線停火但不承認領土被吞併　並就襲擊班加西俄艦強調尊重利比亞主權",
+          "summary": "烏克蘭總統澤連斯基周日接受半島電視台訪問時表示，基輔願意沿「接觸線」暫停戰事並轉入外交，但不會承認俄羅斯吞併烏克蘭領土；他就近日烏軍在利比亞班加西港口襲擊俄艦的爭議，強調烏克蘭尊重利比亞主權、並沒有以當地人民或港口為目標，又指運送武器的俄艦屬合法目標，但不希望當地局勢升級。半島電視台等有報道。",
+          "time_hkt": "2026-11-29T16:30:03+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
+            },
+            {
+              "name": "LIGA.net",
+              "url": "https://news.liga.net/en/war/news/zelenskyy-ukraine-does-not-want-an-escalation-in-libya-and-is-prepared-to-agree-to-a-ceasefire-with-russia-under-certain-conditions"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "路透社：OPEC+料於周日會議維持2027年第一季石油產量目標不變",
+          "summary": "據路透社引述知情人士，OPEC+預計在周日舉行的會議上，決定維持2027年首三個月的石油產量目標不變；報道指聯盟已於周五原則上達成共識，背景包括伊朗戰爭對海灣出口的擾動，以及伊拉克等成員對產能評估的爭議。路透社及彭博等均有報道。",
+          "time_hkt": "2026-11-29T17:11:31+08:00",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.brecorder.com/news/40451250/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+            },
+            {
+              "name": "The Edge Malaysia",
+              "url": "https://theedgemalaysia.com/node/827791"
+            },
+            {
+              "name": "彭博",
+              "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
