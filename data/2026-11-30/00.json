@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-30",
+  "hour": "00",
+  "updatedAt": "2026-11-30T00:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "筲箕灣滙豐櫃員機疑被安裝讀卡晶片及微型攝影機　警方拆走調查",
+          "summary": "筲箕灣道306至310號滙豐銀行一部自動櫃員機今日早上約9時半發出異常活動警報，職員下午檢查後發現機內多了一個額外讀卡晶片，鍵盤上方亦有微型攝影機；警方下午約1時半接報後拆走裝置，案件列「有犯罪或不誠實意圖而取用電腦」，交由東區警區重案組跟進。無綫新聞、南華早報、香港01及香港電台均有報道。",
+          "time_hkt": "2026-11-29T20:17:00+08:00",
+          "sources": [
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1209053-%E7%AD%B2%E7%AE%95%E7%81%A3%E6%BB%99%E8%B1%90%E6%AB%83%E5%93%A1%E6%A9%9F%E7%96%91%E8%A2%AB%E5%AE%89%E8%A3%9D%E8%AE%80%E5%8D%A1%E5%99%A8%E7%AD%89%E8%A3%9D%E7%BD%AE%E6%9C%89%E5%B8%82%E6%B0%91%E6%8C%87%E6%9C%83%E5%8A%A0%E5%BC%B7%E6%8F%90%E9%98%B2"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376195/police-remove-suspected-card-skimming-device-mini-camera-hsbc-atm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416241/%E7%AD%B2%E7%AE%95%E7%81%A3%E6%BB%99%E8%B1%90%E6%8F%90%E6%AC%BE%E6%A9%9F%E5%8F%AF%E7%96%91%E8%A3%9D%E7%BD%AE-%E6%B6%88%E6%81%AF-%E7%99%BC%E7%8F%BE%E9%A1%8D%E5%A4%96%E8%AE%80%E5%8D%A1%E6%99%B6%E7%89%87%E5%8F%8A%E5%BE%AE%E5%9E%8B%E6%94%9D%E5%BD%B1%E6%A9%9F"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879685-20261129.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "羅湖懲教所39歲女在囚人士襲擊懲教人員　雙方送院　事件交警方調查",
+          "summary": "懲教署表示，今日下午12時55分，羅湖懲教所一名39歲女在囚人士在囚室外突然情緒失控，襲擊一名懲教人員；被襲職員頭部、頸部及手部受傷，施襲者無表面傷痕，兩人經院所醫院治理後均被送往公立醫院，事件已轉交警方調查，該名在囚人士今年因販運危險藥物罪被判入獄。政府新聞公報、香港01及香港電台均有報道。",
+          "time_hkt": "2026-11-29T20:15:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900578.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416253/%E7%BE%85%E6%B9%96%E6%87%B2%E6%95%99%E6%89%8039%E6%AD%B2%E5%9C%A8%E5%9B%9A%E5%A5%B3%E7%AA%81%E6%96%BD%E8%A5%B2-%E6%87%B2%E6%95%99%E5%93%A1%E5%A4%9A%E8%99%95%E5%8F%97%E5%82%B7-%E9%9B%99%E9%9B%99%E9%80%81%E9%99%A2"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879680-20261129.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "東風著陸場準備就緒　將於近日迎接黎家盈等3名航天員乘神舟二十三號返回",
+          "summary": "酒泉衛星發射中心表示，東風著陸場各項準備工作已經就緒，將於近日迎接張志遠、黎家盈及巴基斯坦航天員阿里乘神舟二十三號返回，這將是該著陸場首次迎回外籍航天員；因搜救主要在暗夜低溫下展開，現場將採用「空地結合、一體照明」方案，飛船則採3圈快速返回，整個返回著陸過程約50分鐘。香港電台、無綫新聞及信報均有報道。",
+          "time_hkt": "2026-11-29T20:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879676-20261129.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1209059-%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F%E6%9D%B1%E9%A2%A8%E8%91%97%E9%99%B8%E5%A0%B4%E5%81%9A%E5%A5%BD%E4%BF%9D%E6%9A%96%E7%85%A7%E6%98%8E%E4%BF%9D%E8%AD%89%E6%9A%97%E5%A4%9C%E7%92%B0%E5%A2%83%E4%B8%8B%E9%80%A3%E8%B2%AB%E4%BD%9C%E6%A5%AD"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4577082/%E7%A5%9E23%E8%BF%94%E5%9B%9E%E4%B8%A8%E6%9D%B1%E9%A2%A8%E7%9D%80%E9%99%B8%E5%A0%B4%E8%BF%91%E6%97%A5%E5%B0%87%E8%BF%8E%E6%8E%A5%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%AD%89%E4%B8%89%E8%88%AA%E5%A4%A9%E5%93%A1"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "剛果民主共和國埃博拉疫情死亡人數逾6000　為該國歷來最嚴重爆發",
+          "summary": "據路透社引述剛果民主共和國政府周六公布的數據，該國埃博拉疫情死亡人數已達6025人、確診感染12254宗，遍及八個省份，屬該國第17次、亦是歷來最嚴重的爆發，全球僅次於2014至2016年西非疫情；此次由尚未有核准疫苗或療法的本迪布焦病毒株引起，病死率約49%，非洲疾控中心較早前指逾六成死亡發生在治療中心以外。半島電視台及海峽時報等均有報道。",
+          "time_hkt": "2026-11-29T20:25:57+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+            },
+            {
+              "name": "海峽時報",
+              "url": "https://www.straitstimes.com/world/ebola-deaths-in-congo-exceed-6000-government-data-show"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "巴基斯坦派兵前往沙特阿拉伯　協助防禦胡塞武裝襲擊",
+          "summary": "巴基斯坦軍方周日發表聲明，指已派遣部隊前往沙特阿拉伯，在現有防務合作安排下於沙特境內執行任務，以加強該國在胡塞武裝持續襲擊下的防禦能力；半島電視台引述駐伊斯蘭堡記者指，部隊約有100名來自拉合爾軍團的士兵，周六已舉行送行儀式，國防部長及沙特駐巴基斯坦大使出席。紐約時報、美聯社及半島電視台均有報道。",
+          "time_hkt": "2026-11-29T20:02:03+08:00",
+          "sources": [
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "富衛香港網上平台現未經授權活動　私隱署：初步或影響約4300人",
+          "summary": "富衛香港表示，於11月24日偵測到部分網上平台功能出現未經授權活動、涉及若干個人資料，已關閉或隔離受影響功能並展開數碼鑑證調查，業務及保單服務維持正常；私隱專員公署指25日接獲通報，初步資料顯示事故可能影響約4300人，包括約1600名客戶及約2700名保險代理，或涉及客戶姓名、出生日期或銀行戶口號碼，以及代理的身份證號碼及地址，公署已展開循規審查。香港01、香港電台、香港文匯報及信報均有報道。",
+          "time_hkt": "2026-11-29T20:41:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416249/%E5%AF%8C%E8%A1%9B%E9%A6%99%E6%B8%AF%E7%B6%B2%E4%B8%8A%E5%B9%B3%E5%8F%B0%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E5%BD%B1%E9%9F%BF4300%E4%BA%BA-%E6%B6%89%E9%83%A8%E5%88%86%E4%BF%9D%E9%9A%AA%E4%BB%A3%E7%90%86%E8%BA%AB%E4%BB%BD%E8%AD%89%E8%99%9F%E7%A2%BC"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879681-20261129.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202611/29/AP6b0c2f02e4b028ec01961840.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4577088/%E5%AF%8C%E8%A1%9B%E9%A6%99%E6%B8%AF%E7%B6%B2%E4%B8%8A%E5%B9%B3%E5%8F%B0%E5%87%BA%E7%8F%BE%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%B4%BB%E5%8B%95+%E5%B7%B2%E9%97%9C%E9%96%89%E5%8F%97%E5%BD%B1%E9%9F%BF%E5%8A%9F%E8%83%BD"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
