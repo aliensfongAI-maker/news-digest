@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-29",
+  "hour": "16",
+  "updatedAt": "2026-11-29T16:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "李家超主持勳銜頒授典禮翌日　129人獲頒行政長官公共服務獎狀",
+          "summary": "行政長官李家超今日在禮賓府宴會廳舉行2026年度勳銜頒授典禮第二日，向出席的129人頒授行政長官公共服務獎狀，當中包括參與十五運會及殘特奧會、以及啟德體育園開幕籌備工作的人士，例如前任體育專員蔡健斌及警務處刑事及保安處處長陳東等。政府新聞公報、香港電台及香港文匯報等均有報道。",
+          "time_hkt": "2026-11-29T12:27:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112700336.htm"
+            },
+            {
+              "name": "香港政府新聞網",
+              "url": "https://www.news.gov.hk/chi/2026/11/20261129/20261129_123234_097.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879651-20261129.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202611/29/AP6b0bc2f1e4b028ec01960c7c.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "盧寵茂：社區藥物名冊下月底推出　慢病共治計劃研究擴展至前列腺癌篩查",
+          "summary": "醫務衞生局局長盧寵茂表示，社區藥物名冊將於下月底推出，涵蓋151項藥物並新增38項，擴及泌尿科、眼科和皮膚科等，當局目標約三年後增至逾200項；他又指慢病共治計劃正研究由「三高」及多種癌症篩查進一步擴展至前列腺癌篩查，因為前列腺問題在長者健康評估中越趨常見。無綫新聞及香港電台均有報道。",
+          "time_hkt": "2026-11-29T13:08:00+08:00",
+          "sources": [
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1209010-%E8%AC%9B%E6%B8%85%E8%AC%9B%E6%A5%9A%E7%9B%A7%E5%AF%B5%E8%8C%82%E7%A4%BE%E5%8D%80%E8%97%A5%E7%89%A9%E5%90%8D%E5%86%8A%E5%B0%87%E5%8A%A0%E6%96%B0%E8%97%A5%E9%81%B8%E6%93%87%E7%A0%94%E6%85%A2%E7%97%85%E5%85%B1%E6%B2%BB%E6%93%B4%E8%87%B3%E5%89%8D%E5%88%97%E8%85%BA%E7%99%8C%E7%AF%A9%E6%9F%A5"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879652-20261129.htm"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "菲律賓海巡指中國科考船「探索二號」在北部專屬經濟區進行非法調查",
+          "summary": "菲律賓海岸警衛隊今日表示，中國科學院深海科考船「探索二號」在未經授權下於伊羅戈北省附近的菲律賓專屬經濟區作業，周六已派出飛機在布爾戈斯鎮西北約49海里處多次以無線電喝阻但未獲回應，並已派出船隻跟進；菲外交部確認未接獲該船的海洋科研申請。亞洲新聞台、民視新聞及GMA等均有報道。",
+          "time_hkt": "2026-11-29T13:18:00+08:00",
+          "sources": [
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/east-asia/philippines-challenges-chinese-vessel-over-illegal-survey-northern-province-6590451"
+            },
+            {
+              "name": "民視新聞",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026B29W0238"
+            },
+            {
+              "name": "GMA",
+              "url": "https://www.gmanetwork.com/news/topstories/nation/1011109/chinese-research-ship-spotted-anew-inside-ph-waters-off-ilocos-norte/story/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "西班牙舉行提前大選　民調顯示保守人民黨料勝出、或需極右翼Vox組閣",
+          "summary": "西班牙今日舉行提前國會選舉，投票站於當地上午9時開放，社會黨首相桑切斯尋求連任，但多數民調預料保守派人民黨勝出，並可能需與極右翼Vox合作才能組建政府，這將是佛朗哥獨裁結束近50年來極右翼首次有機會進入中央政府。半島電視台、金融時報及紐約時報均有報道。",
+          "time_hkt": "2026-11-29T12:50:30+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century"
+            },
+            {
+              "name": "金融時報",
+              "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "瑞士就放寬軍火出口限制舉行公投　考驗傳統中立政策",
+          "summary": "瑞士今日就修訂《戰爭物資法》舉行公民投票，政府及國會支持的修訂容許向包括歐盟成員國、英國、美國、澳洲及日本等36個指定夥伴國在涉及武裝衝突時出口軍事裝備，並放寬第三方再出口須先獲瑞士批准的規定，左翼政黨及人道組織則擔心會削弱中立並增加瑞士武器流入衝突的風險。半島電視台及海峽時報等均有報道。",
+          "time_hkt": "2026-11-29T13:44:12+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+            },
+            {
+              "name": "海峽時報",
+              "url": "https://www.straitstimes.com/world/europe/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "幣安宣布12月1日起提供逾千隻港股及ETF交易　可以USDC直接買入",
+          "summary": "幣安聯席行政總裁何一周日在曼谷一場會議宣布，由12月1日起將於平台提供逾1000隻香港上市股票及交易所買賣基金，合資格用戶可以穩定幣USDC直接買入，作為該公司把加密貨幣交易所擴展至傳統金融的一步；有報道指有關服務並不向香港公眾開放，實際可否使用視乎用戶所在司法管轄區。彭博及Business Standard、The Defiant等均有報道。",
+          "time_hkt": "2026-11-29T12:10:17+08:00",
+          "sources": [
+            {
+              "name": "彭博",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/cryptocurrency/binance-to-offer-trading-in-over-1-000-hong-kong-stocks-etfs-from-dec-1-126112900153_1.html"
+            },
+            {
+              "name": "The Defiant",
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "保誠客戶服務平台資料外洩　部分客戶身份證及保單號碼等被未經授權查閱",
+          "summary": "保誠保險表示於本月26日發現客戶服務平台出現資訊安全事件，部分客戶的身份證、聯絡資料及保單號碼在未經授權下被查閱，公司正陸續通知受影響客戶並已通報主管機構，指目前未有證據顯示資料被不當使用，亦不涉及完整信用卡資料，平台服務不受影響。無綫新聞、香港01、香港電台及商業電台等均有報道。",
+          "time_hkt": "2026-11-29T14:09:00+08:00",
+          "sources": [
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1209021-%E4%BF%9D%E8%AA%A0%E5%AE%A2%E6%88%B6%E6%9C%8D%E5%8B%99%E5%B9%B3%E5%8F%B0%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%B6%89%E5%AE%A2%E6%88%B6%E8%BA%AB%E4%BB%BD%E8%AD%89%E5%8F%8A%E4%BF%9D%E5%96%AE%E8%99%9F%E7%A2%BC%E7%AD%89%E8%A2%AB%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416168/%E4%BF%9D%E8%AA%A0%E5%AE%A2%E6%88%B6%E6%9C%8D%E5%8B%99%E5%B9%B3%E5%8F%B0%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E6%B6%89%E8%BA%AB%E4%BB%BD%E8%AD%89%E5%8F%8A%E4%BF%9D%E5%96%AE%E8%99%9F%E7%A2%BC%E7%AD%89%E8%A2%AB%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879653-20261129.htm"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2661873"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202611/29/AP6b0bd3d8e4b028ec01960e57.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
