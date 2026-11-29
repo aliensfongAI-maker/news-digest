@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-30",
+  "hour": "04",
+  "updatedAt": "2026-11-30T04:15:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "內塔尼亞胡與艾森科特會談後據報因重大分歧結束　艾森科特淡化組成團結政府前景",
+          "summary": "以色列看守總理內塔尼亞胡與獲授權組閣的正直黨領袖艾森科特，周日在特拉維夫舉行約兩小時會談，聯合聲明稱會談務實、雙方正努力彌合重大分歧；但第12頻道報道雙方未安排進一步談判，艾森科特向內塔尼亞胡表明他忠於聯盟伙伴，歡迎利庫德集團在新政府組建後加入，紐約時報、南華早報、美國CNBC、英國廣播公司及香港電台均有報道。",
+          "time_hkt": "2026-11-30T00:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879688-20261130.htm"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/28/netanyahu-eisenkot-israel.html"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.com/news/articles/c862pnqlx73wo"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "希臘克里特島周末接獲大批難民及移民　官員稱屬今年最嚴峻情況",
+          "summary": "希臘海岸護衛隊表示，周六在克里特島及加夫多斯島附近救起逾1000人，另有約700人自行抵岸；英國廣播公司引述官員指周五以來約2000名移民乘小艇由北非抵達，移民及庇護部長普萊夫里斯稱是今年最困難的一次湧入。加夫多斯有一艘船觸礁造成2人死亡、4人受傷，目前島上約2500人，部分人因臨時收容設施爆滿仍須在戶外留宿，並面臨暴雨強風。半島電視台及英國廣播公司均有報道。",
+          "time_hkt": "2026-11-30T01:35:01+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "俄烏互相反擊無人機　俄方稱一夜攔截逾千架　烏克蘭稱打擊俄軍倉庫及氮肥廠",
+          "summary": "美聯社報道，俄羅斯國防部稱周日夜間在19個地區及佔控的克里米亞攔截1017架烏克蘭無人機，連續第二晚超過1000架，襲擊造成至少6人死亡；福克斯新聞指烏克蘭當局稱俄軍襲擊造成多人受傷，包括札波羅熱市中心遇襲。香港電台引述烏克蘭總參謀部稱打擊頓涅茨克及盧甘斯克地區俄軍後勤倉庫，並在布良斯克州擊中3輛運油車；國防部情報總局則稱對薩馬拉州古比雪夫氮肥廠發動長程無人機襲擊並引發爆炸大火。",
+          "time_hkt": "2026-11-30T00:02:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea"
+            },
+            {
+              "name": "福克斯新聞",
+              "url": "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879690-20261130.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "瑞士公投以54.3%通過放寬軍火出口限制　總統指投票率48%",
+          "summary": "瑞士選民周日公投以54.3%贊成、投票率48%，通過修訂《戰爭物資法》，放寬軍火出口及轉口限制；總統帕梅林在伯爾尼表示政府對結果感到高興。修例後當局可向包括歐洲國家以及美國、日本、加拿大、澳洲等在內的36個西方伙伴國出口武器，即使對方處於武裝衝突，購買國轉口瑞士製軍備亦無須再事先取得伯爾尼批准。美聯社、南華早報及德國之聲均有報道。",
+          "time_hkt": "2026-11-30T00:01:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/switzerland-referendum-weapons-exports-b8922fa3c149e88220398332bcce50e0"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules"
+            },
+            {
+              "name": "德國之聲",
+              "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "沙特主導聯軍稱攔截並摧毀胡塞武裝向沙特發射的3枚彈道導彈",
+          "summary": "沙特阿拉伯主導的多國聯軍發言人馬利基表示，聯軍攔截並摧毀胡塞武裝向沙特發射的3枚彈道導彈，包括兩枚飛向東部省及一枚飛向首都利雅得，攔截產生的碎片未有造成人員受傷；聯軍並稱摧毀也門北部薩達省一處彈道導彈發射裝置。香港電台有報道，阿拉伯電視台英文網亦有相關報道。",
+          "time_hkt": "2026-11-30T00:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879689-20261130.htm"
+            },
+            {
+              "name": "阿拉伯電視台",
+              "url": "https://english.alarabiya.net/News/saudi-arabia/2026/11/29/saudiled-coalition-intercepts-ballistic-missile-launched-by-houthis-toward-riyadh"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "SpaceX否認伊朗利用星鏈攻擊美軍報道　要求《華盛頓郵報》撤回並道歉",
+          "summary": "SpaceX周日發表聲明，否認《華盛頓郵報》有關伊朗軍隊利用星鏈衛星互聯網攻擊美軍的報道，稱內部及五角大樓均無證據顯示有此事，指報道「明顯失實」，並要求該報撤回報道及道歉。南華早報、美國CNBC、亞洲新聞台、TechCrunch及香港01均有報道。",
+          "time_hkt": "2026-11-30T02:18:19+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+            },
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/world/sapcex-says-washington-post-reporting-iran-used-starlink-attacks-us-forces-patently-false-6591071"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60416295/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
