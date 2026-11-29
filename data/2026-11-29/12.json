@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-29",
+  "hour": "12",
+  "updatedAt": "2026-11-29T12:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "屯門工廈棚架火警料由煙頭造成　鄧炳強重申地盤禁煙　勞工處明起特別巡查",
+          "summary": "屯門利通工業大廈昨日外牆棚網起火後，保安局局長鄧炳強表示初步調查相信由煙頭造成，現場棚網合格但遇持續火源仍可燃燒，工廈消防系統操作正常；勞工及福利局局長孫玉菡稱政府將從嚴執法、從速調查，勞工處明日起針對大型棚架高火災風險場所展開特別巡查。香港電台、無綫新聞、香港文匯報及香港01等均有報道。",
+          "time_hkt": "2026-11-29T09:11:39+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879634-20261129.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1208995-%E9%84%A7%E7%82%B3%E5%BC%B7%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%88%E6%A3%9A%E6%9E%B6%E8%B5%B7%E7%81%AB%E7%96%91%E7%85%99%E9%A0%AD%E9%80%A0%E6%88%90%E9%98%BB%E7%87%83%E6%A3%9A%E7%B6%B2%E9%81%87%E6%8C%81%E7%BA%8C%E7%81%AB%E6%BA%90%E4%BB%8D%E6%9C%83%E7%87%92%E8%91%97"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202611/29/AP6b0b8712e4b028ec019605d5.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416090/%E5%B1%AF%E9%96%80%E6%A3%9A%E6%9E%B6%E7%81%AB-%E7%96%91%E7%85%99%E9%A0%AD%E7%87%83%E9%BB%9E%E9%9B%9C%E7%89%A9-%E5%AD%AB%E7%8E%89%E8%8F%A1-%E6%AD%A3%E5%BE%9E%E9%80%9F%E8%AA%BF%E6%9F%A5-%E6%98%8E%E8%B5%B7%E7%89%B9%E5%88%A5%E5%B7%A1%E6%9F%A5"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "陳美寶料6號幹線全線開通有助紓緩九龍交通　中九龍繞道九龍灣段下月6日啟用全日收費8元",
+          "summary": "運輸及物流局局長陳美寶表示，中九龍繞道（九龍灣段）下月6日早上7時啟用，標誌6號幹線全線開通，預料有助紓緩九龍交通；繞道全日劃一收費8元，當局希望連同已開通的油麻地段，令6號幹線分流作用達到兩成。香港電台及無綫新聞均有報道。",
+          "time_hkt": "2026-11-29T10:07:56+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879639-20261129.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1209002-%E9%99%B3%E7%BE%8E%E5%AF%B6%E6%8C%87%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E6%94%B6%E8%B2%BB%E5%85%AB%E5%85%83%E6%9C%89%E5%8A%A9%E7%90%86%E9%A0%86%E4%B9%9D%E9%BE%8D%E4%BA%A4%E9%80%9A"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "反圍標熱線運作逾兩周　鄧炳強指收到近150個舉報",
+          "summary": "保安局局長鄧炳強表示，因應宏福苑火災獨立委員會建議而設的反圍標熱線「182000」投入運作兩個多星期，至今收到近150個舉報，聯合特遣隊第二次行動的部分重要資料亦經熱線獲取。香港電台有報道。",
+          "time_hkt": "2026-11-29T10:16:08+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879640-20261129.htm"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "國台辦回應台灣九合一選舉　稱政治格局變化改變不了兩岸關係向前發展方向",
+          "summary": "國台辦發言人張晗就台灣「九合一」選舉結果表示，無論島內政治格局怎麼變化，都改變不了兩岸關係向前發展的方向和趨勢，中央將繼續堅持一個中國原則和「九二共識」，堅定推動兩岸關係和平發展。香港電台、無綫新聞及南華早報等均有報道。",
+          "time_hkt": "2026-11-29T09:54:38+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879638-20261129.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1208994-%E5%9C%8B%E5%8F%B0%E8%BE%A6%E5%9B%9E%E6%87%89%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89%E7%B5%90%E6%9E%9C%E6%8C%87%E6%94%BF%E6%B2%BB%E6%A0%BC%E5%B1%80%E8%AE%8A%E5%8C%96%E6%94%B9%E8%AE%8A%E4%B8%8D%E4%BA%86%E5%85%A9%E5%B2%B8%E9%97%9C%E4%BF%82%E5%90%91%E5%89%8D%E7%99%BC%E5%B1%95%E6%96%B9%E5%90%91"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "陳茂波結束英荷訪問返港　稱形勢多變下穩定可期政策更顯難得",
+          "summary": "財政司司長陳茂波結束英國及荷蘭訪問返港，在網誌表示外訪期間歐洲商界反映國際形勢越是多變，穩定和可預期的政策越顯難得，並指內地企業出海模式正在轉變，香港可發揮超級聯繫人角色、提供全方位專業支援。香港電台、財政司司長網誌及信報等均有報道。",
+          "time_hkt": "2026-11-29T10:53:48+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879643-20261129.htm"
+            },
+            {
+              "name": "財政司司長網誌",
+              "url": "https://www.fso.gov.hk/chi/blog/blog20261129.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4577039/%E9%99%B3%E8%8C%82%E6%B3%A2%3A%E5%85%A7%E5%9C%B0%E4%BC%81%E6%A5%AD%E5%87%BA%E6%B5%B7%E6%A8%A1%E5%BC%8F%E6%AD%A3%E5%9C%A8%E8%BD%89%E8%AE%8A+%E9%A6%99%E6%B8%AF%E5%8F%AF%E5%85%A8%E6%96%B9%E4%BD%8D%E6%94%AF%E6%8F%B4"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
