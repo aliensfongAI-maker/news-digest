@@ -1,0 +1,167 @@
+{
+  "date": "2026-11-30",
+  "hour": "08",
+  "updatedAt": "2026-11-30T08:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "神舟二十三號返回艙在東風著陸場成功著陸　黎家盈出艙凱旋　李家超祝賀",
+          "summary": "南華早報指香港首名航天員、載荷專家黎家盈於今日清晨5時22分，與張志遠及巴基斯坦載荷專家阿里乘神舟二十三號返回艙，在內蒙古東風著陸場著陸；黎家盈其後出艙，感謝國家給予圓夢機會，並以廣東話呼籲「一齊加油」。行政長官李家超代表特區政府祝賀任務圓滿成功，感謝國家支持香港參與航天任務。香港電台、政府新聞公報、香港01、無綫新聞、南華早報及亞洲新聞台等均有報道。",
+          "time_hkt": "2026-11-30T05:22:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879696-20261130.htm"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112900502.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416303/%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%87%B1%E6%97%8B-%E6%9D%8E%E5%AE%B6%E8%B6%85-%E7%A5%9D%E8%B3%80%E7%A5%9E%E8%88%9F%E5%BB%BF%E4%B8%89%E8%99%9F%E4%BB%BB%E5%8B%99%E5%AE%8C%E6%88%90-%E5%85%A8%E6%B8%AF%E5%B8%82%E6%B0%91%E6%8C%AF%E5%A5%AE%E8%87%AA%E8%B1%AA"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "西班牙人民黨贏得大選　首相桑切斯承認落敗　料與極右呼聲黨組閣",
+          "summary": "西班牙內政部在統計約98%選票後，預計保守派人民黨獲135席、極右翼呼聲黨（Vox）52席、執政工人社會黨115席；眾議院共350席，過半需176席，人民黨與呼聲黨合計可過半，或將令極右翼自佛朗哥時代以來首次進入中央政府。首相桑切斯已致電人民黨領袖費霍承認落敗並祝賀。香港電台、亞洲新聞台、金融時報、華爾街日報、紐約時報、美國CNBC及無綫新聞等均有報道。",
+          "time_hkt": "2026-11-30T06:31:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879702-20261130.htm"
+            },
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391"
+            },
+            {
+              "name": "金融時報",
+              "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d"
+            },
+            {
+              "name": "華爾街日報",
+              "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "胡塞武裝稱襲擊沙特吉達港及天然氣與軍事目標　沙特主導聯軍稱已攔截導彈",
+          "summary": "也門胡塞武裝發言人薩里稱，武裝部隊發動5次行動，目標包括東部艾哈薩天然氣設施、利雅得國民衛隊、東部加油站、卡米斯穆謝特雷達及紅海城市吉達港口，以報復沙特在也門的空襲。英國廣播公司指沙特方面尚未確認遇襲及損毀情況；沙特主導聯軍則稱打擊胡塞控制的拉薩伊薩港等地，並攔截3枚巡航導彈。路透社、南華早報及英國廣播公司均有報道。",
+          "time_hkt": "2026-11-30T04:13:53+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "以色列內閣批准國際穩定部隊以試點方式進入加沙　稱目標仍是解除哈馬斯武裝",
+          "summary": "以色列外交部表示，內閣周日批准國際穩定部隊以初步試點方式進入加沙，以解除哈馬斯武裝，並將繼續與美國及特朗普的「和平委員會」協調；同時指在哈馬斯解除武裝、加沙全面非軍事化之前不會開始重建。美國Axios報道，有關決定是在華府施壓下作出。路透社、美國CNBC及Axios均有報道。",
+          "time_hkt": "2026-11-30T04:24:14+08:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美國United Fidelity Bank被接管　為2024年以來最大宗銀行倒閉個案",
+          "summary": "美國貨幣監理署上周五以經營狀況不穩、恐無法應付存戶提款為由，關閉總部位於印第安納州埃文斯維爾、資產約59億美元的United Fidelity Bank，並任命聯邦存款保險公司為接管人，由北卡羅來納州First-Citizens Bank承接絕大部分存款及資產。華盛頓郵報及美聯社指這是2024年以來美國最大宗銀行倒閉個案，無綫新聞亦有報道。",
+          "time_hkt": "2026-11-30T06:32:34+08:00",
+          "sources": [
+            {
+              "name": "華盛頓郵報",
+              "url": "https://www.washingtonpost.com/business/2026/11/29/regulators-close-united-fidelity-bank-largest-us-bank-failure-since-2024/"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "日銀前理事前田榮治：除非股市急挫否則12月大有機會加息　明年或達2.25厘",
+          "summary": "日本銀行前理事前田榮治（Eiji Maeda）接受路透社訪問時表示，除非股市調整大幅加深，否則日銀12月大有機會加息；他預計12月將利率由1.25厘升至1.5厘，明年政策利率或達2厘至2.25厘。亞洲新聞台及路透社均有報道。",
+          "time_hkt": "2026-11-30T06:04:03+08:00",
+          "sources": [
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "黃仁勳本周將出席美國國會聽證會　白宮淡化其個人關係所涉安全風險",
+          "summary": "《The Verge》報道，英偉達行政總裁黃仁勳將於周二閉門出席眾議院聽證會，周四出席參議院銀行委員會公開聽證會。南華早報及美聯社報道，白宮經濟顧問哈塞特周日在電視節目上淡化黃仁勳與新加坡企業MegaSpeed高管Alice Huang關係所引起的晶片安全風險，並稱即使先進晶片流入不當人手亦須加強管控；美方官員懷疑對方為中國間諜，北京予以否認。",
+          "time_hkt": "2026-11-30T04:58:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}
