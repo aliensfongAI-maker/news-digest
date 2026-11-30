@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-30",
+  "hour": "12",
+  "updatedAt": "2026-11-30T12:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "第94屆國際刑警組織全體大會今起在灣仔會展舉行　李家超：香港牽頭成立國際反詐騙平台",
+          "summary": "第94屆國際刑警組織全體大會今日起一連四日在灣仔會展舉行，行政長官李家超在開幕式表示，大會首次在港舉行是歷史性時刻，並指香港警務處牽頭成立國際反詐騙平台，瓦解跨境犯罪集團；他又提到本港總警司出任網絡罪案專家組主席，相關人工智能分析引擎已吸引近50個司法管轄區參與，並封鎖逾五萬個釣魚連結。國務委員兼公安部部長王小洪出席並提出四點主張，表示未來三年中方將繼續為發展中國家提供一萬個執法人員培訓名額。香港電台、南華早報及無綫新聞等均有報道。",
+          "time_hkt": "2026-11-30T11:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879745-20261130.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879750-20261130.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376228/cooperation-key-global-security-amid-borderless-crime-john-lee-tells-interpol-assembly"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "龍翔道七旬的哥落車察看傷者遭尾隨的士撞斃　28歲男子涉危駕被捕",
+          "summary": "清晨龍翔道東行近坪石邨發生致命車禍，一輛的士與電單車相撞後，七旬的士司機下車查看受傷鐵騎士時，遭尾隨另一輛的士撞倒，送院後不治，電單車一度起火；31歲電單車司機受傷，28歲的士司機涉嫌危險駕駛導致他人死亡被捕。無綫新聞、香港01及香港電台等均有報道。",
+          "time_hkt": "2026-11-30T08:13:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60416306/%E9%BE%8D%E7%BF%94%E9%81%93%E4%B8%83%E6%97%AC%E7%9A%84%E5%93%A5%E8%90%BD%E8%BB%8A%E5%AF%9F%E7%9C%8B%E5%82%B7%E8%80%85-%E9%81%AD%E5%B0%BE%E9%9A%A8%E7%9A%84%E5%A3%AB%E6%92%9E%E6%96%83-28%E6%AD%B2%E7%94%B7%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/sc/1209133-%E7%89%9B%E6%B1%A0%E7%81%A3%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E4%B8%8B%E8%BB%8A%E6%94%99%E6%89%B6%E5%8F%97%E5%82%B7%E9%9B%BB%E5%96%AE%E8%BB%8A%E5%8F%B8%E6%A9%9F%E6%9C%9F%E9%96%93%E9%81%AD%E5%B0%BE%E9%9A%A8%E8%BB%8A%E8%BC%9B%E6%92%9E%E6%96%83"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879710-20261130.htm"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "金正恩應習近平邀請將對中國進行國事訪問",
+          "summary": "中共中央對外聯絡部發言人宣布，應國家主席習近平邀請，朝鮮勞動黨總書記、國務委員長金正恩將對中國進行國事訪問，官方報道未交代行程時間。英國廣播公司指，若成行將是金正恩今年第二次與習近平會面，距6月習近平訪問平壤之後；《紐約時報》引述報道稱訪問將於近日進行。香港電台、南華早報、亞洲新聞台、英國廣播公司、美國CNBC及紐約時報等均有報道。",
+          "time_hkt": "2026-11-30T09:09:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879722-20261130.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china"
+            },
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-visit-china-xi-jinping-6591646"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+            },
+            {
+              "name": "美國CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "菲律賓前總統杜特爾特就禁毒戰爭在國際刑事法院開審",
+          "summary": "81歲的菲律賓前總統杜特爾特，因任內血腥禁毒戰爭被控危害人類罪，周一在海牙國際刑事法院開審，他自本年3月被逮捕並移送荷蘭後一直還押；亞洲新聞台指預計審訊將延續至明年，逾500名據稱受害人將在庭上有代表。英國廣播公司指他是首名被該法院起訴的亞洲領導人。南華早報、英國廣播公司、亞洲新聞台及美聯社等均有報道。",
+          "time_hkt": "2026-11-30T09:00:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad"
+            },
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-duterte-icc-murder-trial-6591471"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美國阿拉斯加拉特群島附近海域發生7級以上地震　當局發布海嘯警報",
+          "summary": "美國地質勘探局表示，阿拉斯加拉特群島附近海域發生7級以上地震，震源深度約31公里，當局發布海嘯警報；路透社報道震級為7.5級，信報報道為7.4級。香港電台、路透社及信報等均有報道。",
+          "time_hkt": "2026-11-30T11:22:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879749-20261130.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "印尼總統普拉博沃指控前警察總長密謀推翻政府並欲殺害他",
+          "summary": "印尼總統普拉博沃公開指控前國家警察總長利斯蒂奧（Listyo）威脅殺害他，並領導一項據稱企圖推翻其政府的叛國陰謀，這是他就相關指控首次作出較詳細的公開回應。南華早報、美聯社及路透社均有報道。",
+          "time_hkt": "2026-11-30T09:26:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "韓國將擴大證券市場穩定基金　韓股受消息帶動升逾4%",
+          "summary": "韓國金融委員會表示，由星期一起為證券市場穩定基金籌集資金，並在現時10.76萬億韓元基礎上進一步擴大規模，消息帶動韓股升逾4%；彭博報道現有基金約80億美元，金融時報則指擴大後規模料約150億美元，並稱亞洲科技股跟隨上周五美股反彈造好。香港電台、彭博及金融時報等均有報道。",
+          "time_hkt": "2026-11-30T08:09:43+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879746-20261130.htm"
+            },
+            {
+              "name": "彭博",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund"
+            },
+            {
+              "name": "金融時報",
+              "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日銀總裁植田和男：基礎通脹已基本達到2%目標　須防止進一步上升",
+          "summary": "日本央行總裁植田和男表示，基礎通脹率已基本達到2%目標，必須著力防止通脹進一步上升，並將在包括下月在內的政策會議上作出適當決定；他指日圓貶值可能較以往更顯著推高物價，美國CNBC引述他指出，受人工智能相關需求、油價及日圓貶值影響，生產者物價指數仍高據約7%，央行並警告2027年單月核心通脹或超過3%。香港電台及美國CNBC均有報道。",
+          "time_hkt": "2026-11-30T11:19:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879742-20261130.htm"
+            },
+            {
+              "name": "美國CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "內地11月製造業PMI升至49.4　綜合PMI產出指數升至50",
+          "summary": "國家統計局聯同中國物流與採購聯合會公布，內地11月製造業採購經理指數為49.4，較10月升0.1，生產指數升至50.5，新訂單指數持平於49.4；非製造業商務活動指數持平於49.7，綜合PMI產出指數升0.3至50，反映企業生產經營活動景氣水平總體有所回升，但仍處於榮枯線邊緣。",
+          "time_hkt": "2026-11-30T09:38:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879730-20261130.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "人行進行10835億元人民幣隔夜逆回購　創該品種操作以來新高",
+          "summary": "中國人民銀行公開市場今日進行10835億元人民幣隔夜逆回購，創該品種操作以來新高，利率維持在1.25厘，單日淨投放2895億元。",
+          "time_hkt": "2026-11-30T09:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879733-20261130.htm"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "11月最後交易日恒指高開113點報22808點　其後升勢回順　科指倒跌",
+          "summary": "港股在11月最後一個交易日高開，恒生指數競價時段報22808點，升113點或0.5%，科技指數初段報3679點，升41點或1.14%；其後升勢回順，經濟日報報道恒指轉為升約50點，美團績後升約2%，阿里巴巴逆市跌約1%，信報則指科指倒跌1%。香港電台、經濟日報及信報等均有報道。",
+          "time_hkt": "2026-11-30T09:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879726-20261130.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
