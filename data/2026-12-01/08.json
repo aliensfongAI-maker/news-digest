@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-01",
+  "hour": "08",
+  "updatedAt": "2026-12-01T08:15:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普政府向美企發預警　指中國新法令令在華營商風險顯著升高",
+          "summary": "美國國務院、國土安全部和貿易代表辦公室星期一發表聯合預警，指中國國務院近期六項法令令在華營商的「法律、監管及營運風險」顯著升高，包括可能因遵守美國制裁或出口管制而受罰、限制供應鏈轉移以及技術與資金流動、專有資料或產品被沒收，以至中外管理層與員工出入境受限制；聲明稱這些措施標誌中國投資及營商環境顯著惡化，建議美企重新評估對華風險敞口。CNBC、衞報及美聯社等均有報道。",
+          "time_hkt": "2026-12-01T04:42:00+08:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股11月最後交易日收市上升　納指升1.45%　三大指數全月仍跌近2%至3.8%",
+          "summary": "11月最後一個交易日，美股三大指數收市向上，人工智能相關股份造好，納斯達克指數收報24479點，升349點或1.45%；標準普爾500指數收報7344點，升47點或0.65%；道瓊斯指數收報50823點，升48點或0.1%。Google母公司Alphabet急升逾7%，Anthropic升近16%。儘管星期一收市向好，11月道指仍跌1.8%，標普500指數跌3.1%，納指累跌3.8%，三大指數全月均錄得跌幅。香港電台、CNBC及美聯社等均有報道。",
+          "time_hkt": "2026-12-01T05:00:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879853-20261201.htm"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
