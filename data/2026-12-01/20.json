@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-01",
+  "hour": "20",
+  "updatedAt": "2026-12-01T20:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "義工配對平台「社職」部分個人資料遭未經授權查閱　已暫停伺服器運作",
+          "summary": "義工配對平台「社職」表示，十一月三十日發現伺服器出現異常網絡活動，已暫停運作並展開調查；初步發現部分個人資料可能遭到未經授權查閱，或包括姓名、出生日期、電話、電郵及通訊地址，但不涉及信用卡資料，受影響範圍及合作機構資料仍待核實。平台已向個人資料私隱專員公署及警方備案，並會通知受影響機構。經濟日報、香港01、無線新聞及香港電台等均有報道。",
+          "time_hkt": "2026-12-01T18:31:26+08:00",
+          "sources": [
+            {
+              "name": "經濟日報",
+              "url": "https://news.hket.com/article/4234106"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417038/%E7%BE%A9%E5%B7%A5%E9%85%8D%E5%B0%8D%E5%B9%B3%E5%8F%B0-%E7%A4%BE%E8%81%B7-%E7%94%A8%E6%88%B6%E8%B3%87%E6%96%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1-%E5%B7%B2%E6%9A%AB%E5%81%9C%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%81%8B%E4%BD%9C"
+            },
+            {
+              "name": "無線新聞",
+              "url": "https://news.tvb.com/tc/1209479-%E7%BE%A9%E5%B7%A5%E9%85%8D%E5%B0%8D%E5%B9%B3%E5%8F%B0%E7%A4%BE%E8%81%B7%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%83%A8%E5%88%86%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%9C%AA%E7%B6%93%E8%E8%88%E6%AC%8A%E6%9F%A5%E9%96%B1"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879939-20261201.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "司徒拔道港安醫院網站疑遭未經授權存取　1244名病人資料或面臨披露風險",
+          "summary": "司徒拔道香港港安醫院表示，十一月十八日偵測到網站出現異常活動，初步調查發現有未經授權程式嘗試繞過部分存取控制機制，導致1244名病人及人士的個人資料可能面臨披露風險，涉及入院資料、病房床位、姓名、編號、性別、主診醫生、付款方式、身份證及護照號碼、出生日期等；院方稱現階段沒有證據顯示資料曾被下載、使用或公開，亦不涉及臨床病歷、診斷報告、治療紀錄、信用卡或付款資料。醫院已逐步恢復網站服務，強調日常運作及臨床服務未受影響，並已向私隱專員公署及警方備案，正向衞生署通報。香港電台、明報及經濟日報等均有報道。",
+          "time_hkt": "2026-12-01T19:11:05+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879936-20261201.htm"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "食安中心封存兩箱宮城縣燒魚產品　疑違反日本進口水產食物安全命令",
+          "summary": "食物環境衞生署食物安全中心公布，檢查日本進口食品時發現兩箱在相關《食物安全命令》發出後於宮城縣製造、加工和包裝的燒魚產品，進口商涉嫌違反命令；涉事產品已被封存，沒有流出市面。中心表示將通知日本當局並繼續跟進，若有足夠證據會向進口商提出檢控。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-01T16:50:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100511.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879933-20261201.htm"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "headline": "衞生防護中心調查一宗猴痘確診個案　患者為28歲男子",
+          "summary": "衞生署衞生防護中心公布，一名28歲男子十一月二十八日起生殖器官出現皮疹，翌日發燒，三十日到仁濟醫院求診後留院隔離，情況穩定，樣本證實對猴痘病毒呈陽性；患者稱潛伏期內曾在香港與其他男子有高風險性接觸，中心正進行流行病學調查並將通報世衞。中心表示，今年八月起個案一度明顯上升，經加強調查、疫苗接種及宣傳後，十月及十一月共錄得九宗，較八月及九月的20宗下跌逾五成，並再次呼籲高風險人士接種疫苗。政府新聞公報及經濟日報均有報道。",
+          "time_hkt": "2026-12-01T19:05:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100628.htm"
+            }
+          ],
+          "rank": 18
+        },
+        {
+          "headline": "競委會稱樓宇維修圍標是重中之重　正調查6宗案件涉約100間公司",
+          "summary": "競爭事務委員會主席翟紹唐在立法會委員會表示，樓宇維修圍標是競委會當前工作的重中之重，將配合政府修訂《競爭條例》、引入刑事和民事雙軌執法，並與警方及廉政公署組成的聯合特遣隊繼續打擊圍標集團。行政總裁畢仲明表示，競委會目前正調查6宗樓宇維修案件，合共涉及約100間公司及多個屋苑大廈工程；另今年三月已就一宗圍標案入稟競爭事務審裁處，向6間業務實體及12名人士展開法律程序，涉及至少11個大型維修工程、合約總值約7億元，案件有待審訊。",
+          "time_hkt": "2026-12-01T18:13:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879934-20261201.htm"
+            }
+          ],
+          "rank": 19
+        },
+        {
+          "headline": "孫東：政府擬於三個月內為約3000間中小企及非政府機構提供一次免費人工智能掃描",
+          "summary": "創新科技及工業局局長孫東接受香港電台節目訪問時表示，人工智能技術快速發展，全球正面臨史上最嚴重的網絡攻擊，香港亦未能倖免；因應近期接連有企業和機構客戶資料外洩，政府計劃在未來三個月內盡快為大約3000間中小企及非政府機構的高風險系統提供一次免費人工智能掃描，並會積極考慮將安排恆常化。",
+          "time_hkt": "2026-12-01T19:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879941-20261201.htm"
+            }
+          ],
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "聯合國人權機構指有合理理由相信以色列在黎巴嫩衝突中犯下戰爭罪　以方斥報道偏頗",
+          "summary": "聯合國人權事務高級專員辦事處公布一份約188頁的評估報告，涵蓋今年三月二日至六月十五日以色列與真主黨衝突期間，指有「合理理由相信」以色列犯下戰爭罪，其行為亦可能構成危害人類罪，包括強迫轉移南部數十萬平民、非法空襲造成的故意殺害，以及以無人機襲擊可識別的救援人員、醫護及記者等，並建議展開刑事調查；報告同時認為真主黨對以色列北部平民的不分皂白及針對性襲擊亦構成戰爭罪。人權高專圖克形容調查結果令人極度痛心，以色列則拒絕接受，批評報道偏頗、結論不實。美聯社、半島電視台、法國24、衞報及路透社等均有報道。",
+          "time_hkt": "2026-12-01T17:09:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "愛沙尼亞關閉所有對俄陸路邊境口岸至少六個月　指回應莫斯科敵對活動",
+          "summary": "北約成員國愛沙尼亞宣布關閉所有與俄羅斯的陸路邊境口岸，為期至少六個月，內政部長塔羅表示，這是針對莫斯科升級敵對活動的防禦措施，目的是令愛沙尼亞和歐洲成為俄羅斯情報機構難以活動的環境；報道指事件與塔林指控莫斯科策動、針對一家國防企業的未遂縱火案有關。總理米哈爾認為短期內重開機會不大，並指其他國家或會仿效；俄羅斯則揚言採取必要的政治及外交回應，並指責愛沙尼亞把波羅的海國家推向公開衝突邊緣。半島電視台、CNBC、法國24及衞報等均有報道。",
+          "time_hkt": "2026-12-01T17:57:03+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/europe/20261201-families-say-farewell-estonia-shuts-border-russia"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "西岸兩座教堂遇襲被縱火　美國駐以色列大使譴責為「卑鄙」行為",
+          "summary": "巴勒斯坦當局及教會人士表示，以色列定居者星期二凌晨在拉馬拉附近的泰貝（Taybeh）及阿布德（Aboud）村莊襲擊兩座教堂：泰貝有超過三百年歷史的聖喬治希臘禮天主教堂遭汽油彈及輪胎縱火，內部嚴重損毀，牆上出現「宗教戰爭」等希伯來文塗鴉；阿布德則有蒙面人士試圖闖入拉丁天主教堂，並焚燒院內車輛。美國駐以色列大使哈克比譴責這是「以色列恐怖分子」的「卑鄙」襲擊，巴勒斯坦總統府稱為針對基督教聖地及基督教會存在的恐怖行為；以色列安全部隊表示已派員到場並展開調查。半島電視台、英國廣播公司及法國24等均有報道。",
+          "time_hkt": "2026-12-01T17:43:10+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "俄軍日間襲擊基輔等地　當地報道至少4至5人死亡、逾20人受傷",
+          "summary": "烏克蘭總統澤連斯基事先警告俄羅斯可能發動日間導彈襲擊，並下令提高首都及其他城市戒備、關閉部分道路橋樑後，俄軍隨即以導彈及無人機襲擊基輔等地。基輔市長克利察科確認襲擊造成逾20人受傷；半島電視台及路透社報道基輔有4人死亡，美聯社則指烏克蘭多地空襲共造成5人死亡。半島電視台、路透社及美聯社均有報道。",
+          "time_hkt": "2026-12-01T18:33:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "以色列正直黨領導人艾森科特與特朗普通電話　討論伊朗威脅及組閣等議題",
+          "summary": "以色列正直黨表示，該黨領導人艾森科特與美國總統特朗普進行約半小時通話，討論應對伊朗威脅、解除哈馬斯武裝、推動加沙非軍事化，以及擴展亞伯拉罕協議等議題；艾森科特稱期待與特朗普密切合作，提升以美戰略伙伴關係。以色列傳媒報道，通話亦涉及以色列政局及組建新政府問題。美聯社、半島電視台及香港電台均有報道。",
+          "time_hkt": "2026-12-01T17:15:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/mideast-israel-west-bank-iran-december-1-2026-cc674d27b102be4d9707105a774afc06"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879938-20261201.htm"
+            }
+          ],
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "拉加德據報將出任世界經濟論壇主席　董事會星期五或表決",
+          "summary": "彭博引述知情人士報道，歐洲央行即將卸任的總裁拉加德預料將獲任為世界經濟論壇主席，董事會成員準備調整任期限制，並於星期五就她這項無對手的人選進行表決；有關修例是因為她自2008年已加入董事會，否則任期將受限制。現年70歲的拉加德預定明年二月卸任歐洲央行總裁，若上任將成為論壇55年歷史上第二位常任主席，接替去年四月卸任的創辦人施瓦布；論壇表示不評論機密議事程序。彭博、金融時報、路透社及衞報均有報道。",
+          "time_hkt": "2026-12-01T16:45:45+08:00",
+          "sources": [
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb"
+            },
+            {
+              "name": "瑞士資訊",
+              "url": "https://www.swissinfo.ch/eng/workplace/lagarde-set-to-be-named-wef-chief/92466670"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "福特宣布2028年6月結束德國科隆整車生產　約2300個職位受影響",
+          "summary": "福特宣布將於2028年6月結束德國科隆Niehl廠的汽車整車生產，約2300個主要屬裝配及相關行政的職位將受影響，但廠內零部件生產將繼續運作；公司表示仍會留在德國，並致力維持在歐洲的競爭力。金融時報、路透社及彭博等均有報道，福特亦發出公司公告說明決定。",
+          "time_hkt": "2026-12-01T17:57:33+08:00",
+          "sources": [
+            {
+              "name": "福特公司公告",
+              "url": "https://www.businesswire.com/news/home/20261201562166/en/Ford-to-End-Vehicle-Production-at-Cologne-Niehl-in-June-2028-Remains-Committed-to-Germany-and-a-Competitive-Future-in-Europe"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "日本央行官員據報認為12月加息機會很高　或由1.25%上調至1.5%",
+          "summary": "彭博及《日本時報》引述消息報道，日本央行官員認為，政策委員會在十二月十七至十八日會議上把政策利率由1.25%上調至1.5%的機會很高，背景包括通脹高於2%目標及日圓偏弱；隔夜指數掉期市場顯示加息概率約93%。彭博、日本時報及香港01等均有報道。",
+          "time_hkt": "2026-12-01T16:17:29+08:00",
+          "sources": [
+            {
+              "name": "日本時報",
+              "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "headline": "據報中國向金融機構發出窗口指導　促請避免大幅淨賣出股票",
+          "summary": "彭博引述消息報道，中國有關方面向量化基金、保險公司及其他資產管理機構發出「窗口指導」，促請避免大幅淨賣出股票，以緩解近期股市調整壓力；交易所方面並警告，若基金經理減少拋售不力，其交易帳戶或會受到限制，但指引未劃定明確門檻。香港01、經濟日報及《聯合早報》等均有轉述。",
+          "time_hkt": "2026-12-01T18:05:47+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://global.hk01.com/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/60417047/%E5%BD%AD%E5%8D%9A-%E4%B8%AD%E5%9B%BD%E6%8F%90%E7%A4%BA%E6%8A%95%E8%B5%84%E6%9C%BA%E6%A7%8B%E9%81%BF%E5%85%8D%E5%A4%A7%E5%B9%85%E6%B7%A8%E8%B3%A3%E5%87%BA%E8%82%A1%E7%A5%A8-%E6%9C%9B%E7%B7%A9%E8%A7%A3%E8%82%A1%E5%B8%82%E5%A3%93%E5%8A%9B"
+            },
+            {
+              "name": "聯合早報",
+              "url": "https://www.zaobao.com.sg/news/china/story20261201-10089050"
+            }
+          ],
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指低收101點報22800　科指跌2.3%　內房股逆市造好",
+          "summary": "港股結束此前連續三個交易日升勢，十二月首個交易日恒生指數一度跌逾300點、低見22596點，其後跌幅收窄，收市報22800點，跌101點或0.44%，主板成交額縮減逾36%至2041億元；科技指數跌2.3%，收報3587點。內房股大多逆市造好，龍湖集團升逾7%，華潤置地升逾4%，融創中國收市升近16%；老鋪黃金則跌逾6%，為跌幅最大的恒指成份股。香港電台及無線新聞均有報道。",
+          "time_hkt": "2026-12-01T16:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879920-20261201.htm"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "headline": "本港10月零售業總銷貨價值臨時估計353億元　按年升0.3%　連升18個月",
+          "summary": "政府統計處公布，二零二六年十月零售業總銷貨價值臨時估計為353億元，按年上升0.3%，連升18個月，首10個月則按年升7.4%；當中網上銷售佔11.3%，銷售價值40億元，按年跌22.5%，扣除價格變動後整體銷貨數量則按年跌1.7%。珠寶鐘錶名貴禮物、藥物及化妝品等類別錄得升幅，汽車及汽車零件、電器等則下跌。政府稱增幅減慢相當程度反映中秋季節性效應消退及部分新款智能手機上市時間較去年分散，若將九、十月合計，零售總銷貨價值按年升3.3%。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-01T16:30:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100312.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879921-20261201.htm"
+            }
+          ],
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Anthropic稱新模型發現後量子加密標準存在理論弱點　但暫無即時威脅",
+          "summary": "人工智能公司Anthropic表示，其尚未發布的Claude模型在美國政府主推、被視為即使量子電腦亦難以破解的後量子加密標準ML-KEM及ML-DSA上，找到理論上可解相關數學問題的演算法，但實際速度仍「遠慢於現有方法」，測試顯示不足以對廣泛應用的保安方案構成實質威脅；公司稱結果會降低其對結構性格子長期安全性的信心，已向美國政府通報，並建議繼續推進後量子加密遷移。英國廣播公司、美聯社及CNBC等均有報道。",
+          "time_hkt": "2026-12-01T16:40:34+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.com/news/articles/c6y80vl349zko"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "英偉達行政總裁黃仁勳赴美國國會閉門應訊　議員關注芯片流向中國風險",
+          "summary": "英偉達行政總裁黃仁勳星期二在華盛頓閉門會見眾議院外交事務委員會及中國問題特設委員會領袖，並將於星期四出席參議院銀行委員會公開聽證會。報道指，議員關注他與據稱涉中國情報背景的前Megaspeed行政總裁Alice Huang的關係，以及英偉達芯片是否可能被轉運至中國；黃仁勳上月曾被董事會要求辭任後在不足兩周內復職。半島電視台、衞報及法國24均有報道。",
+          "time_hkt": "2026-12-01T18:00:20+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/video/20261201-nvidia-s-jensen-huang-to-appear-for-questioning-on-capitol-hill"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "特朗普政府據報認真考慮入股英偉達　尚未向公司提出具體方案",
+          "summary": "Semafor報道，特朗普政府正認真考慮由美國政府持有英偉達股權，白宮官員認為總統有關言論應被認真看待，但他尚未向公司提出相關構想，目前亦未有持股比例、結構或交易方案。彭博及經濟日報等均有轉述。",
+          "time_hkt": "2026-12-01T17:56:00+08:00",
+          "sources": [
+            {
+              "name": "Semafor",
+              "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+            },
+            {
+              "name": "彭博",
+              "url": "https://news.bloomberglaw.com/tech-and-telecom-law/trump-administration-weighs-taking-nvidia-stake-semafor-says"
+            }
+          ],
+          "rank": 13
+        }
+      ]
+    }
+  ]
+}
