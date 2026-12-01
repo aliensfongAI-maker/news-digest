@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "hour": "16",
+  "updatedAt": "2026-12-01T16:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "李家超指示明年初舉行大型跨部門反恐演練　模擬襲擊重要基礎設施",
+          "summary": "行政長官李家超日前主持反恐督導組第二次會議，指示相關政策局及部門於明年初舉行三層防範機制成立後的第二次大型跨部門反恐演練，分情報分析、網絡安全、社會復原及緊急應變四個階段，模擬恐怖分子襲擊本港重要基礎設施，以測試預防、準備、應變及復原成效；他稱全球恐怖主義形勢複雜多變，香港目前可管可控但仍須居安思危。香港電台、南華早報及香港01等均有報道。",
+          "time_hkt": "2026-12-01T12:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879894-20261201.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3376397/hong-kong-stage-counterterrorism-drill-amid-complex-and-volatile-global-threats"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60416871/%E6%9D%8E%E5%AE%B6%E8%B6%85-%E6%98%8E%E5%B9%B4%E5%88%9D%E8%B7%A8%E9%83%A8%E9%96%80%E5%8F%8D%E6%81%90%E5%A4%A7%E6%BC%94%E7%B7%B4-%E6%A8%A1%E6%93%AC%E6%87%89%E5%B0%8D%E6%81%90%E6%80%96%E5%88%86%E5%AD%90%E8%A5%B2%E6%93%8A%E5%9F%BA%E5%BB%BA%E8%A8%AD%E6%96%BD"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "粵港年底前簽東江水新協議　基本水價每年減1.27%　擬2028年起以人民幣支付",
+          "summary": "發展局向立法會發展事務委員會提交文件，指粵港政府將於今年年底前簽訂2027年至2029年東江水供水新協議，繼續沿用「統包扣減」安排及每年8.2億立方米供水量保證上限，基本水價在三年期間每年減1.27%；雙方原則上同意以人民幣支付費用，目標於2028年內推行，應付水價仍以港元計算並反映於政府開支預算。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-01T14:52:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100333.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879916-20261201.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "大灣區跨境直通救護車雙向轉運即日起擴至南沙　試行延長一年",
+          "summary": "政府公布，「大灣區跨境直通救護車試行計劃」雙向轉運安排即日起擴展至南沙，並延長試行一年至明年11月29日，以便與粵澳政府探討恆常化；計劃自2024年11月啟動以來，截至今年11月下旬已有30名病人由深圳、珠海、南沙及澳門指定醫院轉運來港，另有3名由港轉出，香港聖約翰救護機構預計明年正式參與。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-01T12:45:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100307.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879905-20261201.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "蔡天鳳案法官引導陪審團　指重點在有否計劃殺害　合謀者均有罪",
+          "summary": "蔡天鳳被殺及肢解案在高等法院續審，暫委法官祁彥輝開始引導陪審團，指控方指案件屬有預謀殺害但無直接證據，重點在於事前是否有計劃殺害蔡天鳳；若陪審團認為三人合謀，即使並非親手行兇、只要在計劃中有角色亦均有罪，並提醒只可考慮庭上證據及證人供詞。香港電台及香港01均有報道。",
+          "time_hkt": "2026-12-01T13:33:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879900-20261201.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416893/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E6%B3%95%E5%AE%98%E8%91%97%E9%99%AA%E5%AF%A9%E5%9C%98%E4%BD%9C%E8%A3%81%E6%B1%BA%E6%99%82-%E9%A0%88%E5%85%88%E6%B1%BA%E5%AE%9A%E6%A1%88%E4%BB%B6%E6%98%AF%E5%90%A6%E6%9C%89%E6%AE%BA%E4%BA%BA%E8%A8%88%E5%8A%83"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "金正恩乘專列抵達北京　展開對中國首次國事訪問　將與習近平會談",
+          "summary": "朝鮮勞動黨總書記、國務委員長金正恩星期二乘防彈專列抵達北京，展開對中國的首次國事訪問；朝鮮官方早前表示他星期一晚離開平壤，中國外交部發言人毛寧稱國家主席習近平將與其會談，就中朝關係及共同關心的問題交換意見，並會適時公布訪問詳情。法國24、衞報、美聯社、英國廣播公司及香港電台等均有報道。",
+          "time_hkt": "2026-12-01T12:49:00+08:00",
+          "sources": [
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879902-20261201.htm"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.com/news/live/cxj0572756gyt"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
