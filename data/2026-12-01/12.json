@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-01",
+  "hour": "12",
+  "updatedAt": "2026-12-01T12:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "樹仁大學兩個系統遭黑客入侵　逾700名用戶資料外洩　已報警及通報私隱署",
+          "summary": "樹仁大學表示昨日發現「學生資訊系統」（WebSIMS）遭黑客入侵，227名用戶被更改密碼，外洩資料包括學生姓名、身份證部分號碼、聯絡地址、學生及緊急聯絡人電話以及就讀學系等；「研究院課程入學申請系統」同日亦遭攻擊，涉及490名用戶，外洩姓名及聯絡方法等，不涉及信用卡等財務資料，合共超過700人受影響。校方已按機制通報個人資料私隱專員公署及向警方備案，啟動緊急應變並以電郵通知教職員和學生。香港電台、香港01及信報等均有報道。",
+          "time_hkt": "2026-12-01T09:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879885-20261201.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416759/%E6%A8%B9%E4%BB%81%E8%B3%87%E8%A8%8A%E5%85%A9%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%95%B6%E4%B8%AD227%E7%94%A8%E6%88%B6%E5%AD%B8%E7%94%9F%E5%A7%93%E5%90%8D-%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%AD%89%E5%A4%96%E6%B3%84"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4578799/%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E4%B8%A8%E6%A8%B9%E4%BB%81%E5%A4%A7%E5%AD%B8%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9+%E6%B6%89%E9%80%BE700%E5%90%8D%E7%B3%BB%E7%B5%B1%E7%94%A8%E6%88%B6"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "醫衞局恢復港怡醫院醫健通登記及系統連接　信納安全風險受控",
+          "summary": "醫務衞生局今日公布，轄下電子健康紀錄統籌處已審視港怡醫院就其「智」健康流動應用程式早前出現未獲授權活動所提交的調查報告，並完成醫健通系統獨立保安風險評估，信納該院與醫健通連接的安全風險受控，決定由11月30日起恢復其醫健通登記及系統連接。當局指獨立評估確認事件涉及載有部分病人基本個人資料的伺服器，連接醫健通的系統並無受影響，亦無證據顯示醫療紀錄或醫健通資料外洩；恢復後該院可補存暫停期間的紀錄。政府新聞公報、香港電台及文匯報均有報道。",
+          "time_hkt": "2026-12-01T11:05:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100237.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879890-20261201.htm"
+            },
+            {
+              "name": "文匯報",
+              "url": "https://www.wenweipo.com/a/202612/01/AP6b0e425de4b028ec01964ff4.html"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "加拿大政府偵測到疑由人工智能工具發動的網絡入侵　部分公共網站或暫時下線",
+          "summary": "加拿大政府首席資訊官辦公室星期一表示，過去數星期在政府網絡偵測到未獲授權活動，相信由使用人工智能工具的惡意網絡威脅行為者所為，並警告部分面向公眾的網頁及服務或會暫時下線，以便安裝保安更新；若確定個人或機構資料受影響，相關部門將盡快通知。外交部長阿南德另稱，外交部11月25日發現出口許可網上系統NEXCOL遭入侵，有關服務曾暫時下線，已於11月28日安全恢復，當局正聯絡受影響用戶。美聯社、加拿大廣播公司及美國全國廣播公司等均有報道。",
+          "time_hkt": "2026-12-01T10:24:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37"
+            },
+            {
+              "name": "加拿大廣播公司",
+              "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+            },
+            {
+              "name": "加拿大政府",
+              "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "韓國11月出口按年急升一倍至1216億美元　創單月新高　累計出口首破萬億美元",
+          "summary": "韓國產業通商部公布，11月出口額為1216.4億美元，按年急升100.2%，創單月歷史新高，高於市場原先估計的升96.8%；進口按年升42.4%，高於預期的38.9%；貿易順差初值為486.1億美元，高於10月的426.5億美元。半導體出口達629.8億美元，按年升264.9%，佔出口比重約51.8%，為首次超過五成。1至11月累計出口達1.0518萬億美元，首次突破1萬億美元，成為繼美國、中國及德國之後全球第四個達此水平的國家。香港電台及韓聯社等均有報道。",
+          "time_hkt": "2026-12-01T08:13:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879860-20261201.htm"
+            },
+            {
+              "name": "韓聯社",
+              "url": "https://www.yna.co.kr/view/AKR20261201034353003"
+            },
+            {
+              "name": "經濟日報",
+              "url": "https://money.udn.com/money/story/5599/9912164"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "人行進行13970億元人民幣隔夜逆回購　再創該工具推出以來新高",
+          "summary": "中國人民銀行公開市場今日以固定利率、數量招標方式進行13970億元人民幣隔夜逆回購，全額滿足一級交易商需求，創該工具推出以來新高，利率維持在1.25厘；當日有10835億元隔夜逆回購到期，淨投放3135億元。香港電台及中新網等均有報道。",
+          "time_hkt": "2026-12-01T09:33:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879872-20261201.htm"
+            },
+            {
+              "name": "中新網",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740401.shtml"
+            },
+            {
+              "name": "中國金融信息網",
+              "url": "https://www.cnfin.com/kx/detail/20261201/4502597_1.html"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "人民幣兌美元中間價報6.7069　創近4年半新高",
+          "summary": "人民幣兌美元中間價報6.7069，較上日中間價上調11點子，創2022年7月以來近4年半新高；香港電台指中間價仍較外電預測偏弱約500點子。香港電台及新浪財經等均有報道。",
+          "time_hkt": "2026-12-01T09:22:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879870-20261201.htm"
+            },
+            {
+              "name": "新浪財經",
+              "url": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae770200358vg"
+            },
+            {
+              "name": "新華社",
+              "url": "https://www.news.cn/20261201/c9907006711a479597417934ef836ce4/c.html"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股12月開局回吐　恒指競價及開市跌261點　科指跌約2%",
+          "summary": "港股在連升3個交易日後回吐，恒生指數競價時段及開市報22640點，跌261點或1.14%；恒生科技指數報3601點，跌約70點或1.91%。香港電台及每日經濟新聞等均有報道。",
+          "time_hkt": "2026-12-01T09:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879871-20261201.htm"
+            },
+            {
+              "name": "每日經濟新聞",
+              "url": "https://www.nbd.com.cn/articles/2026-12-01/4663870.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17297241-%e6%b8%af%e8%82%a1%e9%96%8b%e5%b8%82%ef%b8%b1%e5%88%9d%e6%ae%b5%e5%9b%9e%e5%90%90-%e6%81%92%e6%8c%87%e8%b7%8c261%e9%bb%9e%e5%a0%b122640%e9%bb%9e-%e5%b0%8f%e7%b1%b3%e5%86%8d%e8%b7%8c2-7"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}
