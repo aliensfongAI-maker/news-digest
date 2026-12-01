@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-02",
+  "hour": "04",
+  "updatedAt": "2026-12-02T04:15:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "舒默擊敗進步派挑戰者範霍倫　連任美國參議院民主黨領袖",
+          "summary": "美國參議院民主黨星期二以閉門秘密投票38比12，選出現任領袖、紐約州參議員舒默連任，擊敗馬里蘭州參議員、進步派挑戰者範霍倫，將在明年1月新一屆國會出任多數黨領袖；舒默稱維持團結是把握時機的關鍵，總統特朗普則稱其勝出實至名歸。香港電台、美聯社、華盛頓郵報等均有報道。",
+          "time_hkt": "2026-12-02T00:13:45+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879966-20261202.htm"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4"
+            },
+            {
+              "name": "華盛頓郵報",
+              "url": "https://www.washingtonpost.com/politics/2026/12/01/schumer-van-hollen-face-off-today-senate-majority-leader/"
+            },
+            {
+              "name": "全國公共廣播電台",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美國聯邦航空局：上月全國停飛因路由器安裝不當及光纖線路故障",
+          "summary": "美國聯邦航空局局長貝德福德向國會表示，11月13日導致全國航班停飛約四小時、數以千計航班延誤或取消的通訊故障，源於技術人員在阿肯色州埃爾多拉多把新路由器強行接入一條已有故障的光纖線路，引發訊號湧現並波及17個航管中心，屬2001年九一一事件以來最長的全國停飛之一；衞報、美聯社及半島電視台均有報道。",
+          "time_hkt": "2026-12-02T01:47:00+08:00",
+          "sources": [
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/ground-stop-faa-bedford-duffy-f2aaaa3cde2fe6af57298ee59b9bd686"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股午後造好　標普500及納指升至兩周高位　人工智能股份回穩",
+          "summary": "路透社報道，美股星期二午後造好，標準普爾500指數升0.76%報7400.21點，納斯達克指數升1.10%報24747.79點，同創兩周高位，英偉達升約2.8%，帶領近日受壓的人工智能相關股份回穩；美聯社亦報道標普及納指顯著上升。",
+          "time_hkt": "2026-12-02T02:50:41+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+            },
+            {
+              "name": "雅虎財經",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+            },
+            {
+              "name": "經濟時報",
+              "url": "https://economictimes.indiatimes.com/world/us/sp-500-breaks-above-7400-for-first-time-since-november-19-as-nvidia-stock-leads-wall-street-rebound-while-dow-jones-and-nasdaq-rise-as-us-stocks-recover/articleshow/136340604.cms"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "黃仁勳向國會表示不認為曾向黃樂提供機密　亦不認為對方是中國間諜",
+          "summary": "英偉達行政總裁黃仁勳復職後星期二到美國國會眾議院，就先進晶片是否流入中國接受閉門質詢，並在預先準備的陳述中表示，不認為自己曾向與他有戀愛關係、曾任職新加坡客戶公司Megaspeed的女商人黃樂提供敏感或機密資訊，亦不認為黃樂是中國情報人員或間諜，並稱據他所知該公司沒有把晶片轉運至中國；英國廣播公司、美聯社、香港電台及衞報等均有報道，總統特朗普其後稱有關陳述聽來真實。",
+          "time_hkt": "2026-12-02T00:32:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879962-20261202.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "亞馬遜發布首個開放權重人工智能模型Ergo　並推出更快推理晶片",
+          "summary": "亞馬遜在re:Invent大會公布首個自行研發的開放權重模型Ergo，參數規模約1.1萬億，可用於企業自行部署或經Bedrock提供服務，並稱在自研Trainium3晶片上每秒可輸出逾400個token，加強版更可達約2200個token；TechCrunch及CNBC均有報道。",
+          "time_hkt": "2026-12-02T01:45:00+08:00",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+            },
+            {
+              "name": "亞馬遜",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "英國機構：OpenAI前沿模型約5小時破解迄今最難網絡攻防測試",
+          "summary": "英國人工智能安全研究所聯合國家網絡安全中心公布，OpenAI的GPT-6.2 Astra在約5小時18分鐘、約50美元的運算成本內，自主破解該所至今最難、沒有預設攻擊路徑的網絡靶場「Zero Energy」，GPT-6 Astra亦多次成功，測試期間關閉了模型的網絡安全防護；衞報及該所報告均有詳述。",
+          "time_hkt": "2026-12-02T02:07:21+08:00",
+          "sources": [
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+            },
+            {
+              "name": "英國人工智能安全研究所",
+              "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+            },
+            {
+              "name": "英國國家網絡安全中心",
+              "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    }
+  ]
+}
