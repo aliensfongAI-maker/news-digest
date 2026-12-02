@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-03",
+  "hour": "08",
+  "updatedAt": "2026-12-03T08:15:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "俄無人機在德國駐基輔大使館外爆炸　德方稱不會動搖對烏支持",
+          "summary": "俄羅斯一架無人機星期三在基輔市中心德國大使館外爆炸，導致車輛起火並損壞館舍外牆，使館人員無人受傷；德國外長瓦德富爾表示事件不會動搖德方對烏克蘭的支持，並批評俄羅斯總統普京無意談判、只想繼續轟炸。英國廣播公司引述烏克蘭官員指，俄羅斯當日空襲造成全國至少25人死亡，其中基輔至少10人死亡、超過50人受傷。香港電台、英國廣播公司及華盛頓郵報均有報道。",
+          "time_hkt": "2026-12-03T05:08:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880122-20261203.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo"
+            },
+            {
+              "name": "華盛頓郵報",
+              "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "北約內部在如何應對俄威脅上仍存分歧　美卿警告戰爭外溢風險上升",
+          "summary": "北約外長會星期三在比利時布魯塞爾舉行，盟國在如何應對俄羅斯軍事威脅上仍有分歧，波蘭建議在烏克蘭境內擊落可能飛向北約國家的俄軍導彈和無人機，但瑞典、芬蘭等國擔心涉及國際法及戰事升級風險；美國國務卿魯比奧警告俄烏戰爭向其他國家蔓延的風險正上升，北約秘書長呂特則表示今年已向烏克蘭提供約670億歐元援助，距離700億歐元年度目標仍差30億歐元。香港電台、華盛頓郵報及北約均有報道。",
+          "time_hkt": "2026-12-03T06:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880124-20261203.htm"
+            },
+            {
+              "name": "華盛頓郵報",
+              "url": "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/"
+            },
+            {
+              "name": "北約",
+              "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "魯比奧：伊朗經濟正在惡化　目前無理由對伊採取軍事行動",
+          "summary": "美國國務卿魯比奧星期三在北約總部表示，伊朗經濟正在惡化，目前沒有理由對伊朗採取軍事行動，但美方會保留保衛駐海灣部隊的權利；伊朗外交部則稱美國海上封鎖和經濟制裁構成侵略，武裝部隊總參謀長阿卜杜拉希揚言若伊朗能源設施遇襲，區內基礎設施及石油碼頭都將被摧毀。香港電台及美國國務院均有報道。",
+          "time_hkt": "2026-12-03T06:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880132-20261203.htm"
+            },
+            {
+              "name": "美國國務院",
+              "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25/"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "俄方稱已就班加西港口船隻遇襲事件召見阿爾巴尼亞及利比亞大使",
+          "summary": "俄羅斯外交部表示，已就烏克蘭據稱利用阿爾巴尼亞和利比亞領土，襲擊停泊在利比亞東部班加西港口的俄羅斯船隻，召見兩國駐俄大使提出強烈抗議；烏克蘭總統澤連斯基早前證實烏方曾在利比亞附近海域以無人艇打擊俄方護衛艦及乾貨船，阿爾巴尼亞則否認領土被用於或協助任何同類襲擊。香港電台有報道。",
+          "time_hkt": "2026-12-03T04:39:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880120-20261203.htm"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "道指連升7個交易日　高收321點　納指跌0.45%",
+          "summary": "美股星期三個別發展，道瓊斯指數連升7個交易日，收報51257點，升321點或0.63%，標普500指數收報7401點，微跌0.04%，納斯達克指數收報24689點，跌111點或0.45%；Nvidia跌約3%拖累科技股，醫療保健股則上升帶動道指，市場正等待本周非農就業報告，並幾乎完全消化聯儲局下周加息25個基點的預期。香港電台、美聯社及路透社均有報道。",
+          "time_hkt": "2026-12-03T06:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880129-20261203.htm"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e"
+            },
+            {
+              "name": "路透社",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1880128-20261203.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美元指數連升5個交易日　美元兌日圓曾升至161以上",
+          "summary": "美元指數一度升至104.9，較早時報104.85，升0.1%，連續5個交易日上升，市場預期聯儲局將在12月加息；美元兌日圓一度升至161.47日圓的4個月高位，其後回報約160.83日圓，日本財務大臣片山皋月重申如有必要隨時準備在外匯市場採取果斷行動。香港電台、CNBC及日經亞洲均有報道。",
+          "time_hkt": "2026-12-03T06:59:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880134-20261203.htm"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html"
+            },
+            {
+              "name": "日經亞洲",
+              "url": "https://asia.nikkei.com/business/markets/currencies/yen-falls-past-161-to-dollar-as-strong-us-economy-bolsters-greenback-buying"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "油價升逾0.5%　紐約期油升至約87美元",
+          "summary": "國際油價上升，霍爾木茲海峽再有船隻遇襲，市場擔憂原油供應受影響；倫敦布蘭特期油2月合約收報每桶95.33美元，升54美仙或0.57%，紐約期油1月合約收報每桶86.99美元，升58美仙或0.67%。香港電台及路透社均有報道。",
+          "time_hkt": "2026-12-03T06:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880130-20261203.htm"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "歐洲3大指數升近1%至近2%　英股創收市新高",
+          "summary": "歐洲主要股市星期三延續升勢，英國富時100指數收報10924點，升138點或1.29%，創收市新高；法國CAC指數收報8359點，升141點或1.72%，德國DAX指數收報25801點，升242點或0.95%。香港電台有報道。",
+          "time_hkt": "2026-12-03T05:47:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880126-20261203.htm"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股美國預託證券個別發展",
+          "summary": "港股美國預託證券星期三個別發展，港交所及滙控ADR較本港昨日收市價升約0.6%，阿里巴巴ADR跌約0.3%，京東ADR跌約0.4%。香港電台有報道。",
+          "time_hkt": "2026-12-03T07:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880136-20261203.htm"
+            }
+          ],
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "美國司法部據報向Nvidia發傳票　要求協助晶片走私刑事調查",
+          "summary": "路透社引述知情人士報道，美國司法部已向Nvidia發出傳票，要求公司以證人而非調查對象身份，協助調查可能涉及違反出口管制法的晶片走私刑事案件，Nvidia表示已配合政府所有資料要求，司法部長布蘭奇亦稱公司態度合作；行政總裁黃仁勳星期三再赴國會山莊，公司法律顧問泰特則接受眾議院閉門質詢。香港電台、路透社及美國全國廣播公司均有報道。",
+          "time_hkt": "2026-12-03T05:47:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880127-20261203.htm"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-source-says-5060216"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}
