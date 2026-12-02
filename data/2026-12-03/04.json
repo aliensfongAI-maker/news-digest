@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "hour": "04",
+  "updatedAt": "2026-12-03T04:15:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "金正恩據報在天津乘專列回國　結束今次對華國事訪問",
+          "summary": "南韓傳媒引述消息指，北韓領袖金正恩星期三結束今次對中國的國事訪問後，相信已於晚間在天津登上返回北韓的專列，預期星期四早上經丹東進入新義州，但平壤及北京均未公布行程；天津部分交通限制其後已解除，有早前加強保安的酒店亦恢復如常接待旅客。韓聯社、南華早報及法新社均有報道。",
+          "time_hkt": "2026-12-03T00:20:00+08:00",
+          "sources": [
+            {
+              "name": "韓聯社",
+              "url": "https://en.yna.co.kr/view/AEN20261203000300315"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit"
+            },
+            {
+              "name": "法新社",
+              "url": "https://www.afp.com/en/n-koreas-kim-heads-home-after-major-state-visit-china"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
