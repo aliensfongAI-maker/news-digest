@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-02",
+  "hour": "08",
+  "updatedAt": "2026-12-02T08:15:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "強風暴雨襲擊南加州　多人被救起　72歲男子失蹤料已罹難",
+          "summary": "強風暴雨星期二襲擊美國洛杉磯一帶，千橡市等地降雨逾9英寸、街道變成河流，聖塔克拉利塔消防員至少救起7人及3隻狗；文圖拉縣消防部門表示，一名72歲男子在謝爾伍德湖附近因泥石流沖入住宅後失蹤，搜救已改為尋回行動，洛杉磯國際機場下午已有逾330班進出港航班延誤。衞報及美聯社均有報道。",
+          "time_hkt": "2026-12-02T04:53:43+08:00",
+          "sources": [
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美國眾議院通過法案　強制公開更多愛潑斯坦相關檔案",
+          "summary": "美國眾議院星期二以419票對4票通過跨黨派的《愛潑斯坦檔案透明法案II》，賦權受害人、各州檢察長及國會議員，就司法部未有全面公開相關檔案向法院興訟，並讓受害人索取涉及自身的未經刪改紀錄；法案仍須參議院通過及總統簽署方可成為法律，司法部則批評條文「存在嚴重缺陷」。澳洲廣播公司、衞報及眾議院表決紀錄均有載述。",
+          "time_hkt": "2026-12-02T07:00:00+08:00",
+          "sources": [
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-02/epstein-files-release-transparency-act-2-passes/107450530"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii"
+            },
+            {
+              "name": "美國眾議院",
+              "url": "https://clerk.house.gov/Votes/2026333"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "「股神」巴菲特離世　享年96歲",
+          "summary": "伯克希爾哈撒韋（巴郡）星期二宣布，有「奧馬哈先知」之稱的巴菲特離世，享年96歲；他去年底卸任行政總裁、由阿貝爾接任，今年9月再卸任董事長改任榮譽董事長，把瀕臨倒閉的紡織公司發展成市值約1.2萬億美元的企業集團，個人財富約1600億美元，並已承諾把絕大部分財產捐作慈善。香港電台、美聯社、CNBC及衞報等均有報道。",
+          "time_hkt": "2026-12-02T07:01:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1879983-20261202.htm"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+            },
+            {
+              "name": "衞報",
+              "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
