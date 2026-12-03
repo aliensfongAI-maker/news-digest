@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-03",
+  "hour": "20",
+  "updatedAt": "2026-12-03T20:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "北角七姊妹道鹹水管爆裂　水務署爭取明早6時恢復沖廁水供應",
+          "summary": "北角七姊妹道一條直徑600毫米、供應沖廁水的鹹水管爆裂，水柱湧出約一層樓高，水務署稱已於半小時內關上水掣，正爭取星期五早上6時前恢復沖廁水供應，健康東街與健康中街之間路段須暫時封閉。香港電台及香港01均有報道。",
+          "time_hkt": "2026-12-03T19:39:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880226-20261203.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "國際刑警組織第94屆全體大會在港閉幕　香港國際警務學院加入全球學院聯盟",
+          "summary": "一連四日在香港舉行的國際刑警組織第94屆全體大會星期四閉幕，行政長官李家超稱會議富有成效，包括香港國際警務學院加入該組織全球學院聯盟；國務委員王小洪形容成果豐碩，大會會旗已移交明年主辦地卡塔爾。香港電台及政府新聞公報均有報道。",
+          "time_hkt": "2026-12-03T17:08:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880202-20261203.htm"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300618.htm"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "國安處再拘捕一名女子　涉兩次進入行動限制令禁入地方",
+          "summary": "警務處國家安全處星期四下午在深水埗再拘捕一名58歲本地女子，指她早前涉嫌在太子站外作出具煽動意圖的作為後獲准保釋，其後於12月1日及3日兩次進入「行動限制令」指明不得進入的地方，涉嫌違反《維護國家安全條例》第86條，現正被扣查。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-03T18:29:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300622.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880213-20261203.htm"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "headline": "蔡天鳳案陪審團退庭商議暫未有裁決　明早繼續商議",
+          "summary": "蔡天鳳被殺案7男1女陪審團星期四退庭商議至晚上約7時仍未有裁決，暫委法官祁彥輝安排他們在法院過夜，並提醒今晚不能談及案情，案件將於星期五早上繼續商議。香港電台有報道。",
+          "time_hkt": "2026-12-03T19:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880221-20261203.htm"
+            }
+          ],
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "尼泊爾宣告8月洪災近4000名失蹤者死亡　死亡人數升至5366人",
+          "summary": "尼泊爾災害管理部門表示，已將8月洪災中的3915名失蹤者宣告死亡，其中包括來自19個國家的623名外國人，令死亡人數升至5366人，成為2015年地震以來最嚴重的災害，家屬將可申領死亡證明以辦理賠償及遺產。英國廣播公司、澳洲廣播公司及衛報均有報道。",
+          "time_hkt": "2026-12-03T17:28:18+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "俄軍襲擊基輔購物中心至少4人死亡　俄方呼籲外交官撤離",
+          "summary": "基輔市長克利契科表示，星期四早上奧博隆區一處購物中心遇襲導致至少4人死亡；在早前攻擊損及德國大使館及英國外交人員住所後，俄方呼籲外國外交官離開基輔。英國廣播公司及CNBC均有報道。",
+          "time_hkt": "2026-12-03T16:42:30+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "貝內特政黨全部6名議員出走　獨立與艾森科特談判組閣",
+          "summary": "以色列前總理貝內特表明反對由艾森科特籌組、依賴阿拉伯裔政黨聯盟支持的少數派政府後，其政黨全部6名議員星期四出走，並獨立與艾森科特繼續談判。半島電視台及法國24均有報道。",
+          "time_hkt": "2026-12-03T16:23:55+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/middle-east/20261203-israeli-mps-break-from-leader-naftali-bennett-to-enter-coalition-talks-with-eisenkot"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "世界氣象組織：破紀錄厄爾尼諾至少持續至明年3月",
+          "summary": "世界氣象組織表示，今次是1950年現代紀錄以來最強的厄爾尼諾，預計本月至明年1月見頂，並至少持續至明年3月，將加劇多地極端天氣風險。香港電台及英國廣播公司均有報道。",
+          "time_hkt": "2026-12-03T17:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880203-20261203.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "挪威不續任諾貝爾和平獎委員會主席　為125年來首次",
+          "summary": "挪威執政工黨決定不讓諾貝爾和平獎委員會主席在任期屆滿後續任，這是該獎125年歷史上首次，並改提名一名神學學者由2027年起出任主席；委員會警告其獨立性或受威脅。英國廣播公司及法國24均有報道。",
+          "time_hkt": "2026-12-03T18:37:57+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "比特幣受加密技術受威脅憂慮拖累　向5.6萬美元靠攏並跌至兩年低位",
+          "summary": "在人工智能或可破解加密技術的憂慮下，比特幣報價向5.6萬美元靠攏，並跌至兩年低位。金融時報有報道。",
+          "time_hkt": "2026-12-03T18:39:51+08:00",
+          "sources": [
+            {
+              "name": "金融時報",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblJVNndIa0pEOWR2MkdwcS1ad2JRcHVncnJLRmpRVW5JY0Fua3F1YVlfdTl3OFMzMzFsR1gxZGU3WUpTUXVYSkM1Qm9hRGhrVEwwYmN0WWFUMGdhNU1GWVUyV3g5bWd4cVE2UVZ4MmZBdmxVandQak56X2Y3S2F4R1dxRkI?oc=5"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "人行明日開展8000億元人民幣買斷式逆回購　較到期量多3000億元",
+          "summary": "中國人民銀行公布，星期五將開展8000億元人民幣、期限3個月的買斷式逆回購操作，較到期量增加3000億元，以保持銀行體系流動性充裕。香港電台有報道。",
+          "time_hkt": "2026-12-03T17:51:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880209-20261203.htm"
+            }
+          ],
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港交所就增設早市及晚市發布討論文件　諮詢至明年1月29日",
+          "summary": "香港交易所刊發討論文件，就增設上午6時至9時早市或下午6時至翌日凌晨1時晚市（亦可兩者並行）徵詢市場意見，討論期至明年1月29日；港交所指現階段宜循序漸進，不排除日後推行接近全天候交易，但暫不改午休時段。香港電台有報道。",
+          "time_hkt": "2026-12-03T17:06:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880201-20261203.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "中電獲批調高2024至2028年總資本開支估算至542.47億元",
+          "summary": "行政長官會同行政會議批准中電將2024至2028年發展計劃總資本開支估算由529.32億元上調至542.47億元，對2027至2028年平均基本電費率影響少於每度電1仙，中電並將凍結明年基本電費率於今年水平。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-03T17:35:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300410.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880220-20261203.htm"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "headline": "存保會：港人月均儲蓄9800元　主要目的首次轉為準備退休",
+          "summary": "香港存款保障委員會調查發現，約六成七港人有儲蓄習慣，每月平均儲蓄9800元，較去年輕微回落，主要儲蓄目的首次由「應付不時之需」轉為「準備退休」，受訪者認為平均需近102萬元才有足夠安全感。香港電台有報道。",
+          "time_hkt": "2026-12-03T17:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880206-20261203.htm"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "headline": "恒指低收126點報22536　人工智能概念股造好",
+          "summary": "港股連跌3日，恒生指數收市報22536點，跌126點或0.56%，主板成交逾1742億元；人工智能概念股造好，美團則跌逾2%。香港電台有報道。",
+          "time_hkt": "2026-12-03T16:34:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880196-20261203.htm"
+            }
+          ],
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "黃仁勳出席參議院公開聽證會　預料被問晶片流向中國及復職風波",
+          "summary": "英偉達首席執行官黃仁勳星期四到美國參議院銀行委員會出席復職後首次公開聽證會，預料被問及其與據稱涉間諜活動的女子的婚外情、先進晶片是否流入中國，以及特朗普政府在其復職過程中的角色。半島電視台、英國廣播公司及衛報均有報道。",
+          "time_hkt": "2026-12-03T16:49:53+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
