@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-03",
+  "hour": "16",
+  "updatedAt": "2026-12-03T16:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "天文台：下午1時錄得最高28.9度　有記錄以來12月最高紀錄",
+          "summary": "天文台表示，本港星期四下午天氣炎熱，截至下午1時錄得最高氣溫28.9度，是有記錄以來12月份的最高紀錄；展望明日風勢較大，星期六有一兩陣雨。香港電台、香港自由新聞及南華早報均有報道。",
+          "time_hkt": "2026-12-03T13:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880176-20261203.htm"
+            },
+            {
+              "name": "香港自由新聞",
+              "url": "https://hongkongfp.com/2026/12/03/hong-kong-logs-highest-ever-december-temperature-at-28-9-degrees-celsius/"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3376707/winter-gone-hong-kong-swelters-through-its-hottest-december-day-record"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "粉嶺上水大範圍傳刺鼻氣味　至少17人送院包括學生",
+          "summary": "消防處星期四上午10時至中午12時接獲7宗粉嶺上水一帶刺鼻氣味報案，涉及聯益道、新運路等範圍共3間學校；至少17名學生及校工不適，送往北區醫院及雅麗氏何妙齡那打素醫院，消防已派出危害物質處理車追查源頭。香港01、am730及文匯報均有報道。",
+          "time_hkt": "2026-12-03T15:34:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417701/%E7%B2%89%E5%B6%BA%E4%B8%8A%E6%B0%B4%E5%A4%A7%E7%AF%84%E5%9C%8D%E5%82%B3%E5%88%BA%E9%BC%BB%E6%B0%A3%E5%91%B3-%E6%8E%A5%E5%A4%9A%E5%AE%97%E5%A0%B1%E6%A1%88-%E8%87%B3%E5%B0%9117%E4%BA%BA%E9%80%81%E9%99%A2%E5%8C%85%E6%8B%AC%E5%AD%B8%E7%94%9F"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1067102/%E7%B2%89%E5%B6%BA%E5%82%B3%E4%B8%8D%E6%98%8E%E6%B0%A3%E5%91%B3%E5%AD%B8%E7%94%9F%E8%A1%97%E5%9D%8A%E7%8B%82%E5%92%B3-%E8%87%B3%E5%B0%9115%E4%BA%BA%E6%84%9F%E4%B8%8D%E9%81%A9%E9%80%81%E9%99%A2-%E6%9B%B4%E6%96%B0-"
+            },
+            {
+              "name": "文匯報",
+              "url": "https://www.wenweipo.com/a/202612/03/AP6b11118de4b028ec01969c0f.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "太子弼街客貨車撞倒八旬翁昏迷送院　52歲司機涉危駕被捕",
+          "summary": "星期四下午約1時36分，一輛客貨車在太子弼街近上海街交界右轉時撞到一名八旬男子，傷者重創昏迷送往伊利沙伯醫院搶救；52歲男司機涉嫌危險駕駛引致他人身體受嚴重傷害被捕。香港電台、香港01及星島頭條均有報道。",
+          "time_hkt": "2026-12-03T15:14:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880191-20261203.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417749/%E5%A4%AA%E5%AD%90%E5%BC%BC%E8%A1%97%E5%AE%A2%E8%B2%A8%E8%BB%8A%E6%92%9E%E7%94%B7%E9%80%94%E4%BA%BA-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3643850/%E5%A4%AA%E5%AD%90%E5%85%AB%E6%97%AC%E7%BF%81%E6%8D%B1%E5%AE%A2%E8%B2%A8%E8%BB%8A%E6%92%9E%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2-52%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "元朗庸園路附近鐵皮屋起火　一度傳爆炸聲黑煙沖天",
+          "summary": "警方星期四下午1時47分接報，元朗庸園路一地盤附近有鐵皮屋起火並據報傳出爆炸聲，現場一度黑煙沖天；救援人員下午2時40分停止動員，初步無人受傷，亦毋須疏散。香港01、星島頭條及點新聞均有報道。",
+          "time_hkt": "2026-12-03T14:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417746/%E5%85%83%E6%9C%97%E5%BA%B8%E5%9C%92%E8%B7%AF%E9%99%84%E8%BF%91%E9%90%B5%E7%9A%AE%E5%B1%8B%E8%B5%B7%E7%81%AB-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2%E9%BB%91%E7%85%99%E6%B2%96%E5%A4%A9"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3643846/%E5%85%83%E6%9C%97%E5%BA%B8%E5%9C%92%E8%B7%AF%E9%90%B5%E7%9A%AE%E5%B1%8B%E8%B5%B7%E7%81%AB%E9%BB%91%E7%85%99%E5%B8%AD%E6%8D%B2%E5%8D%8A%E7%A9%BA"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/03/AP6b110e6be4b091a65a317062.html"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "李家超：河套合作區為大灣區創科聯動發展帶來重要機遇",
+          "summary": "行政長官李家超以視像致辭表示，「深圳－香港－廣州」創新集群蟬聯《全球創新指數》世界百強第一，並指河套深港科技創新合作區為大灣區創科聯動發展帶來重要機遇；他稱河套香港園區已有約130家創科企業和機構陸續進駐，當局將繼續推進園區發展，打造聯通內地與國際的世界級科技創新樞紐。",
+          "time_hkt": "2026-12-03T13:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880177-20261203.htm"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "headline": "麥美娟：宏福苑休憩處花束是時候妥善處理　已搬到蓬瀛仙館擺放",
+          "summary": "民政及青年事務局局長麥美娟表示，大埔宏福苑休憩處的花束已擺放一星期，當局尊重市民的心意，但有關花束已是時候需要妥善處理，因此多個部門聯同警方早上已將花束搬到蓬瀛仙館擺放。",
+          "time_hkt": "2026-12-03T15:05:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880189-20261203.htm"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "headline": "港鐵引入設備提升鐵路保養維修效率　協助更換逾4萬軌枕",
+          "summary": "港鐵引入流動軌道維修工程車及更換軌枕機，以提升保養維修效率及安全；流動工程車已於10月在東鐵綫投入服務，更換軌枕機本月正式投入，目標在2029年前更換超過4萬條接近年限的軌枕，同樣人手下一晚更換數量預計可提升至以往約3倍。",
+          "time_hkt": "2026-12-03T13:51:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880180-20261203.htm"
+            }
+          ],
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "外交部：金正恩訪華取得圓滿成功　韓方指朝中進一步鞏固戰略關係",
+          "summary": "外交部發言人毛寧表示，朝鮮勞動黨總書記、國務委員長金正恩對中國的國事訪問已經結束並取得圓滿成功，雙方最高領導人進行長時間深入交流，為兩國關係作出頂層設計；金正恩在王滬寧陪同下訪問天津，稱中國發展為朝方提供典範。韓國統一部向國會匯報，認為朝中藉今次訪問進一步鞏固戰略關係。香港電台及新華社均有報道。",
+          "time_hkt": "2026-12-03T15:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880192-20261203.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880185-20261203.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880181-20261203.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "烏克蘭以數百架無人機反擊　俄方稱一夜間擊落900多架",
+          "summary": "在俄羅斯對烏克蘭的日間襲擊造成至少24人死亡並損壞德國駐基輔大使館後，烏克蘭隔夜向俄羅斯發射數百架無人機；俄國防部稱在超過20個地區及克里米亞擊落918架，莫斯科近郊銷毀66架，羅斯托夫州超過70架並影響郊區列車服務。香港電台及法新社均有報道。",
+          "time_hkt": "2026-12-03T14:50:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1880186-20261203.htm"
+            },
+            {
+              "name": "法新社",
+              "url": "https://www.afp.com/en/ukraine-hits-russia-hundreds-drones"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "謝赫·哈西娜推遲12月16日返孟加拉　稱仍擬於年底前回國",
+          "summary": "被罷黜的孟加拉前總理謝赫·哈西娜表示，原定12月16日返國的計劃將延後，但仍打算在12月31日前回國，並未公布行程；孟加拉現政府則要求以引渡方式返國。印度快報及今日印度均有報道。",
+          "time_hkt": "2026-12-03T15:34:00+08:00",
+          "sources": [
+            {
+              "name": "印度快報",
+              "url": "https://indianexpress.com/article/india/sheikh-hasina-return-bangladesh-december-31-10989591/"
+            },
+            {
+              "name": "今日印度",
+              "url": "https://www.indiatoday.in/world/story/sheikh-hasina-postpones-december-16-bangladesh-return-says-will-be-back-before-december-31-3052550-2026-12-03"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "印尼將與中國合作興建3座智慧城市　普拉博沃稱希望媲美深圳",
+          "summary": "印尼總統普拉博沃星期四表示，印尼將於2027年3月與中國合作，在爪哇島開建3座新智慧城市，並希望有關城市能像中國創科樞紐深圳；他並稱印尼考慮在靠近新加坡的巴淡或民丹島設立國際金融中心，以及發現價值超過2000億美元的新稀土礦藏。香港電台引述路透社報道。",
+          "time_hkt": "2026-12-03T12:50:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm"
+            }
+          ],
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "韓股高收逾3%　連升6個交易日",
+          "summary": "韓股連升6個交易日，星期四收市升逾3%，首爾綜合指數收報5518點，升169點，升幅3.17%。",
+          "time_hkt": "2026-12-03T14:58:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880183-20261203.htm"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "日股高收近2%　連升6個交易日",
+          "summary": "日股連升6個交易日，星期四收市升近2%，日經平均指數收報61609點，升977點，升幅1.61%。",
+          "time_hkt": "2026-12-03T14:56:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880182-20261203.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "滬深股市反覆向下　創業板跌近1%",
+          "summary": "滬深股市星期四反覆下跌收市，上證綜合指數收報3664點，跌3點或0.1%；深證成份指數報11035點，跌27點或0.25%；創業板指數報2464點，跌19點或0.8%。",
+          "time_hkt": "2026-12-03T15:25:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880190-20261203.htm"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "headline": "台股高收近2%",
+          "summary": "台灣股市星期四收市升近2%，加權指數收報42043點，升791點，升幅1.92%。",
+          "time_hkt": "2026-12-03T13:56:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880178-20261203.htm"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "headline": "日圓一度失守161水平　分析料當局未必會干預匯市",
+          "summary": "美元持續強勢，美元兌日圓一度升穿161日圓，較早時報160.83日圓；據報日本財務大臣片山皋月與美國財長貝森特星期四將舉行線上會議。光大證券國際策略師湯麗鴻認為，強美元令日圓走弱，但相信日本未必出手干預匯市，並預計日圓至明年1月將於大約158至162水平徘徊。",
+          "time_hkt": "2026-12-03T12:05:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880170-20261203.htm"
+            }
+          ],
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指半日跌190點　成交不足900億元",
+          "summary": "港股連跌3日，恒生指數星期四早段曾升至22711點，其後轉跌，半日收報22472點，跌190點或0.84%，成交約857.2億元；科技指數報3515點，跌0.69%，部分汽車、消費及中資金融股向下。",
+          "time_hkt": "2026-12-03T12:17:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880171-20261203.htm"
+            }
+          ],
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "多家科技巨頭呼籲盡快改用後量子加密　美國當局警告密碼系統受威脅",
+          "summary": "OpenAI、Anthropic、Cloudflare、Microsoft、Google、Oracle及Apple等發表聯署，敦促機構盡快遷移至可抵禦量子計算解密的後量子密碼學標準；有關呼籲正值美國國家安全局警告，領先人工智能公司的一些發現對保護敏感資料的加密系統構成重大威脅。香港電台及半島電視台均有報道。",
+          "time_hkt": "2026-12-03T14:45:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1880179-20261203.htm"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+            },
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
