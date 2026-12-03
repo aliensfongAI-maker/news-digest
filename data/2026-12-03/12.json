@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-03",
+  "hour": "12",
+  "updatedAt": "2026-12-03T12:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "蔡天鳳案陪審團開始退庭商議　須達至最少6比2大多數裁決",
+          "summary": "蔡天鳳被謀殺及碎屍案星期四在高等法院續審，暫委法官祁彥輝完成引導後，由7男1女組成的8人陪審團於上午10時17分退庭商議；有效裁決須達一致、7比1或最少6比2的大多數，三名被告否認謀殺罪、承認阻止合法埋葬屍體罪。香港01及東方日報均有報道。",
+          "time_hkt": "2026-12-03T10:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417628/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%99%AA%E5%AF%A9%E5%9C%98%E9%96%8B%E5%A7%8B%E9%80%80%E5%BA%AD%E5%95%86%E8%AD%B0%E8%A3%81%E6%B1%BA-%E9%A0%88%E9%81%94%E8%87%B3%E6%9C%80%E5%B0%916%E6%AF%942%E5%A4%A7%E5%A4%9A%E6%95%B8%E8%A3%81%E6%B1%BA"
+            },
+            {
+              "name": "東方日報",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261203/bkn-20261203104141454-1203_00822_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "警方偵破紅磡劫案涉及逾200隻勞力士錶市值1200萬元　7人被捕",
+          "summary": "紅磡紅鸞道海灣軒前日發生行劫案，一名39歲意大利籍男子的行李箱被搶，內有約221隻勞力士手錶、估值約1200萬元；西九龍總區刑事總部警司程知仁表示，警方累計拘捕7名16至45歲男子，涉嫌行劫及協助罪犯，其中3人逃往內地後在深圳被截獲，並起回5隻手錶。香港電台、香港01及無線新聞均有報道。",
+          "time_hkt": "2026-12-03T11:12:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880166-20261203.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417589/%E7%B4%85%E7%A3%A1-1200%E8%90%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%8A%AB%E6%A1%88-%E8%AD%A6%E5%86%8D%E6%8B%98%E6%8D%955%E5%90%8D%E6%B6%89%E6%A1%88%E7%94%B7%E5%AD%90-%E7%B4%AF%E8%A8%887%E4%BA%BA%E8%A2%AB%E6%8D%95"
+            },
+            {
+              "name": "無線新聞",
+              "url": "https://news.tvb.com/tc/1209826-%E7%B4%85%E7%A3%A1%E6%90%B6%E8%A1%A8%E6%A1%88%E8%AD%A6%E6%96%B9%E6%8B%98%E4%B8%83%E7%94%B7%E6%B6%89%E8%A1%8C%E5%8A%AB%E5%8F%8A%E5%8D%94%E5%8A%A9%E7%BD%AA%E7%8A%AF"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "食環署人員涉嫌集體偷懶　袁旭健：不排除採取任何紀律處分",
+          "summary": "食環署署長袁旭健在香港電台節目《千禧年代》表示，對署內逾10名小販管理職系人員（最高級為首席小販管理主任）涉嫌借獲批工會會議處理私人事務、擅離職守並多次蓄意隱瞞感到失望，因事件可能涉刑事成分已報警，並不排除採取任何適用的紀律處分；他又宣布短期措施，要求人員開會後盡快返回崗位並交代實際開會時間。",
+          "time_hkt": "2026-12-03T09:52:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880149-20261203.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "李家超：正擬定一系列優惠政策　吸引具潛力產業落戶北都",
+          "summary": "行政長官李家超在香港總商會一個論壇表示，當局正加快北部都會區發展，並擬定一系列提供財政鼓勵的優惠政策，以吸引具潛力產業落戶；他又指「內地企業出海專班」已協助超過360間內地企業在港設立或拓展業務，「貿易單一窗口」將於明年全面實施，香港人工智能研發院亦將於本月運作。",
+          "time_hkt": "2026-12-03T10:20:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880154-20261203.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "人造草皮疑令鞋履染色　西九管理局要求場地營運商徹底檢查",
+          "summary": "有市民到西九文化區參加演唱會時懷疑人造草皮令鞋履染上綠色，西九文化區管理局表示，相關活動前日在竹翠公園舉行，由場地營運商以短期租約負責日常營運，管理局已敦促營運商全面調查、徹底檢查場地、採取改善措施並提交報告。",
+          "time_hkt": "2026-12-03T10:55:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880161-20261203.htm"
+            }
+          ],
+          "rank": 18
+        },
+        {
+          "headline": "調查指近六成本港中學生曾目睹網絡欺凌　人工智能加劇問題",
+          "summary": "非政府組織SideBySide向6所中學共1833名學生進行調查，發現約58%曾目睹網絡欺凌、約21%曾遭受網絡欺凌，而約76%施凌者本身也曾是受害者；該組織代表指人工智能令改圖欺凌更容易，並呼籲加強精神健康支援及預防教育工作。南華早報有報道。",
+          "time_hkt": "2026-12-03T08:30:08+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/education/article/3376622/most-students-witnessed-cyberbullying-study-finds-ai-having-huge-effect"
+            }
+          ],
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "以國團結黨貝內特反對組建依賴阿拉伯裔政黨聯盟支持的少數派政府",
+          "summary": "以色列前總理、團結黨領導人貝內特發表聲明，反對組成依賴阿拉伯裔政黨聯盟「聯合名單」外部支持的少數派政府，稱這是他與正直黨領導人艾森科特組閣時絕不逾越的紅線，為艾森科特在限期前組閣增添變數。香港電台及半島電視台均有報道。",
+          "time_hkt": "2026-12-03T09:30:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880155-20261203.htm"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "美國上訴法院推翻暫停執行令　堡壘胡德槍擊案兇手可被處死",
+          "summary": "美國聯邦第十巡迴上訴法院星期三裁定，下級法院批准暫停執行前陸軍少校哈桑（Nidal Hasan）死刑的做法屬法律錯誤，因而撤銷暫停令，使軍方可以繼續執行其因2009年在德州堡壘胡德基地槍殺13人而被判的死刑；裁決料將再被上訴至最高法院。半島電視台及法國24均有報道。",
+          "time_hkt": "2026-12-03T09:45:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "美國最高法院審理半自動步槍禁令是否違憲",
+          "summary": "美國最高法院星期三就多項禁止AR-15等半自動步槍的州法律是否違反憲法第二修正案聽取陳詞，法官對有關禁令的合憲性顯得意見分歧；原告律師援引2008年Heller案，主張這類「廣泛使用」的槍械應受憲法保護。半島電視台有報道。",
+          "time_hkt": "2026-12-03T10:18:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "胡塞武裝巡航導彈殘骸擊中利雅得辦公大樓　沙地稱4人受傷",
+          "summary": "沙地阿拉伯主導的聯盟表示，一枚被攔截的也門胡塞武裝巡航導彈殘骸擊中首都利雅得一幢辦公大樓，造成4人受傷。半島電視台有報道。",
+          "time_hkt": "2026-12-03T08:00:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "headline": "全球11月平均氣溫首次高出工業化前水平2度",
+          "summary": "歐盟氣候監測機構哥白尼的初步數據顯示，今年11月全球平均氣溫較工業化前水平高出2.05度，成為有紀錄以來首個整月突破攝氏2度升溫基準的月份，科學家指氣候變化疊加厄爾尼諾是主因，亦令2026年很有機會成為其中一個最熱年份。澳洲廣播公司有報道。",
+          "time_hkt": "2026-12-03T09:16:57+08:00",
+          "sources": [
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-03/world-breaches-2c-for-first-time-ever/107455224"
+            }
+          ],
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "人民幣中間價創近4年半新高",
+          "summary": "人民幣兌美元中間價報6.7052，較上日上調27點子，創近4年半新高，但較市場預測偏弱近450點子。香港電台有報道。",
+          "time_hkt": "2026-12-03T09:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880145-20261203.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "日股半日升逾1%　日經指數報61468點",
+          "summary": "日本股市上午收市，日經平均指數報61468點，升835點，升幅1.38%。",
+          "time_hkt": "2026-12-03T10:48:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880159-20261203.htm"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "headline": "內地11月服務業PMI升至51.4",
+          "summary": "標普全球編製的內地服務業採購經理指數11月升至51.4，高於10月的50.8，顯示服務業活動進一步擴張，但新業務及新出口訂單增速放緩，用工數量為4月以來首次下跌。",
+          "time_hkt": "2026-12-03T10:37:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880156-20261203.htm"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "headline": "潘功勝稱將評估人工智能對經濟增長及金融穩定的影響",
+          "summary": "中國人民銀行行長潘功勝在與國際貨幣基金組織的高級別會議上表示，將繼續加強研究、分析評估人工智能對經濟增長、貨幣政策和金融穩定的影響，並完善人工智能企業融資支持體系；他同時警告，部分國家人工智能投資高度依賴高風險借貸，相關風險可能透過金融市場跨境傳導。",
+          "time_hkt": "2026-12-03T10:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880153-20261203.htm"
+            }
+          ],
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "香港11月採購經理指數跌至49.2　重返收縮區間",
+          "summary": "標普全球編製的香港11月採購經理指數跌至49.2，低於10月的50.2，重返收縮區間，新訂單在過去4個月內第3度收縮，企業連續8個月精簡人手，對未來一年經營信心維持負面。",
+          "time_hkt": "2026-12-03T09:34:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880143-20261203.htm"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "headline": "積金局行政總監Cheng Yan-chee據報明年6月退休　擬投身舞台表演",
+          "summary": "據南華早報引述多名消息人士報道，強制性公積金計劃管理局行政總監Cheng Yan-chee將於明年6月任期屆滿後退休、不打算續任，計劃重投舞台表演及導演工作；為免主席與行政總監同年換人，主席Ayesha Macpherson Lau的任期據報將在明年3月屆滿後至少延長一年，積金局及政府發言人拒絕評論。",
+          "time_hkt": "2026-12-03T08:00:14+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/banking-finance/article/3376585/mpfa-boss-set-retire-next-year-focus-acting-career-sources"
+            }
+          ],
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "美國國會議員指Nvidia總法律顧問證詞與黃仁勳說法矛盾",
+          "summary": "美國眾議院外交委員會及中國問題委員會領導層在星期三約9小時聆訊Nvidia總法律顧問泰特（Tim Teter）後表示，其部分說法與行政總裁黃仁勳星期二約11小時的閉門證詞存在矛盾；議員又指，與黃仁勳沒有親屬關係的Megaspeed高管黃樂，曾在黃仁勳隨特朗普訪華期間向他要求一份在中國的政府關係職位。The Verge、紐約時報及衛報均有報道。",
+          "time_hkt": "2026-12-03T09:38:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "OpenAI撤回切斷SpaceX旗下Grok Build使用其模型的計劃",
+          "summary": "OpenAI星期三宣布，已與SpaceX達成新協議，將繼續向SpaceX早前收購的人工智能編程產品Grok Build（前稱Cursor）提供其模型，並擴大Astra模型的使用，撤回原先擬切斷供應的決定。TechCrunch有報道。",
+          "time_hkt": "2026-12-03T08:04:00+08:00",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "英國擬禁止醫院、學校及發電廠等向黑客支付贖金",
+          "summary": "英國政府公布計劃，將禁止醫院、學校、地方議會、發電廠及鐵路公司等受公帑資助機構及關鍵國家基礎設施營運商，向勒索軟件或敲詐攻擊的黑客支付贖金，違者可被罰款，當局希望藉此提高網絡抗禦力並掌握威脅規模。英國廣播公司有報道。",
+          "time_hkt": "2026-12-03T08:52:38+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "headline": "內地人工智能學者在港反駁放慢前沿研發的呼籲",
+          "summary": "在香港舉行的國際人工智能合作與治理論壇上，鵬城實驗室主任高文等內地學者回應OpenAI及Anthropic行政總裁近日呼籲放慢前沿人工智能發展步伐的說法，強調「發展是第一位」，不應僅因風險就限制發展，並主張監管應聚焦系統可信度。南華早報有報道。",
+          "time_hkt": "2026-12-03T09:30:15+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research"
+            }
+          ],
+          "rank": 21
+        }
+      ]
+    }
+  ]
+}
