@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-04",
+  "hour": "04",
+  "updatedAt": "2026-12-04T04:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "敘利亞4名軍官包括海軍司令在沙特身亡　官員其後指遭胡塞武裝襲擊",
+          "summary": "敘利亞及沙特官方先稱，包括海軍司令穆罕默德·薩烏德少將在內的4名敘利亞軍官，在沙特海軍基地聯合演習期間身亡；其後多名敘利亞官員向路透社表示他們死於也門胡塞武裝襲擊，胡塞方面亦宣稱攻擊了沙特西南部營地。英國廣播公司、美聯社及紐約時報均有報道。",
+          "time_hkt": "2026-12-04T01:09:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.com/news/articles/cmwy8161dg59o"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "俄羅斯召見英法大使　指貝安德與馬克龍有意延長俄烏戰事　英法斥通話紀錄偽造",
+          "summary": "俄羅斯因一份據稱是英國首相貝安德與法國總統馬克龍的通話紀錄而召見兩國駐俄大使，批評兩人有意拖延戰事至2029年；克里姆林宮稱不質疑紀錄真偽，英法雙方均指有關通話紀錄是偽造。香港電台、英國廣播公司及法國24均有報道。",
+          "time_hkt": "2026-12-04T00:51:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880252-20261204.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "美軍將領：500名國際部隊人員料60日內部署至加沙",
+          "summary": "負責國際穩定部隊的美軍少將傑弗斯在以色列表示，預料500名部隊人員將於未來60日內部署至加沙，成員主要來自科索沃、摩洛哥、阿爾巴尼亞、埃及及約旦，並計劃在拉法建立基地。半島電視台及衛報均有報道。",
+          "time_hkt": "2026-12-04T01:10:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "德國宣布召見俄羅斯大使　抗議駐基輔使館附近遇襲受損",
+          "summary": "德國外長瓦德富爾宣布召見俄羅斯駐德大使，指德國駐基輔大使館附近遭飛行物擊中、使館嚴重受損但無人傷亡，批評俄方行為無法接受，並強調目前未清楚事件是否具針對性，德方不會被恐嚇。香港電台及德國之聲均有報道。",
+          "time_hkt": "2026-12-04T00:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880250-20261204.htm"
+            },
+            {
+              "name": "德國之聲",
+              "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": []
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "黃仁勳參議院公開聽證：稱無將受限制晶片售予據信會輸華的客戶",
+          "summary": "英偉達行政總裁黃仁勳在美國參議院銀行委員會公開聽證會上表示，相信公司沒有把受限制晶片出售給據信會轉運至中國的客戶，並否認曾與婚外情對象分享敏感或機密信息；兩黨議員就其誠信及國家安全風險提出質詢。香港電台、衛報及紐約時報均有報道。",
+          "time_hkt": "2026-12-04T00:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880251-20261204.htm"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "YouTube TV基本計劃月費上調7美元至89.99美元",
+          "summary": "YouTube將YouTube TV基本計劃月費由82.99美元上調7美元至89.99美元，公司稱是為應付內容成本上升並繼續投資平台功能，類型套餐價格不變，上一次加價約在兩年前。Variety、The Verge及TechCrunch均有報道。",
+          "time_hkt": "2026-12-04T00:30:00+08:00",
+          "sources": [
+            {
+              "name": "Variety",
+              "url": "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}
