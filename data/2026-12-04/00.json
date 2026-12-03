@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-04",
+  "hour": "00",
+  "updatedAt": "2026-12-04T00:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "政府稱有潛逃海外人士假借社會議題企圖「以災亂港」　籲各界警惕",
+          "summary": "保安局發言人在國家憲法日前夕表示，危害國家安全的風險並未完全消除，政府最近留意到有潛逃海外的多名人士及組織通過當地媒體或網絡聯繫本地網絡、假借社會議題煽動情緒，企圖「以災亂港」，籲社會各界時刻警惕。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-03T22:59:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300798.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880243-20261203.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "水務署完成七姊妹道緊急鹹水管維修　沖廁水晚上約10時半恢復正常",
+          "summary": "水務署表示，經工程團隊搶修，北角七姊妹道緊急鹹水管維修工程已完成，附近一帶沖廁水供應於星期四晚上約10時半恢復正常，團隊正進行路面修復，爭取星期五早上繁忙時間前重開受影響道路。香港電台及香港01均有報道。",
+          "time_hkt": "2026-12-03T23:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880245-20261203.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60417938/%E9%B0%82%E9%AD%9A%E6%B6%8C%E4%B8%83%E5%A7%8A%E5%A6%B9%E9%81%93%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E5%8B%99%E7%BD%B2-%E6%B2%96%E5%BB%81%E6%B0%B4%E4%BE%9B%E6%87%89%E5%90%8C%E6%99%9A%E6%81%A2%E5%BE%A9%E6%AD%A3%E5%B8%B8"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "25歲男子感染猴痘情況穩定　列輸入個案",
+          "summary": "衞生防護中心正調查一宗猴痘輸入個案，涉及一名25歲男子，他上月25日起發燒、其後身體多處出現皮疹，已到瑪嘉烈醫院接受隔離治療，情況穩定，潛伏期內曾於香港以外地方有高風險性接觸；本月暫錄得1宗輸入個案。香港電台及香港01均有報道。",
+          "time_hkt": "2026-12-03T21:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880233-20261203.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417960/%E7%8C%B4%E7%97%98-25%E6%AD%B2%E7%94%B7%E5%AD%90%E4%B8%8B%E8%BA%AB%E5%87%BA%E7%9A%AE%E7%96%B9%E8%AD%89%E6%84%9F%E6%9F%93-%E6%BD%9B%E4%BC%8F%E6%9C%9F%E5%9C%A8%E6%B5%B7%E5%A4%96%E6%9C%89%E9%AB%98%E9%A2%A8%E9%9A%AA%E6%80%A7%E6%8E%A5%E8%A7%B8"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "陳健波上任後首訪公立醫院　到屯門及天水圍醫院視察",
+          "summary": "新任醫院管理局主席陳健波星期四到屯門醫院及天水圍醫院視察，與員工會面交流，了解臨床服務壓力點、人手及不同醫療單位的困難，並參觀神經醫學中心及智慧醫療項目，表明將繼續走訪不同公立醫院。香港電台及香港01均有報道。",
+          "time_hkt": "2026-12-03T22:58:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880241-20261203.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60417979/%E9%86%AB%E7%AE%A1%E5%B1%80%E4%B8%BB%E5%B8%AD%E9%99%B3%E5%81%A5%E6%B3%A2%E4%B8%8A%E4%BB%BB%E5%BE%8C%E9%A6%96%E8%A8%AA%E5%85%AC%E7%AB%8B%E9%86%AB%E9%99%A2-%E5%86%80%E8%88%87%E5%89%8D%E7%B7%9A%E4%BA%A4%E6%B5%81%E8%A7%A3%E6%B1%BA%E4%BA%BA%E6%89%8B%E9%9B%A3%E9%A1%8C"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "將軍澳南家庭醫學診所開幕　提供預防篩查至慢病管理全人護理",
+          "summary": "醫院管理局將軍澳南家庭醫學診所星期四舉行開幕典禮，成為西貢區內醫管局轄下第四間家庭醫學診所，醫務衞生局副局長范婉雯稱診所屬智慧型家庭醫學診所，提供由預防篩查至慢病管理的全人護理。政府新聞公報及香港電台均有報道。",
+          "time_hkt": "2026-12-03T20:27:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300517.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880231-20261203.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "天文台擬明夏推AI熱帶氣旋概率預報　研天氣預報延長至14天",
+          "summary": "天文台計劃明年夏季推出結合多個人工智能及數值天氣預報模式的熱帶氣旋概率預報，展示未來9天熱帶氣旋在西北太平洋及南海出現的機會，並首次涵蓋可能形成的熱帶氣旋；同時籌備加強大雨概率預報，計劃加設3台天氣雷達，並研究把天氣預報期由9天延長至14天。香港電台有報道。",
+          "time_hkt": "2026-12-03T20:50:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880232-20261203.htm"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "headline": "網上片段小巴司機被質疑載客時送外賣　運輸署稱營辦商已警告司機",
+          "summary": "網上流傳片段顯示有小巴司機被乘客質疑載客途中派送外賣，運輸署表示已要求九龍專線小巴第44S號線營辦商敦促司機專注駕駛、按編定路線及班次提供服務，該營辦商已對涉事司機作出警告。香港電台有報道。",
+          "time_hkt": "2026-12-03T21:50:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880235-20261203.htm"
+            }
+          ],
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普否認計劃撤換防長赫格塞思　指報道毫無根據",
+          "summary": "美國總統特朗普在社交平台稱，《華盛頓郵報》指他正考慮撤換國防部長赫格塞思的報道虛假且毫無根據，並表示對赫格塞思的工作表現非常滿意；該報早前引述知情人士指，他在感恩節假期曾向朋友和顧問徵詢潛在接替人選。香港電台、半島電視台及Politico均有報道。",
+          "time_hkt": "2026-12-03T21:52:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880240-20261203.htm"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth"
+            },
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/03/trump-defends-pete-hegseth-01190984"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "法國氣象局：2026年為有紀錄以來最熱一年　全國均溫15度",
+          "summary": "法國氣象局局長施瓦茨表示，2026年全國平均氣溫達15度，較前工業時期高約3.3度，已可確認是有紀錄以來最熱的一年，並形容這預示未來氣候；生態轉型部長指年內約10萬公頃森林被焚，同創歷史紀錄。法國24有報道。",
+          "time_hkt": "2026-12-03T21:01:00+08:00",
+          "sources": [
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/france/20261203-france-records-2026-as-hottest-year-ever-with-temperatures-averaging-15%C2%B0c"
+            }
+          ],
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美國上星期新申領失業援助人數意外降至18.1萬人",
+          "summary": "美國上星期新申領失業援助人數意外降至18.1萬人，按星期減少1萬人，低於市場預期的約19.5萬人，四周平均值降至19.4萬人；截至11月21日，持續申領人數增至173萬人。香港電台及美聯社均有報道。",
+          "time_hkt": "2026-12-03T21:52:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880236-20261203.htm"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "ISM：美國11月非製造業PMI升至55.8　新訂單指數創近5年新高",
+          "summary": "美國供應管理協會公布，11月非製造業採購經理指數意外升至55.8，高於10月的54.5，市場原先預期維持不變；新訂單分項指數由55.9升至61.9，創近5年高位，就業指數則由51.4跌至48.9。香港電台有報道。",
+          "time_hkt": "2026-12-03T23:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880242-20261203.htm"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "美國10月工廠訂單按月增加1%　高過預期",
+          "summary": "美國10月工廠訂單按月增加1%，高過市場預期的0.4%，扣除運輸後增長1.3%；經修訂後，10月耐用品訂單按月增長0.2%，扣除運輸後增長0.5%。香港電台有報道。",
+          "time_hkt": "2026-12-03T23:27:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880244-20261203.htm"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "headline": "美股初段向下　道指跌近1%",
+          "summary": "美股開市後初段向下，道瓊斯指數較早時報50822點，跌434點，跌幅0.85%；納斯達克指數報24617點，跌71點或0.29%；標準普爾500指數報7366點，跌34點或0.46%。香港電台有報道。",
+          "time_hkt": "2026-12-03T22:45:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880239-20261203.htm"
+            }
+          ],
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "黃仁勳出席參議院聽證會　承認相信有晶片被走私海外",
+          "summary": "輝達行政總裁黃仁勳星期四出席美國參議院銀行委員會公開聽證會，回應主席斯科特提問時表示，遺憾地相信有電腦連同輝達晶片被走私海外；民主黨參議員沃倫在開場發言中指責他多年來就對華晶片銷售及走私問題說謊，並質疑公司與特朗普政府的關係。半島電視台、TechCrunch及美聯社均有報道。",
+          "time_hkt": "2026-12-03T21:00:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/jensen-huang-nvidia-congress-da122cf25a7d0532bc2c5c2cf8b04634"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "歐盟初步認定Meta違反《數碼服務法》　未能有效阻擋詐騙廣告",
+          "summary": "歐盟委員會星期四公布初步認定，Meta未有充分評估及減低Facebook和Instagram上的詐騙廣告風險，包括以人工智能生成或篡改、冒充公眾人物推銷虛假投資的廣告，違反《數碼服務法》；若最終成立，最高可被罰款相當於全球營業額6%。CNBC及歐盟委員會均有報道。",
+          "time_hkt": "2026-12-03T20:14:00+08:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/meta-faces-hefty-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers.html"
+            },
+            {
+              "name": "歐盟委員會",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
