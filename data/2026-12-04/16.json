@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-04",
+  "hour": "16",
+  "updatedAt": "2026-12-04T16:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "蔡天鳳案三被告謀殺罪成　依例判囚終身",
+          "summary": "高等法院7男1女陪審團一致裁定鄺港傑及鄺球謀殺罪成，並以7比1裁定鄺港智罪成，暫委法官祁彥輝依例判3人終身監禁，形容案件是屠殺、指鄺球是幕後推手；3人另就阻止合法埋葬屍體罪分別判囚3年9個月至7年，同期執行。香港電台、香港01、南華早報、BBC、衛報及美聯社均有報道。",
+          "time_hkt": "2026-12-04T12:00:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880322-20261204.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415628/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E9%84%BA%E6%B8%AF%E6%99%BA%E4%B8%89%E7%88%B6%E5%AD%90%E5%85%A8%E9%83%A8%E7%BD%AA%E6%88%90-%E5%AE%98%E6%96%A5%E4%B8%8D%E6%98%AF%E8%AC%80%E6%AE%BA%E6%98%AF%E5%B1%A0%E6%AE%BA-%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/abby-choi-hong-kong-murder-verdict-efa433552c87548983963c2251ce3cd2"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "李家超稱學界凝聚維護國安力量　盼學生掌握國家安全知識",
+          "summary": "行政長官李家超在全港學界國家安全常識挑戰賽2026/27啟動禮以視像致辭，指維護國家安全只有進行時、沒有完成時，並指近年參賽學校和學生人數屢創新高，期望學生掌握國安知識，成為「一國兩制」事業的主動建設者。香港電台及政府新聞公報有報道。",
+          "time_hkt": "2026-12-04T14:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880323-20261204.htm"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400244.htm"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "中大條例修訂　議員關注撤銷學位準則",
+          "summary": "立法會議員關注《香港中文大學條例》修訂後撤銷學位的準則，校長查逸超表示校方在現有條例下已有權撤銷學位，修訂並非新增權力，並指過去60年只曾撤學位一次。香港經濟日報有報道。",
+          "time_hkt": "2026-12-04T14:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4235773/%E4%B8%AD%E5%A4%A7%E6%A2%9D%E4%BE%8B%E4%BF%AE%E8%A8%82%EF%BD%9C%E8%AD%B0%E5%93%A1%E9%97%9C%E6%B3%A8%E4%BF%AE%E4%BE%8B%E5%BE%8C%E6%92%A4%E9%8A%B7%E5%AD%B8%E4%BD%8D%E6%BA%96%E5%89%87%E3%80%80%E6%9F%A5%E9%80%B8%E8%B6%85%EF%BC%9A%E9%81%8E%E5%8E%BB60%E5%B9%B4%E5%8F%AA%E6%9B%BE%E6%92%A4%E5%AD%B8%E4%BD%8D%E4%B8%80%E6%AC%A1"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "40多名駐港領事參觀皇崗口岸　卓孝業：大樓象徵兩地互聯互通",
+          "summary": "40多名駐港領事參觀重建後的皇崗口岸，保安局副局長卓孝業表示口岸工作日日均客流約9萬人次、周末約15萬，上周末更錄得約16萬人次單日新高，並指「合作查驗、一次放行」模式象徵兩地互聯互通。香港電台有報道。",
+          "time_hkt": "2026-12-04T13:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880311-20261204.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "許樹昌：夏季與冬季流感季節重疊機會高",
+          "summary": "衞生防護中心數據顯示本港流感活躍程度仍高於基線，中大呼吸系統科講座教授許樹昌指因社區對甲型H1N1抵抗力較弱，加上天氣轉涼和聖誕新年人流增加，夏季與冬季流感季節重疊機會高，但除非有新變種流入，否則嚴重程度未必提高，並呼籲未接種者盡快打針。香港電台有報道。",
+          "time_hkt": "2026-12-04T12:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880304-20261204.htm"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "headline": "海洋公園成功繁殖瀕危瓦拉塔泥龜　正商討或送返原生地",
+          "summary": "海洋公園表示，去年及今年接收兩批經走私被充公的墨西哥原生瓦拉塔泥龜後，成功繁殖下一代，其中1隻經210天孵化於今年6月出世，另有7隻仍在孵化，園方正與墨西哥商討或送返原生地。香港電台有報道。",
+          "time_hkt": "2026-12-04T13:09:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880307-20261204.htm"
+            }
+          ],
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "印尼巴布亞騷亂釀至少62死",
+          "summary": "印尼警方表示，巴布亞多地自周二起爆發騷亂，已造成至少62人死亡，其中高地省瓦梅納據報有39人死亡、69人受傷，起因是有關18名巴布亞學生在蘇拉威西抗議中被殺的傳言（警方稱為謠言），總統普拉博沃已下令調查。澳洲廣播公司有報道。",
+          "time_hkt": "2026-12-04T14:45:00+08:00",
+          "sources": [
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "以色列正直黨領導人艾森科特與盟友就盡快組閣達成共識",
+          "summary": "以色列時報報道，正直黨領導人艾森科特已與其他政黨盟友及團結黨部分議員，就盡快組建新政府的指導原則和後續步驟達成共識；團結黨領袖貝內特早前反對依賴阿拉伯政黨外部支持的少數派政府，但該黨6名議員其後表示將繼續與艾森科特談判。香港電台有報道。",
+          "time_hkt": "2026-12-04T14:16:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880313-20261204.htm"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "中澳高級別對話第十次會議在悉尼舉行",
+          "summary": "中澳高級別對話第十次會議在悉尼舉行，約40名雙方代表出席；中方代表團轉述李肇星書面致辭，指兩國關係已走出低谷並保持穩定發展，澳方團長、前貿易部長埃默森則表示應妥善管控分歧，不應讓分歧定義雙邊關係。香港電台有報道。",
+          "time_hkt": "2026-12-04T13:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880306-20261204.htm"
+            }
+          ],
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "亞股收市普遍向下　韓股挫5%　日經跌穿6萬點",
+          "summary": "首爾綜合指數收市急挫276點或5.01%，報5241點，結束6連升；日經指數低收1665點或2.7%，報59944點，跌穿6萬點並結束6連升；台股跌2.57%，滬指收報3618點、跌1.24%，創業板指數跌4.48%。香港電台有報道。",
+          "time_hkt": "2026-12-04T15:31:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880319-20261204.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880316-20261204.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880324-20261204.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "印度央行出乎意料加息半厘　指標利率升至6厘",
+          "summary": "印度儲備銀行將指標利率上調0.5厘至6厘，加幅超出市場預期的0.25厘，並指整體通脹率已升穿6%，通脹壓力日益根深蒂固，若有需要或再加息。香港電台有報道。",
+          "time_hkt": "2026-12-04T15:16:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880320-20261204.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "美股將延長交易時間　納指及紐交所擬每日交易23小時",
+          "summary": "香港電台引述，美國納斯達克及紐約交易所將於12月6日起推行每星期5日、每日23小時交易，僅在美國東部時間晚上8時至9時休市1小時；分析指港股與美股時段重疊，或增加個別港股的操作空間。",
+          "time_hkt": "2026-12-04T12:09:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880301-20261204.htm"
+            }
+          ],
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "深港通開通10周年　許正宇：兩地資本市場互聯互通仍大有可為",
+          "summary": "財經事務及庫務局局長許正宇在深圳出席深港通開通10周年活動時表示，今年首3季北向交易日均成交約1800億元人民幣、南向近450億港元，並指會繼續推動機制擴容和產品創新。香港電台有報道。",
+          "time_hkt": "2026-12-04T12:58:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880305-20261204.htm"
+            }
+          ],
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "OpenAI據報第四季年化營收較內部目標低近20%",
+          "summary": "外媒引述消息指，OpenAI截至11月底年化營收約500億美元，較公司對第四季的內部目標低近20%，自第三季末以來銷售增長放緩，最新模型市場表現亦較預期平淡，消息傳出後亞洲人工智能相關股份受壓。東網有報道。",
+          "time_hkt": "2026-12-04T14:19:00+08:00",
+          "sources": [
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261204/bkn-20261204141946238-1204_00842_001.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "MiniMax推出M4模型　股價一度飆升逾四成",
+          "summary": "內地人工智能企業MiniMax推出新一代旗艦模型M4，稱可與華為、阿里巴巴等國產晶片兼容並降低高頻寬記憶體依賴，港股開市後股價一度急升逾40%，半日仍升逾27%。南華早報、東網及香港電台有報道。",
+          "time_hkt": "2026-12-04T12:00:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261204/bkn-20261204100013211-1204_00842_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880302-20261204.htm"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}
