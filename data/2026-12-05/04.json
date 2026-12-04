@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-05",
+  "hour": "04",
+  "updatedAt": "2026-12-05T03:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "香港會計師公會部分資訊系統被惡意入侵　約11萬人資料外洩",
+          "summary": "香港會計師公會表示於12月4日獲悉一宗網絡安全事故，初步確認部分資訊系統曾遭黑客惡意入侵，約11萬名現會員、前會員及學生會員的姓名、身份證明文件號碼、聯絡地址、電話號碼及電郵地址等資料被未經授權存取及盜取；公會已啟動事故應變機制，加強防火牆及網絡監察並重設相關密碼，同時已向警方報案及通報個人資料私隱專員公署和會計及財務匯報局，受影響範圍仍待進一步確認，將以電郵通知受影響人士。香港會計師公會、香港電台、香港01及英文虎報均有報道。",
+          "time_hkt": "2026-12-05T02:14:00+08:00",
+          "sources": [
+            {
+              "name": "香港會計師公會",
+              "url": "https://www.hkicpa.org.hk/zh-HK/News/News-Release/20261204_Data-Security-Incident"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880375-20261205.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418429/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-11%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9"
+            },
+            {
+              "name": "英文虎報",
+              "url": "https://www.thestandard.com.hk/news/article/350511/Data-breach-at-HK-accountants-body-compromises-personal-info-of-110000-members"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "前特朗普顧問博爾頓因不當處理機密資料被判監禁六個月",
+          "summary": "曾於特朗普首個任期出任美國國家安全顧問、其後轉為批評者的約翰·博爾頓，因非法保留機密國防資料並以非政府帳號向親屬傳送載有最高機密資訊的日記式紀錄，被馬里蘭州聯邦法官西奧多·莊（Theodore Chuang）判處監禁六個月，並須繳付早前已協議的225萬美元罰款，檢控官原先要求判監五年；現年78歲的博爾頓已於6月認罪，須於明年2月8日自行到監獄報到。英國廣播公司、美聯社及美國全國廣播公司財經頻道均有報道。",
+          "time_hkt": "2026-12-05T02:35:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "古巴國家主席譴責小型飛機在哈瓦那上空投擲傳單　指公然侵犯領空",
+          "summary": "古巴國家主席迪亞斯卡內爾譴責有飛機公然侵犯古巴領空，批評屬明顯挑釁，危害國家安全與領土完整，並指事件發生在針對古巴的敵對行動不斷升級的背景下；有報道指當地時間星期五，一架小型飛機在首都哈瓦那上空低空掠過，投下要求自由選舉等內容的傳單。香港電台、紐約時報、美國全國公共廣播電台及半島電視台均有報道。",
+          "time_hkt": "2026-12-05T01:14:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880372-20261205.htm"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
+            },
+            {
+              "name": "美國全國公共廣播電台",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "英法譴責克宮有關兩國領袖通話紀錄的指控屬「新低」　堅稱並無該通話",
+          "summary": "英國及法國發表聯合聲明，強烈否認首相貝安德與總統馬克龍曾有被指洩露的通話，形容克宮的指控及召見兩國駐俄大使的做法是「克里姆林宮的新低」，屬轉移視線的拙劣虛假資訊；有關被指於10月16日達成延長烏克蘭戰事至2029年、並討論加里寧格勒及克里米亞的「通話紀錄」最先以日文在Medium流傳，英方大使在被召見時表明「當然是偽造」。英國廣播公司、衛報及紐約時報均有報道。",
+          "time_hkt": "2026-12-05T01:30:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "艾森科特首輪組閣期限周日結束　內塔尼亞胡再籲組建聯合政府並作讓步",
+          "summary": "獲授權組建以色列新政府的正直黨領導人艾森科特，首輪組閣期限將於星期日結束，看守總理、利庫德集團領導人內塔尼亞胡再發視像聲明呼籲組建聯合政府，表示願意在輪任總理安排中較後出任總理，並承諾成立由雙方選定法官的國家調查委員會，以及凍結司法改革；以色列傳媒形容此屬「180度改變立場」，但據報艾森科特主導的陣營已在議會提出多項相似法案。香港電台、紐約時報及衛報均有報道。",
+          "time_hkt": "2026-12-05T01:47:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880373-20261205.htm"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "以軍稱在敘利亞南部緩衝區擊斃六名武裝人員　敘利亞當局展開調查",
+          "summary": "以色列軍方表示，部隊在敘利亞南部安全區附近發現六名武裝人員後，出動直升機、坦克及炮兵予以擊斃，並稱對方曾以輕武器擊中一架攻擊直升機造成輕微損毀，以軍無人受傷；敘利亞官方通訊社引述，大馬士革正調查有武裝組織涉嫌試圖進入以色列佔領區，並已聯絡美國及國際調解方，強調維持停火線穩定。半島電視台、法新社及紐約時報均有報道。",
+          "time_hkt": "2026-12-05T01:28:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "世界經濟論壇理事會一致通過邀請拉加德出任主席　擬明年3月中下旬上任",
+          "summary": "世界經濟論壇理事會星期五一致通過，邀請現任歐洲中央銀行行長克里斯蒂娜·拉加德出任主席，並建議她在明年3月中下旬就任，確切日期仍待確定，並須符合歐洲央行相關程序；拉加德將於2027年2月7日卸任歐洲央行行長，現任聯合主席芬克及霍夫曼將在過渡期間繼續履職。世界經濟論壇、美聯社及紐約時報均有報道。",
+          "time_hkt": "2026-12-05T02:17:00+08:00",
+          "sources": [
+            {
+              "name": "世界經濟論壇",
+              "url": "https://www.weforum.org/media/wef-votes-to-offer-position-of-chair-to-christine-lagarde"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/christine-lagarde-world-economic-forum-switzerland-ecb-fb46298e6778b85c45fcd6315525a5d5"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "伊坎企業股價急挫近兩成　一度下跌逾三成　據報債權人聘請律師商討受壓債務",
+          "summary": "美國活躍投資者卡爾·伊坎旗下的伊坎企業星期五股價急挫，一度下跌逾三成，收市前仍跌近兩成；彭博引述知情人士報道，債權人正諮詢律師事務所Davis Polk，並醞釀簽署合作協議以便統一行動，同時向財務顧問公司Lazard徵詢意見，該公司2027年5月尚有逾14億美元債券到期，債務已處於困境水平。美國全國廣播公司財經頻道及路透社均有報道。",
+          "time_hkt": "2026-12-05T03:28:00+08:00",
+          "sources": [
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.streetinsider.com/Reuters/Carl+Icahns+firm+hits+record+low+after+report+bondholders+hire+advisers+amid+debt+selloff/27438960.html"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "庫克及蘇姿丰等出席台積電亞利桑那廠第五階段動土　特朗普預期發言",
+          "summary": "台積電星期五為位於美國亞利桑那州鳳凰城、總值約2,650億美元的園區展開第五階段動土，行政總裁魏哲家、蘋果行政總裁庫克、超微行政總裁蘇姿丰，以及博通和高通行政總裁等均有出席，美國總統特朗普及商務部長盧特尼克亦預期在典禮上發言；庫克表示，該廠2026年將為蘋果生產超過1億顆先進晶片，蘇姿丰則稱超微已付運數百萬顆在亞利桑那製造的EPYC數據中心處理器。美國全國廣播公司財經頻道有報道。",
+          "time_hkt": "2026-12-05T03:08:00+08:00",
+          "sources": [
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    }
+  ]
+}
