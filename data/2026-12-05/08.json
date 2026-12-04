@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-05",
+  "hour": "08",
+  "updatedAt": "2026-12-05T07:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普追授爵士樂歌手比莉·荷莉戴死後特赦　撤銷其1947年毒品控罪",
+          "summary": "美國總統特朗普向已故爵士樂歌手比莉·荷莉戴追授特赦，撤銷其1947年因藏有麻醉品而被判監禁一年零一日的聯邦控罪；美國司法部表示，這項大多屬象徵性質的特赦於星期三簽發、星期五公布，距她1959年44歲去世將近70年，特朗普本週亦已發出數十項赦免。英國廣播公司、美聯社及哥倫比亞廣播公司均有報道。",
+          "time_hkt": "2026-12-05T04:57:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/trump-pardons-billie-holiday-2e920130d0ed865c5f0af51ebbdec099"
+            },
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "美軍一架F-16戰機在霍爾木茲海峽墜毀　機師獲無人艇救起",
+          "summary": "美國全國廣播公司引述知情官員報道，一架單座F-16戰機星期五在霍爾木茲海峽執行例行巡邏時墜毀，機師安全彈出後由一艘美軍無人艇救起，正被送返岸上接受治療，目前情況穩定；失事原因仍在調查，暫時未能確定是否涉及敵對火力，《華爾街日報》率先報道此事。美國全國廣播公司、美聯社及香港電台均有報道。",
+          "time_hkt": "2026-12-05T06:28:00+08:00",
+          "sources": [
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880387-20261205.htm"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股收市納指跌2.37%　Nvidia挫近8%",
+          "summary": "美股星期五收市向下，據報OpenAI收入增長低於內部目標，加上Nvidia前景受壓，市場再對人工智能商業化回報感到憂慮；納斯達克指數收報24186點，跌586點或2.37%，標準普爾500指數跌108點或1.47%，道瓊斯指數跌396點或0.77%，Nvidia收市跌近8%，超微跌8%，微軟跌近4%，亞馬遜跌近2%，全星期道指及標指變動不大，納指則升0.24%。香港電台及英國廣播公司均有報道。",
+          "time_hkt": "2026-12-05T06:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880380-20261205.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "巴菲特兒子證實父親星期四低調舉殯　安葬家鄉奧馬哈",
+          "summary": "巴郡前董事長巴菲特本月1日離世、享年96歲，其兒子霍華德向美聯社證實，父親的葬禮已於星期四低調舉行，出席者包括他的三名子女及在世妹妹；美聯社引述奧馬哈墓地工作人員表示，巴菲特已安葬於其首任妻子蘇珊同一墓園，霍華德並稱生前摯友稍後會籌辦紀念活動，預計明年巴郡股東大會將有公開追悼環節。美聯社及香港電台均有報道。",
+          "time_hkt": "2026-12-05T06:08:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/warren-buffett-burial-death-ec8d5d8297f05c34b547b7387fec8084"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880377-20261205.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "油價低收逾1%　布蘭特期油跌穿92美元",
+          "summary": "國際油價受美國11月非農就業職位減少，以及美國原油庫存增加的數據拖累，倫敦布蘭特期油2月合約收報每桶91.63美元，跌1.31美元或1.41%，紐約期油1月合約收報每桶83.15美元，跌1.21美元或1.43%。香港電台有報道。",
+          "time_hkt": "2026-12-05T05:53:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880379-20261205.htm"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Nvidia證實延遲提交季度報告　指內部財務監控存在重大缺陷",
+          "summary": "Nvidia星期五表示，由於董事會正就行政總裁黃仁勳的私人關係及是否涉及違反出口管制等展開獨立調查，公司無法在限期內提交截至10月25日季度的10-Q報告，並計劃在五日寬限期內、即下星期三或之前補交；公司同時承認內部財務報告監控存在重大缺陷，包括高級管理層未能建立適當的「自上而下」管控文化，以及未有按操守守則申報相關關係，股價當日已跌近8%，盤後再跌。美國全國廣播公司財經頻道、衛報及美聯社均有報道。",
+          "time_hkt": "2026-12-05T05:50:00+08:00",
+          "sources": [
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
