@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-05",
+  "hour": "00",
+  "updatedAt": "2026-12-05T00:05:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "醫衞局推五項網絡安全措施　為高風險醫健通機構提供一次性AI掃描",
+          "summary": "醫務衞生局公布五項網絡安全支援措施，以加強醫健通及連通的公私營醫療資訊系統防護，包括聯同創新科技及工業局探討與香港網絡安全事故協調中心合作，為高風險醫健通登記醫護提供者就經互聯網存取並處理個人資料的重要系統提供一次性人工智能保安掃描，並將設立援助熱線、強化供應商管理及加強資訊共享；局方指早前涉及醫療機構的網絡安全事件並不涉及醫健通，該系統運作正常。政府新聞公報、香港電台及南華早報均有報道。",
+          "time_hkt": "2026-12-04T18:26:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400569.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880358-20261204.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3376928/hong-kong-considers-free-cyber-scans-medical-institutions-using-ehealth-system"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "警方於萬宜水庫東壩打擊的士濫收車資　拘捕兩名司機",
+          "summary": "警方昨日及今日在萬宜水庫東壩一帶喬裝乘客，打擊的士濫收車資，拘捕兩名分別44歲及66歲的男的士司機，涉嫌收取超過訂明收費率的的士租用費；其中一名司機接載喬裝人員由東壩前往西貢市中心並索取500港元，兩人已獲准保釋候查，分別須於本月下旬及明年1月上旬向警方報到。香港電台及點新聞均有報道。",
+          "time_hkt": "2026-12-04T22:44:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880366-20261204.htm"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/04/AP6b12d8a2e4b076e7d571f4e5.html"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "海關羅湖檢獲37隻懷疑非法進口活雀鳥　拘捕一名內地男子",
+          "summary": "香港海關今日在羅湖管制站入境大堂截查一名44歲抵港內地男旅客，在其行李的鳥籠內檢獲37隻懷疑非法進口活雀鳥，估計市值約3.9萬元，男子隨即被捕，案件轉交漁農自然護理署跟進；根據《公眾衞生（動物及禽鳥）規例》，沒有有效健康證明書而進口禽鳥，最高可被罰款2.5萬元。政府新聞公報、香港電台及香港01均有報道。",
+          "time_hkt": "2026-12-04T21:08:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400676.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880363-20261204.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418404/44%E6%AD%B2%E5%85%A7%E5%9C%B0%E6%BC%A2%E6%B6%89%E9%9D%9E%E6%B3%95%E9%80%B2%E5%8F%A337%E9%9A%BB%E6%B4%BB%E9%B3%A5-%E8%97%8F%E8%A1%8C%E6%9D%8E%E5%85%A7%E9%97%96%E7%BE%85%E6%B9%96%E9%97%9C%E5%8F%A3%E9%81%AD%E6%B5%B7%E9%97%9C%E6%8B%98%E6%8D%95"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "13名食環署人員涉串謀詐騙被捕　全部獲准保釋下月向警方報到",
+          "summary": "13名食環署人員（12男1女，年齡介乎38至59歲）涉嫌騙取批准後擅離職守，以串謀詐騙被捕，全部人已獲准保釋候查，須於明年1月上旬至中旬向警方報到。香港電台、文匯報及香港01均有報道。",
+          "time_hkt": "2026-12-04T21:06:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880359-20261204.htm"
+            },
+            {
+              "name": "文匯報",
+              "url": "https://www.wenweipo.com/a/202612/04/AP6b12b3a7e4b028ec0196c82c.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418330/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2-%E8%A2%AB%E6%8D%9513%E4%BA%BA%E7%8D%B2%E5%87%86%E4%BF%9D%E9%87%8B-%E6%98%8E%E5%B9%B41%E6%9C%88%E4%B8%8A%E6%97%AC%E5%A0%B1%E5%88%B0"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普為黃仁勳辯護　稱看過聽證會後不見犯罪成分",
+          "summary": "美國總統特朗普在英偉達行政總裁黃仁勳出席參議院聽證會的次日為其辯護，表示觀看聽證會後認為「當然沒有犯罪成分」，又稱晶片是「世界上最強大的武器」，並說不希望看到沒有黃仁勳的英偉達會怎樣，其立場與國會兩黨議員的批評形成對比。英國廣播公司、美國全國廣播公司財經頻道及衛報均有報道。",
+          "time_hkt": "2026-12-04T22:12:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "法國歸還「人類動物園」六名原住民遺骸　事隔約134年",
+          "summary": "法國將六名19世紀末在巴黎「人類動物園」被展出後去世的原住民遺骸交還法屬圭亞那，總統馬克龍形容這是「真相之舉」，距離事發約134年；衛報、半島電視台及美聯社均有報道。",
+          "time_hkt": "2026-12-04T21:55:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/france-colonialism-indigenous-museums-suriname-french-guiana-ab2dde9222a0e4ef249887ad0d3b601d"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美國11月非農就業職位意外減少6000個　失業率降至4%",
+          "summary": "美國11月非農就業職位意外減少6000個，遠遜市場預期的增加約9萬個，失業率由10月的4.1%降至4%；9月及10月新增職位合計下調7.8萬個，其中10月由16.5萬修訂至14.4萬、9月由6萬大幅修訂至3000，私人市場僅增6000個、政府部門減少1.2萬個，數據為下周聯儲局議息增添變數。香港電台、英國廣播公司、金融時報及南華早報均有報道。",
+          "time_hkt": "2026-12-04T21:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880364-20261204.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+            },
+            {
+              "name": "金融時報",
+              "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美股初段納指跌近1.5%　Nvidia傳遲交季報急挫逾7%",
+          "summary": "美股周五初段個別發展，納斯達克指數較早時報24404點，跌368點或1.49%，標普500指數報7350點，跌55點或0.75%，道指則升139點或0.27%；有傳Nvidia或會推遲向美國證交會提交季度財務報告，股價急挫逾7%，人工智能相關股份亦受OpenAI營收未達內部目標的消息拖累。香港電台、金融時報及MarketWatch均有報道。",
+          "time_hkt": "2026-12-04T22:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880367-20261204.htm"
+            },
+            {
+              "name": "金融時報",
+              "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美國12月密歇根大學消費者信心指數初值升至55.7　高過預期",
+          "summary": "美國密歇根大學12月消費者信心指數初值升至55.7，高過市場預期的53，亦高於11月終值51.5；現況指數初值升至50.8，預期指數初值升至58.8，消費者1年及5年通脹預期初值分別降至3.5%及3.2%。香港電台有報道。",
+          "time_hkt": "2026-12-04T23:20:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880369-20261204.htm"
+            }
+          ],
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "國泰延長取消往返杜拜及利雅得客運航班至2027年3月27日",
+          "summary": "國泰航空因應中東局勢最新發展，把往返杜拜及利雅得的客運航班暫停期由原定的明年1月31日延長至2027年3月27日（包括當日），受影響旅客可重新預訂機票、更改航點或申請退款，貨運航班復航時間則繼續檢視。香港電台及國泰航空均有報道。",
+          "time_hkt": "2026-12-04T21:17:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880361-20261204.htm"
+            },
+            {
+              "name": "國泰航空",
+              "url": "https://www.cathaypacific.com/cx/zh_HK/latest-news/flight-disruptions/middle-east-passenger-services.html"
+            }
+          ],
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "科技企業與英王公布「鄧弗里斯府原則」　同意十項人工智能發展指引",
+          "summary": "英王查理斯三世在白金漢宮公布「鄧弗里斯府原則」，Nvidia、Google及Microsoft等科技企業同意一套共十項、以人為本的人工智能發展自願原則，內容包括保障環境、確保人工智能服務人類等；原則由Ditchley Foundation草擬，並以今年9月英王在蘇格蘭鄧弗里斯府召集的峰會命名。英國廣播公司、衛報及Politico均有報道。",
+          "time_hkt": "2026-12-04T20:39:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
+            },
+            {
+              "name": "Politico",
+              "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "阿里巴巴向全球科學家開放Qwen驅動的科研人工智能系統",
+          "summary": "阿里巴巴向全球科學家開放以通義千問（Qwen）驅動的科研人工智能系統「BermudaScope」（百慕大科研大模型系統），據介紹可協助提出假設、加入領域知識與實驗數據，並評估及調整研究方向，同時保留推理步驟及中間結果以供審視。南華早報及新華社均有報道。",
+          "time_hkt": "2026-12-04T21:30:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push"
+            },
+            {
+              "name": "新華社",
+              "url": "https://www.news.cn/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html"
+            }
+          ],
+          "rank": 10
+        }
+      ]
+    }
+  ]
+}
