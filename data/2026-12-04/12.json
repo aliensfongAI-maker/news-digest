@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-04",
+  "hour": "12",
+  "updatedAt": "2026-12-04T12:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "食環署人員涉集體偷懶　消息：13人涉串謀詐騙被捕",
+          "summary": "消息指警方就食環署小販管理人員涉嫌假借工會會議離崗處理私事，以串謀詐騙拘捕13人，包括12男1女、年齡介乎38至59歲；食環署已於11月16日報案，署長袁旭健昨日表示事件或涉蓄意欺詐。香港電台、南華早報、香港01、東網及am730均有報道。",
+          "time_hkt": "2026-12-04T09:32:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880292-20261204.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376792/police-arrest-13-suspicion-fraud-over-hawker-control-officers-union-leave"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418016/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2-%E6%B6%88%E6%81%AF-%E8%AD%A6%E6%96%B9%E6%8B%98%E6%8D%95%E6%B6%89%E4%BA%8B13%E4%BA%BA-%E6%B6%89%E4%B8%B2%E8%AC%80%E8%A9%90%E9%A8%99"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261204/bkn-20261204093341834-1204_00822_001.html"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/article/1067337"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "黃之鋒就勾結外國勢力案判刑提出上訴",
+          "summary": "前香港眾志秘書長黃之鋒上月承認串謀勾結外國或者境外勢力危害國家安全罪被判囚10年，其代表律師昨日就刑期提出上訴，案件編號CACC437/2026，暫未排期聆訊。香港01、法庭線及有線新聞均有報道。",
+          "time_hkt": "2026-12-04T11:34:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60418081/%E9%BB%83%E4%B9%8B%E9%8B%92%E8%AA%8D%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B%E6%A1%88%E5%9B%9A10%E5%B9%B4-%E9%BB%83%E5%B0%B1%E5%88%A4%E5%88%91%E6%8F%90%E5%87%BA%E4%B8%8A%E8%A8%B4"
+            },
+            {
+              "name": "法庭線",
+              "url": "https://thewitnesshk.com/%e9%bb%83%e4%b9%8b%e9%8b%92%e8%aa%8d%e4%b8%b2%e8%ac%80%e5%8b%be%e7%b5%90%e5%88%a4%e5%9b%9a10%e5%b9%b4-%e4%b8%8d%e6%9c%8d%e5%88%91%e7%bd%b0%e6%8f%90%e4%b8%8a%e8%a8%b4/"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531248/%E9%BB%83%E4%B9%8B%E9%8B%92%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B%E5%88%A4%E5%9B%9A10%E5%B9%B4-%E4%B8%8D%E6%9C%8D%E5%88%91%E6%9C%9F%E4%B8%8A%E8%A8%B4"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "蔡天鳳案陪審團續退庭商議　法官指殺人計劃可只涉兩被告",
+          "summary": "蔡天鳳被殺及肢解案陪審團今日繼續退庭商議，暫委法官祁彥輝回應陪審團查詢時表示，可在3名被告中判其中兩人謀殺罪成，但須按引導及證據考慮誰人參與有計劃殺害；若不確定其中1人有否參與，亦可判其無罪，暫未有裁決。香港電台有報道。",
+          "time_hkt": "2026-12-04T10:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880294-20261204.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "林定國主持國家憲法日升旗　指五年規劃體現高度自治",
+          "summary": "保安局及轄下紀律部隊在國家憲法日舉行升旗儀式，由律政司司長林定國主禮；他致辭指特區公布《第一個五年規劃》並對接國家「十五五」規劃，是在《憲法》和《基本法》確立的「一國兩制」框架下行使高度自治、自主規劃發展的體現。政府新聞公報、香港電台及南華早報均有報道。",
+          "time_hkt": "2026-12-04T08:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880276-20261204.htm"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120300600.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/politics/article/3376800/hong-kongs-5-year-plan-shows-autonomy-under-constitution-justice-chief-says"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "私營醫療收費透明度規例刊憲　私院明年8月31日起須設價單",
+          "summary": "政府將《私營醫療機構（收費透明度）規例》刊憲，規定持牌私家醫院等須向公眾提供價目資料，並向病人提供指明治療或程序的服務費用預算，相關條文將於2027年8月31日起先在私家醫院實施，日間醫療中心則於同年11月30日起實施，規例將於12月9日提交立法會作先訂立後審議。政府新聞公報有公布。",
+          "time_hkt": "2026-12-04T11:00:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400196.htm"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "塑膠飲料容器及紙包飲品盒責任制諮詢　每容器不少於0.1元回贈",
+          "summary": "政府就塑膠飲料容器及紙包飲品盒生產者責任計劃諮詢立法會，建議市民將容量介乎100毫升至2公升的容器退還至指定退還點可獲不少於0.1元現金或電子回贈，計劃擬2028年進入準備期、2029年適應期並於2031年全面推行，回收目標分階段由塑膠容器30%及紙包盒10%逐步提高至75%及50%。香港電台有報道。",
+          "time_hkt": "2026-12-04T11:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880297-20261204.htm"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "阮蘇少湄：北都電網骨幹已成形　明年中可分階段供電沙嶺數據中心",
+          "summary": "中華電力主席阮蘇少湄表示，北部都會區電網骨幹已經成形，為北都供電沒有問題，並以沙嶺數據中心為例，指其電力需求高達300兆瓦，預計明年中可分階段開始供電，即使未來再有3至4個類似規模的超算中心，供電亦完全沒有問題。香港電台有報道。",
+          "time_hkt": "2026-12-04T09:01:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880279-20261204.htm"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "headline": "運輸署：3條巴士線將行經整條6號幹線",
+          "summary": "中九龍繞道（九龍灣段）將於星期日上午7時通車，與油麻地段及將軍澳—藍田隧道組成6號幹線，運輸署表示城巴A28X、城巴795及九巴290E將行經全線，繁忙時段往來將軍澳與油麻地行車時間預計可縮短至約12分鐘，隧道全日劃一收費8元。香港電台有報道。",
+          "time_hkt": "2026-12-04T09:52:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880289-20261204.htm"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "headline": "社工註冊局修訂守則沒有「護人權」　許宗盛稱非刪除而是演繹問題",
+          "summary": "社工註冊局就《註冊社會工作者工作守則》修訂稿展開公眾諮詢，修訂稿刪除「社工有責任維護人權及促進社會公義」條文，主席許宗盛表示並非認為社工毋須維護人權，而是「人權」字眼抽象易生爭議，期望將責任聚焦於維護弱勢社群的平等權利和機會，並在合法合規前提下促進社會公平正義。香港電台有報道。",
+          "time_hkt": "2026-12-04T10:16:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880293-20261204.htm"
+            }
+          ],
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "委內瑞拉反對派領袖岡薩雷斯結束流亡返國",
+          "summary": "被反對派視為2024年總統選舉勝出者的埃德蒙多·岡薩雷斯結束流亡返回委內瑞拉，當地出現迎接場面；他此前因選舉爭議離開國家，今次返國正值委內瑞拉政局持續受國際關注。紐約時報及半島電視台均有報道。",
+          "time_hkt": "2026-12-04T10:36:00+08:00",
+          "sources": [
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "中方代表稱美以伊戰事不能繼續延宕　籲盡早實現全面停火",
+          "summary": "中國常駐聯合國代表傅聰在安理會「保護受武裝衝突影響的海員」公開辯論上表示，美以伊戰事不能繼續延宕，各方應盡早實現全面停火並通過談判化解爭端，盡早恢復霍爾木茲海峽正常安全通行，同時譴責針對平民的襲擊，強調船員及民用船隻不能成為武裝襲擊目標。香港電台有報道。",
+          "time_hkt": "2026-12-04T08:58:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880280-20261204.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "俄方警告除非美方釋放被扣俄記者將採取對等行動",
+          "summary": "莫斯科警告，除非美國釋放被扣押的俄羅斯國家媒體記者，否則將採取對等行動；此事正值美俄關係持續緊張，俄方早前已要求美方立即放人並道歉。半島電視台有報道。",
+          "time_hkt": "2026-12-04T11:27:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter"
+            }
+          ],
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "日股半日跌352點　日經指數報61257",
+          "summary": "東京股市先升後回，日經指數半日收報61257點，跌352點，跌幅0.57%。香港電台有報道。",
+          "time_hkt": "2026-12-04T10:55:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880295-20261204.htm"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "Anthropic將納入納斯達克100指數　12月21日生效",
+          "summary": "納斯達克宣布人工智能公司Anthropic將在12月年度調整中，按快速納入機制加入納斯達克100指數，於12月21日開市前生效；納斯達克公布有關安排，路透社及CNBC亦有報道。",
+          "time_hkt": "2026-12-04T10:18:00+08:00",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.investing.com/news/stock-market-news/anthropic-secures-nasdaq-100-spot-after-volatile-postipo-ride-5065933"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+            },
+            {
+              "name": "納斯達克",
+              "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+            }
+          ],
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指跌約155點報22382　成交逾千億元",
+          "summary": "恒生指數低開75點後轉跌，臨近正午報約22382點，跌約155點或0.7%，國企指數同步跌約0.7%，恒生科技指數跌約1%，成交逾1070億元。香港經濟日報及經濟通報價均有顯示。",
+          "time_hkt": "2026-12-04T11:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港經濟日報",
+              "url": "https://stock360.hkej.com/"
+            },
+            {
+              "name": "經濟通",
+              "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote.php?code=hsi"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "澳門舉辦大型人工智能及機械人博覽　冀抗衡拉斯維加斯CES",
+          "summary": "澳門舉辦大型人工智能及機械人展覽，正值中美科技限制持續，主辦方希望藉此提升澳門作為科技展覽目的地的地位，與美國拉斯維加斯消費電子展爭一日之長。南華早報有報道。",
+          "time_hkt": "2026-12-04T10:00:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs"
+            }
+          ],
+          "rank": 16
+        }
+      ]
+    }
+  ]
+}
