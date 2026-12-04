@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-04",
+  "hour": "08",
+  "updatedAt": "2026-12-04T08:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "港澳辦轉載大公報文章　指借災難亂港者必受懲治",
+          "summary": "國務院港澳辦網站轉載《大公報》一篇題為「借災亂港現鬼影　清除遺毒務求盡」的評論文章，指宏福苑大火後有人刻意挑撥居民與政府矛盾、打著追查真相旗號抹黑，手法與修例風波期間相似，並稱今日香港已非當年，借災難亂港者必受懲治。香港電台有報道。",
+          "time_hkt": "2026-12-04T06:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880265-20261204.htm"
+            }
+          ],
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "魯比奧向北約稱俄羅斯並非認真磋商烏克蘭和談",
+          "summary": "美國國務卿魯比奧在布魯塞爾向北約盟友表示，雖然俄方有參與談判，但並非認真就結束對烏戰爭達成協議，與總統特朗普及其和談代表庫什納、威特科夫指莫斯科希望達成協議的說法形成對比；國務院未即時回應，庫什納及威特科夫星期四繼續與英、法、德官員會面。華爾街日報率先報道，路透社亦有報道。",
+          "time_hkt": "2026-12-04T04:58:00+08:00",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.nst.com.my/world/world/2026/12/1591920/rubio-says-russia-not-serious-about-ukraine-peace-deal"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "特朗普簽署63項赦免及減刑　包括毒品及空氣法個案",
+          "summary": "美國總統特朗普星期四簽署63項赦免及減刑，是其本任期內除一月六日全面赦免以外單日最大規模寬免行動，對象包括毒品罪成者，以及9名因篡改車輛排放監測裝置而違反《清潔空氣法》被檢控的人士。美聯社、衛報及哥倫比亞廣播公司均有報道。",
+          "time_hkt": "2026-12-04T04:55:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/trump-pardons-commutations-drug-offenses-clean-air-ec32e26cc146f2be4aefcd6497714e25"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations"
+            },
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "克宮：若波蘭在烏克蘭領空擊落俄導彈將採取回應措施",
+          "summary": "克里姆林宮發言人佩斯科夫表示，若波蘭在烏克蘭領空擊落飛向北約的俄羅斯導彈及無人機，將屬高度對抗性決定，並迫使俄方採取「對稱」回應；該建議由波蘭向北約提出，美國國務卿魯比奧原則上不反對，但北約秘書長呂特稱盟國尚未達成共識。香港電台、POLITICO及《基輔獨立報》均有報道。",
+          "time_hkt": "2026-12-04T04:48:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880253-20261204.htm"
+            },
+            {
+              "name": "POLITICO",
+              "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/"
+            },
+            {
+              "name": "基輔獨立報",
+              "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "比特幣一度挫近14%　加密貨幣總市值跌破2萬億美元",
+          "summary": "比特幣星期四進一步急挫，一度下跌近14%、低見5.1萬美元以下，其後跌幅收窄至接近5.4萬美元，加密貨幣總市值跌破2萬億美元；市場憂慮現有加密技術受威脅，資金同時流入美元，美元指數升穿105。香港電台、半島電視台及美國全國廣播公司均有報道。",
+          "time_hkt": "2026-12-04T04:06:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880267-20261204.htm"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "特朗普簽署能源及基建審批改革法案　當局稱可望帶動1.5萬億美元投資",
+          "summary": "美國總統特朗普星期四簽署《2026年兩黨美國可負擔性與就業法》（H.R. 2347），簡化《國家環境政策法》等聯邦審批程序、擴大聯邦對跨州電力輸送的權限，並加快陸上及海上能源項目審批；行政當局稱有關改革可望釋出1.5萬億美元新能源投資，美聯社指法案亦關乎避免新建人工智能數據中心推高電費。美聯社有報道，白宮亦公布已簽署該法。",
+          "time_hkt": "2026-12-04T06:52:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc"
+            },
+            {
+              "name": "白宮",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美股收市個別發展　道指跌100點結束7日連升",
+          "summary": "美股星期四收市個別發展，道瓊斯指數曾跌逾520點，其後收復大部分失地，收報51156點，下跌100點或0.2%，結束7個交易日連升；納斯達克指數收報24773點，升84點或0.34%，標準普爾500指數收報7405點，微升4點或0.06%，網絡安全板塊因加密技術憂慮急升，但英偉達因行政總裁出席國會聽證會而下跌，限制科技股升幅。香港電台及CNBC均有報道。",
+          "time_hkt": "2026-12-04T06:08:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880260-20261204.htm"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "金價升逾2%　加密貨幣急挫帶動避險買盤",
+          "summary": "金價升逾2%，現貨金較早時報每盎司3741美元，升2.2%，紐約期金2月合約收報每盎司3770.9美元，升2.5%；加密貨幣急挫帶動避險資金流入黃金，加上較早前公布的就業數據偏弱及油價下跌，緩和市場對利率將更長時間維持高位的憂慮。香港電台有報道。",
+          "time_hkt": "2026-12-04T06:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880263-20261204.htm"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "油價回吐逾2.5%　布蘭特期油跌至93美元以下",
+          "summary": "國際油價連升兩日後回吐，倫敦布蘭特期油2月合約收報每桶92.94美元，跌2.39美元或2.5%，紐約期油1月合約收報每桶84.36美元，跌2.63美元或3%，因美國原油庫存增加及產量創歷史新高，抵銷市場對海灣地區油輪遇襲的擔憂。香港電台有報道。",
+          "time_hkt": "2026-12-04T06:35:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880261-20261204.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "歐洲三大指數微升　英股再創收市新高",
+          "summary": "歐洲三大指數靠穩收市，英國富時100指數收報10926點，升2點或0.02%，連續兩日創收市新高；法國CAC指數收報8365點，升6點或0.08%，德國DAX指數收報25812點，升11點或0.04%。香港電台有報道。",
+          "time_hkt": "2026-12-04T06:09:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880259-20261204.htm"
+            }
+          ],
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "摩根士丹利將香港樓價今年升幅預測由12%下調至9%",
+          "summary": "摩根士丹利因11月樓市成交偏軟，將香港住宅樓價今年升幅預測由12%下調至9%，並指本月生效的內地對外投資新規以及聯儲局動向令買家觀望；萊坊同樣預計2026年香港樓價升約8%，處於其原先預測區間下限。南華早報有報道。",
+          "time_hkt": "2026-12-04T07:00:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise"
+            }
+          ],
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "人工智能編程初創Cognition融資逾30億美元　估值達780億美元",
+          "summary": "開發編程代理Devin的美國人工智能初創Cognition宣布再融資逾30億美元，估值達780億美元，距離9月以480億美元估值融資僅約三個月，公司稱年化收入由近9億美元增至逾14億美元，本輪投資者包括Founders Fund、General Catalyst、Lightspeed、Khosla Ventures及Avenir。TechCrunch及Livemint均有報道，公司亦有公布。",
+          "time_hkt": "2026-12-04T04:13:00+08:00",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+            },
+            {
+              "name": "Livemint",
+              "url": "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html"
+            },
+            {
+              "name": "Cognition",
+              "url": "https://cognition.com/blog/cognition-at-78b"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    }
+  ]
+}
