@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-05",
+  "hour": "12",
+  "updatedAt": "2026-12-05T11:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "中九龍繞道九龍灣段明早7時啟用　六號幹線全線開通後往來將軍澳油麻地可縮至約12分鐘",
+          "summary": "中九龍繞道（九龍灣段）將於星期日早上7時啟用，標誌貫通將軍澳、九龍東及九龍西的六號幹線全線開通；財政司司長陳茂波與運輸及物流局局長陳美寶等星期六主持通車儀式，陳茂波表示繁忙時段往來將軍澳及油麻地的行車時間將由約65分鐘大幅縮減至約12分鐘，屆時有20條專營巴士線取道該幹線，並劃一收費8元。香港電台及政府新聞公報均有報道。",
+          "time_hkt": "2026-12-05T10:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880395-20261205.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500235.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "政府擬立法強制通報資料外洩　議員建議時限為72小時內",
+          "summary": "針對近日接連發生的個人資料外洩事件，政府日前提出18項強化措施，包括在未來三個月為約3000家機構提供一次免費人工智能保安掃描，並擬修例引入強制個人資料外洩通報機制及行政罰款；立法會議員吳傑莊建議參考其他經濟體經驗，將通報時限定為約72小時內，並指罰則宜分級分層，以顧及資源較少的小型企業，葛珮帆則建議清晰指引企業可收集及保留個人資料的範圍與時限。香港電台有報道。",
+          "time_hkt": "2026-12-05T10:41:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880401-20261205.htm"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "福建寧德高速隧道貨車起火　當局通報26人死亡",
+          "summary": "福建寧德市應急管理局通報，星期六凌晨左右，一輛重型貨車在瀋海高速福鼎市至霞浦縣方向的吉坑隧道內起火並產生大量濃煙，造成途經車輛人員被困，現場通報26人死亡，大火已被撲滅，事故路段暫未恢復通行，起因仍在調查；稍早中央電視台報道26人被困，其中22人確認死亡、4人送院。香港電台、美聯社及美國全國廣播公司均有報道。",
+          "time_hkt": "2026-12-05T10:33:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880399-20261205.htm"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958ecebf6ac71479e2f51"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美國最高法院拒絕暫緩處決胡德堡槍擊案凶手　陸軍擬在星期六執行槍決",
+          "summary": "美國最高法院星期五拒絕暫緩處決2009年德州胡德堡軍事基地槍擊案凶手尼達爾·哈桑，為星期六在同一基地以行刑隊執行死刑掃清障礙；這將是美國軍隊65年來首次處決，亦是第二次世界大戰後首次以槍決執行，哈桑當年槍殺13名士兵並打傷約30人。美國公民自由聯盟其後再提出人身保護令作最後司法挑戰，總統特朗普於10月已批准處決，國防部長赫格塞思一度計劃直播，其後因爭議取消。英國廣播公司、澳洲廣播公司及路透社均有報道。",
+          "time_hkt": "2026-12-05T09:16:12+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-05/fort-hood-shooter-nidal-hasan-tries-block-firing-squad-execution/107465446"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "武裝分子襲擊巴基斯坦Barrick銅金礦營地　挾持包括外籍人士在內的人質",
+          "summary": "巴基斯坦俾路支省首席部長布格蒂星期六表示，武裝分子襲擊加拿大Barrick Mining位於恰蓋縣Reko Diq銅金礦項目營地，並挾持包括外籍人士在內的多人質，安全部隊正展開拯救行動，官方聲明未有交代人質數目、國籍或是否有傷亡；Barrick證實遇襲，並稱正與當地當局合作應對。該礦是全球最大未開發銅金礦藏之一，尚未投產，近年該省分離武裝反覆襲擊礦場及外籍人員。半島電視台、紐約時報及路透社均有報道。",
+          "time_hkt": "2026-12-05T08:28:51+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": []
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "黃仁勳閉門作證逾250次稱「不記得」或「不知道」　下周四再出席情報委員會聽證",
+          "summary": "美國國會星期五公布Nvidia行政總裁黃仁勳較早前約11小時閉門證詞文本，他在過程中共說了「不記得」或「不知道」超過250次，眾議院外交事務委員會及中國問題特別委員會主席對他未能憶述基本事實表示嚴重關切；黃仁勳承認與據報被指涉及中國情報工作的前Megaspeed高層黃樂（Alice Huang）有私情，但否認洩露敏感資訊。美國眾議院情報委員會宣布，他將於12月10日再出席閉門聽證會，這將是他第三次在國會作證。香港電台、澳洲廣播公司及紐約時報等均有報道。",
+          "time_hkt": "2026-12-05T08:22:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880389-20261205.htm"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-05/nvidia-jensen-huang-could-not-recall-answers-hundreds-of-times/107465604"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
