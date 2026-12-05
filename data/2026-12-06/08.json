@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-06",
+  "hour": "08",
+  "updatedAt": "2026-12-06T07:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "中九龍繞道（九龍灣段）今早7時啟用　六號幹線全線開通劃一收費8元",
+          "summary": "中九龍繞道（九龍灣段）於星期日早上7時啟用，與油麻地段及將軍澳—藍田隧道貫通，標誌全長12.5公里的六號幹線全線開通，所有車輛全日劃一收費8元；新路段東接將藍隧道、西連油麻地段，當局預期繁忙時段往來將軍澳及油麻地行車時間可減至約12分鐘，城巴A28X當日起改經全線，城巴795及九巴290E則由星期一起改道，年底料有20條巴士線、每日約300班車使用全線或部分路段。星島頭條報道，有市民乘搭通車日開篷巴士體驗，由油麻地駛至日出康城約14分鐘、車流暢順。香港電台及星島頭條均有報道。",
+          "time_hkt": "2026-12-06T07:02:02+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880457-20261206.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3644780/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E9%A6%96%E6%97%A5%E9%80%9A%E8%BB%8A-%E5%B8%82%E6%B0%91%E9%A3%B2%E9%A0%AD%E5%95%96%E6%B9%AF%E6%90%B6%E5%85%88%E9%AB%94%E9%A9%97-%E7%AC%91%E8%A8%80%E5%AF%A6%E7%8F%BE%E5%9B%9B%E9%9A%A7%E5%88%86%E6%B5%81"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "伊朗革命衛隊稱霍爾木茲海峽5艘油輪爆炸起火　獨立消息尚未證實",
+          "summary": "伊朗伊斯蘭革命衛隊海軍星期六發表聲明，指東部霍爾木茲海峽有5艘被指違規的油輪發生爆炸並燃起大火，指控有關船隻關閉追蹤系統、走「未經授權」航線，並在進行船對船原油過駁；聲明未公布船名、船旗或傷亡情況，美聯社及德國之聲均指未能獨立核實伊方說法。半島電視台引述英國海事貿易行動處報告，星期五及六阿拉伯聯合酋長國附近亦接連發生多宗油輪遇襲或起火事件。半島電視台、美聯社及德國之聲均有報道。",
+          "time_hkt": "2026-12-06T07:34:18+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
+            },
+            {
+              "name": "德國之聲",
+              "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "曼吉奧尼就槍殺聯合健康行政總裁致歉稱「絕非英雄」　律師請求最高判囚25年",
+          "summary": "因2024年在紐約曼哈頓槍殺聯合健康保險行政總裁湯普森、已承認聯邦跟蹤致死罪名的28歲男子路易吉·曼吉奧尼，其律師於星期六向法庭提交文件，請求法官判處不超過25年監禁，並指雖然行兇屬蓄意，但不代表他「永遠無法改變或應終生監禁」；曼吉奧尼在致法官的信中向湯普森家屬及自己的家人致歉，寫道「我當然不是英雄」，又指外界對他的欽佩「既無根據亦不恰當」。控方表明將尋求終身監禁不得假釋，判刑日期定於12月18日。美聯社、英國廣播公司及澳洲廣播公司均有報道。",
+          "time_hkt": "2026-12-06T04:46:13+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/luigi-mangione-sentencing-letter-unitedhealthcare-ceo-ee2c93491a08803951b9185a26facd3a"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-06/mangione-asks-for-no-more-than-25-year-sentence-for-ceo-killing/107467000"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美國駐危地馬拉大使館警告　稱接獲可靠情報指MS-13計劃襲擊首都酒吧夜店",
+          "summary": "美國駐危地馬拉大使館星期六發出安全警示，指接獲「具體且可信」的情報，顯示MS-13幫派計劃襲擊危地馬拉城部分酒吧及夜店，範圍包括熱門旅遊區以及第4、9、10及16區，其中第9區靠近拉奧羅拉國際機場，第10及16區則為較富裕住宅區；大使館呼籲提高戒備。美聯社及哥倫比亞廣播公司均有報道。",
+          "time_hkt": "2026-12-06T04:53:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/guatemala-city-ms13-gang-attacks-us-embassy-3b4cdee771ae98a1ada48b90ffd052af"
+            },
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "澳洲新南威爾士州南岸懷疑鯊魚襲擊　救援人員正搜尋失蹤滑浪者",
+          "summary": "澳洲新南威爾士州救護車服務表示，星期日早上約7時45分接報納魯馬以南Handkerchief Beach懷疑發生鯊魚襲擊，警方、海事救援、救生員及救護人員正以陸地及海上方式搜尋一名據報失蹤的滑浪者，現場有證人向警方指當時見到鯊魚，救生員稱已尋回一塊滑浪板，達爾梅尼至伯馬吉一帶海灘已封閉，搜救仍在進行。澳洲廣播公司及衛報均有報道。",
+          "time_hkt": "2026-12-06T06:56:05+08:00",
+          "sources": [
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": []
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": []
+    }
+  ]
+}
