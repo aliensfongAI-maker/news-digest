@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-06",
+  "hour": "00",
+  "updatedAt": "2026-12-06T00:05:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "水務署電子申請系統遭黑客入侵　涉約1400名公司或團體用戶資料",
+          "summary": "水務署星期六公布，星期四傍晚獲悉電子申請系統遭黑客非法入侵，涉約1400名公司或團體用戶的公司名稱、聯絡人姓名、電話、地址及電郵等資料，不涉及個人用戶及身份證明文件；署方已切斷系統對外連接，向警方報案並通知私隱專員公署和數字政策辦公室，五項電子申請已暫停，又指黑客曾以系統電郵帳戶向至少兩名用戶發出載有驗證碼的電郵，事件是否涉及個人資料外洩仍在調查。政府新聞公報、香港電台、文匯報、香港01及星島頭條均有報道。",
+          "time_hkt": "2026-12-05T20:55:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500613.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880441-20261205.htm"
+            },
+            {
+              "name": "文匯報",
+              "url": "https://www.wenweipo.com/a/202612/05/AP6b140cbce4b028ec0196ea58.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418606/%E6%B0%B4%E5%8B%99%E7%BD%B2%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%9B%BE%E7%99%BC%E5%87%BA%E9%A9%97%E8%AD%89%E7%A2%BC%E9%9B%BB%E9%83%B5-%E6%8F%90%E9%86%92%E5%88%87%E5%8B%BF%E7%90%86%E6%9C%83"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3644692/%E6%B0%B4%E5%8B%99%E7%BD%B2%E9%9B%BB%E5%AD%90%E7%94%B3%E8%AB%8B%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%B6%89%E4%BA%8B%E7%B3%BB%E7%B5%B1%E8%BC%89%E6%9C%89%E7%B4%841400%E7%B3%BB%E7%B5%B1%E7%94%A8%E6%88%B6%E8%B3%87%E6%96%99"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "銅鑼灣74歲男子被小巴撞傷昏迷　司機涉危駕被捕",
+          "summary": "一輛小巴星期六傍晚約6時在銅鑼灣邊寧頓街北行右轉至怡和街交界，懷疑撞倒一名正在過馬路的74歲男子，傷者頭部受傷昏迷，被送往瑪麗醫院治理；68歲男司機涉嫌危險駕駛引致他人身體受嚴重傷害被捕，並已通過酒精測試。香港電台、文匯報、香港01及am730均有報道。",
+          "time_hkt": "2026-12-05T20:35:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880438-20261205.htm"
+            },
+            {
+              "name": "文匯報",
+              "url": "https://www.wenweipo.com/a/202612/05/AP6b13fa58e4b028ec0196e8d6.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418593/%E9%8A%85%E9%91%BC%E7%81%A374%E6%AD%B2%E7%BF%81%E6%8D%B1%E7%B6%A0van%E6%92%9E-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91-68%E6%AD%B2%E7%94%B7%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E6%A7%95%E8%A2%AB%E6%8D%95"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1067540/%E9%8A%85%E9%91%BC%E7%81%A374%E6%AD%B2%E7%BF%81%E8%A2%AB%E5%B0%8F%E5%B7%B4%E6%92%9E%E5%80%92%E6%98%8F%E8%BF%B7-68%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E6%A7%95%E8%A2%AB%E6%8D%95"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "馬鞍山信義新村村屋起火傳爆炸聲　消防救熄無人受傷",
+          "summary": "馬鞍山村路信義新村星期六晚上約8時有村屋起火並傳出爆炸聲，消防派出一條喉及一隊煙帽隊灌救，約半小時後將火救熄，初步無人受傷、毋須疏散，起火原因待查。香港電台、香港01、星島頭條及有線新聞均有報道。",
+          "time_hkt": "2026-12-05T21:39:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880445-20261205.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418610/%E9%A6%AC%E9%9E%8D%E5%B1%B1%E4%BF%A1%E7%BE%A9%E6%96%B0%E6%9D%91%E6%9D%91%E5%B1%8B%E8%B5%B7%E7%81%AB-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2%E6%BF%83%E7%85%99%E6%B2%96%E5%A4%A9-%E6%B6%88%E9%98%B2%E9%96%8B%E5%96%89%E6%95%91%E7%86%84"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3644699/%E9%A6%AC%E9%9E%8D%E5%B1%B1%E6%9D%91%E8%B7%AF%E8%B5%B7%E7%81%AB%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E6%B6%88%E9%98%B2%E9%96%8B%E5%96%89%E7%81%8C%E6%95%91"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/531769/%E9%A6%AC%E9%9E%8D%E5%B1%B1%E6%9C%89%E6%9D%91%E5%B1%8B%E8%B5%B7%E7%81%AB-%E4%B8%80%E5%BA%A6%E5%82%B3%E7%88%86%E7%82%B8%E8%81%B2-%E7%84%A1%E4%BA%BA%E5%8F%97%E5%82%B7"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "俄無人機襲擊札波羅熱聖誕樹人群　5人受傷包括兩名幼童",
+          "summary": "俄羅斯無人機星期六在烏克蘭札波羅熱市中心廣場，襲擊正在聖誕樹前拍照的人群，造成5人受傷，包括一名兩歲女童及其未滿一歲的弟弟；總統澤連斯基譴責襲擊卑鄙殘忍，並指當日全烏克蘭的俄軍無人機及導彈襲擊造成至少12人死亡、59人受傷。衛報、基輔獨立報、基輔郵報、烏克蘭真理報及每日電訊報均有報道。",
+          "time_hkt": "2026-12-05T23:34:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+            },
+            {
+              "name": "基輔獨立報",
+              "url": "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/"
+            },
+            {
+              "name": "基輔郵報",
+              "url": "https://www.kyivpost.com/post/92156"
+            },
+            {
+              "name": "烏克蘭真理報",
+              "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066195/"
+            },
+            {
+              "name": "每日電訊報",
+              "url": "https://www.telegraph.co.uk/world-news/2026/12/05/russian-drone-hits-ukrainian-children-christmas-gathering/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "胡塞武裝與沙特聯軍互相攻擊　費拉桑島碼頭遭導彈襲擊",
+          "summary": "也門胡塞武裝表示，首都薩那及西南部塔伊茲省等地星期六遭到空襲，多人死傷；沙特主導聯軍則稱成功攔截射向利雅得省的彈道導彈和無人機，並指紅海費拉桑島碼頭遭彈道導彈襲擊，造成有限物質損壞但無傷亡，警告將回應對民用設施的攻擊。香港電台、半島電視台、香港01及澳洲廣播公司均有報道。",
+          "time_hkt": "2026-12-05T20:31:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880439-20261205.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60418617/%E6%B2%99%E7%89%B9%E8%81%AF%E8%BB%8D%E8%88%87%E4%B9%9F%E9%96%80%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E4%BA%92%E7%82%B8-%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E6%8C%87%E6%94%BB%E6%93%8A%E5%88%A9%E9%9B%85%E5%BE%97%E9%87%91%E8%9E%8D%E5%8D%80"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "伊朗指美軍F-16在霍爾木茲海峽遭己方誤擊墜毀",
+          "summary": "伊朗武裝部隊發言人指，星期五在霍爾木茲海峽附近墜毀的美軍F-16戰機，是被美軍另一架F-16發射的導彈擊中，涉及美軍中央司令部操作失誤及錯誤識別；美方早前表示機師已被美軍無人艇救起、情況良好，特朗普則稱仍未清楚墜機原因。香港電台、澳洲廣播公司及法國24電視台均有報道。",
+          "time_hkt": "2026-12-05T21:13:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880442-20261205.htm"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188"
+            },
+            {
+              "name": "法國24電視台",
+              "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "比特幣星期六一度跌穿41,000美元　報跌約一成四",
+          "summary": "路透社引述數據指，比特幣星期六上午8時05分（美東時間）報約41,399.77美元，下跌約13.8%；美國全國廣播公司財經頻道其後報道，比特幣當日早段低見過40,906.74美元，其後回升，並指價格約一個月內已下跌約一半，市場關注人工智能對加密技術構成的風險。",
+          "time_hkt": "2026-12-05T21:15:00+08:00",
+          "sources": [
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/business/bitcoin-down-138-41399-6606826"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "倫敦示威者遊行要求規管人工智能",
+          "summary": "示威者星期六在倫敦市中心舉行「向機器進軍」遊行，由英國廣播公司廣播大廈出發，經牛津街前往唐寧街，要求政府規管人工智能，部分團體並要求暫停興建新數據中心。衛報有報道。",
+          "time_hkt": "2026-12-05T23:20:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    }
+  ]
+}
