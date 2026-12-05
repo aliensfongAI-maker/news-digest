@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-06",
+  "hour": "04",
+  "updatedAt": "2026-12-06T03:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "清水灣道獨立屋遭撬門爆竊　失約94萬元珠寶首飾及4隻手錶",
+          "summary": "警方星期六晚上約10時16分接獲一名42歲外籍男子報案，指其位於西貢清水灣道近打鼓嶺新村的獨立屋有一扇門被破壞，懷疑遭爆竊；警員到場初步點算後，相信失去共值約94萬元的珠寶首飾及4隻手錶，其中包括一隻勞力士，案件列作爆竊，交由將軍澳警區刑事調查隊第一隊跟進，暫未有人被捕；據了解事主為突尼斯籍並持有香港身份證。香港01、星島頭條及東網均有報道。",
+          "time_hkt": "2026-12-06T01:51:47+08:00",
+          "sources": [
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261206/bkn-20261206015147017-1206_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418635/%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%93%E7%8D%A8%E7%AB%8B%E5%B1%8B%E9%81%AD%E7%88%86%E7%AB%8A-42%E6%AD%B2%E7%94%B7%E6%90%8D%E5%A4%B1-94%E8%90%AC%E8%B2%A1%E7%89%A9-%E5%8C%85%E6%8B%AC%E5%8B%9E%E5%8A%9B%E5%A3%AB%E5%90%8D%E9%8C%B6"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3644775/%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%93%E7%8D%A8%E7%AB%8B%E5%B1%8B%E9%81%AD%E6%92%AC%E9%96%80%E7%88%86%E7%AB%8A-%E5%A4%B194%E8%90%AC%E5%85%83%E7%8F%A0%E5%AF%B6%E9%A6%96%E9%A3%BE%E5%8F%8A4%E9%9A%BB%E6%89%8B%E8%A8%B6"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美軍以行刑隊處決胡德堡槍擊案凶手哈桑　為1961年以來首次軍方處決",
+          "summary": "美國陸軍證實，2009年在德州胡德堡槍殺13名手無寸鐵士兵、另導致逾30人受傷的前陸軍精神科醫生尼達爾·哈桑，已於當地時間星期六下午1時17分被行刑隊處決，這是1961年以來首次美軍處決，亦是二次大戰結束以來美軍首次以行刑隊執行死刑；行刑隊由14名志願士兵組成，其中4人使用實彈、9人使用空包彈，另有1名負責軍官，共有55名遇害者親友等到場目睹，特朗普早前已取消原計劃的網上直播。英國廣播公司、半島電視台、衛報及澳洲廣播公司均有報道。",
+          "time_hkt": "2026-12-06T03:17:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "巴基斯坦礦場遇襲8名人質遇害　包括1名澳洲人及2名南非人",
+          "summary": "巴基斯坦政府表示，俾路支省雷科迪克銅金礦營地遇襲後，8名人質遇害，包括1名澳洲人、2名南非人及5名巴基斯坦平民，安全部隊擊斃全部7名槍手，另有1名士兵在交火中身亡、14人受傷，逾千名員工在救援行動中撤離；俾路支解放陣線宣稱責任並稱曾挾持46名人質，巴方指人質遭「冷血殺害」，並指控印度資助幕後網絡，新德里否認有關指責。英國廣播公司及哥倫比亞廣播公司均有報道。",
+          "time_hkt": "2026-12-06T02:08:07+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+            },
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "古特雷斯稱若美方尊重伊朗核權利霍爾木茲海峽可重開　阿拉格齊拒接受「非戰非和」",
+          "summary": "即將卸任的聯合國秘書長古特雷斯星期六在多哈表示，若伊朗重開霍爾木茲海峽，換取美國承認伊朗可在國內濃縮鈾並接受聯合國核查，美伊衝突可望解決；同期出席多哈論壇的伊朗外長阿拉格齊則強調，伊朗不接受「非戰非和」局面長期持續，更傾向外交解決，但談判會否繼續取決於美方是否認真，並指由美國主導的地區安全框架已經失敗，波斯灣安全須由地區各國合作保障。衛報及香港電台均有報道。",
+          "time_hkt": "2026-12-06T00:23:16+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880452-20261206.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "真主黨領袖宣布展開政治行動捍衛組織「存在」　稱無意對抗黎巴嫩軍隊",
+          "summary": "真主黨領袖納伊姆·卡西姆星期六發表電視講話，宣布展開廣泛且無限期的政治及民眾行動，以捍衛組織的「存在」，但表明無意對抗黎巴嫩軍隊；他的講話正值支持者連續多日抗議政府將13名涉嫌走私爆炸品的人士交由司法委員會審理，並指責當局試圖以司法手段取締「抵抗力量」、為以色列利益服務，黎巴嫩當局則誓言解除該組織武裝。英國廣播公司及半島電視台均有報道。",
+          "time_hkt": "2026-12-06T01:15:37+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "尼日利亞中部高原州村落遇襲　社區組織稱至少30人死亡",
+          "summary": "尼日利亞高原州巴克因拉迪一帶村落星期四至五遭武裝分子襲擊，代表貝羅姆族社區的組織星期六稱至少30人死亡，逾千所房屋及多座教堂被毀，數千人逃離；州政府及警方確認發生襲擊但未公布傷亡數字，州政府譴責並歸咎於「土匪」，襲擊者身份及動機仍未清楚。半島電視台引述法新社、安納多魯通訊社及路透社報道。",
+          "time_hkt": "2026-12-06T00:51:11+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "委內瑞拉反對派領袖馬查多車隊遇擲石　報道指無人受傷",
+          "summary": "委內瑞拉反對派領袖瑪麗亞·科里納·馬查多星期六前往西部波圖格薩州朝聖途中，其車隊遭被指為政府支持者的人群投擲瓶子、石塊及木棍，路透社引述消息指無人受傷，車隊其後繼續行程；全國新聞從業員工會指這是她10月返國以來首宗受威脅事件。半島電視台引述法新社及路透社報道。",
+          "time_hkt": "2026-12-06T01:00:39+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": []
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": []
+    }
+  ]
+}
