@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-06",
+  "hour": "20",
+  "updatedAt": "2026-12-06T20:02:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "消委會推「選擇資訊通」應用程式　提供產品測試並設人工智能消費精靈",
+          "summary": "消費者委員會推出流動應用程式「選擇資訊通」，在《選擇》月刊停印實體版後，每周提供最新產品測試、市場調查及投訴實錄，亦可免費查閱歷年網上版文章，並設支援兩文三語的聊天機械人「AI消費精靈」提供消費貼士與文章摘要；財政司司長陳茂波出席啟動禮時表示，消費環境已與50年前大不相同，期望程式讓市民及訪港旅客更快取得可靠資訊。香港電台、香港01、am730及香港經濟日報均有報道。",
+          "time_hkt": "2026-12-06T16:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880488-20261206.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418788/%E6%B6%88%E5%A7%94%E6%9C%83%E6%8E%A8-%E9%81%B8%E6%93%87%E8%B3%87%E8%A8%8A%E9%80%9A-app-%E6%AF%8F%E5%91%A8%E7%99%BC%E5%B8%83%E7%94%A2%E5%93%81%E6%B8%AC%E8%A9%A6-ai%E6%8F%90%E4%BE%9B%E6%B6%88%E8%B2%BB%E8%B2%BC%E5%A3%AB"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1067617/%E6%B6%88%E5%A7%94%E6%9C%83%E6%8E%A8-%E9%81%B8%E6%93%87%E8%B3%87%E8%A8%8A%E9%80%9A-%E6%AF%8F%E5%91%A8%E6%8F%90%E4%BE%9B%E6%9C%80%E6%96%B0%E8%B3%87%E8%A8%8A-%E8%A8%AD%E5%85%A9%E6%96%87%E4%B8%89%E8%AA%9Eai%E6%B6%88%E8%B2%BB%E7%B2%BE%E9%9D%88%E8%A7%A3%E7%AD%94%E7%96%91%E5%95%8F"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4236391/%E6%B6%88%E5%A7%94%E6%9C%83%EF%BD%9C%E3%80%8C%E9%81%B8%E6%93%87%E8%B3%87%E8%A8%8A%E9%80%9A%E3%80%8DAPP%E6%AD%A3%E5%BC%8F%E6%8E%A8%E5%87%BA%E3%80%80%E6%95%B4%E5%90%88%E6%AD%B7%E5%B9%B4%E6%96%87%E7%AB%A0%E3%80%80%E5%85%BC%E7%94%A8%E5%8F%AFAI%E5%9B%9E%E8%A6%86%E6%B6%88%E8%B2%BB%E8%B3%87%E8%A8%8A"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "新田公路近錦綉花園小巴剷落草叢　初步約11人受傷",
+          "summary": "一輛綠色專線小巴星期日下午近6時在新田青山公路潭尾段近錦綉花園大道迴旋處剷落草叢，初步約11人受輕傷，其後亦有報道指傷者約10至12人並已送院；有報道指事發前小巴曾與私家車相撞，意外原因仍在調查，現場部分行車線一度封閉。星島頭條、am730及香港經濟日報均有報道。",
+          "time_hkt": "2026-12-06T18:14:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3644940/%E6%96%B0%E7%94%B0%E9%8C%A6%E7%B6%89%E8%8A%B1%E5%9C%92%E5%B0%8D%E9%96%8B%E8%BF%B4%E6%97%8B%E8%99%95%E5%B0%8F%E5%B7%B4%E5%89%B7%E8%90%BD%E8%8D%89%E5%8F%A2-%E5%88%9D%E6%AD%A511%E5%82%B7"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1067624/%E6%96%B0%E7%94%B0%E5%85%AC%E8%B7%AF%E5%B0%88%E7%B7%9A%E5%B0%8F%E5%B7%B4%E5%89%B7%E5%85%A5%E8%8D%89%E5%8F%A2-%E5%88%9D%E6%AD%A511%E4%BA%BA%E5%8F%97%E5%82%B7"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4236408/%E8%BB%8A%E7%A6%8D%EF%BD%9C%E9%8C%A6%E7%B6%89%E8%8A%B1%E5%9C%92%E5%B0%8D%E5%87%BA%E8%BF%B4%E6%97%8B%E8%99%95%E6%9C%89%E5%B0%8F%E5%B7%B4%E6%92%9E%E4%B8%8A%E8%8A%B1%E6%A7%BD%E3%80%80%E6%9C%80%E5%B0%9110%E4%BA%BA%E5%8F%97%E5%82%B7"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "38歲男子於銅鑼灣酒吧內暈倒　當場證實死亡",
+          "summary": "一名38歲男子星期日下午1時許在銅鑼灣耀華街一間酒吧內被發現暈倒，當場證實死亡，死因有待驗屍後確定，警方列作「屍體發現」處理；有報道指死者為該店股東，由拍檔開舖時揭發，事發前一晚曾在店內飲酒。香港電台、星島頭條及香港01均有報道。",
+          "time_hkt": "2026-12-06T17:09:04+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880502-20261206.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3644947/%E9%8A%85%E9%91%BC%E7%81%A3%E9%85%92%E5%90%A7%E5%85%A738%E6%AD%B2%E7%94%B7%E8%82%A1%E6%9D%B1%E5%80%92%E6%96%83-%E4%BA%8B%E7%99%BC%E5%89%8D%E4%B8%80%E6%99%9A%E6%9B%BE%E9%A3%B2%E9%85%92"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418768/%E9%8A%85%E9%91%BC%E7%81%A3%E9%85%92%E5%90%A738%E6%AD%B2%E7%94%B7%E8%82%A1%E6%9D%B1%E5%BA%97%E5%85%A7%E6%9A%B4%E6%96%83-%E6%8B%8D%E6%AA%94%E9%96%8B%E8%88%96%E6%8F%AD%E7%99%BC-%E6%93%9A%E6%82%89%E5%89%8D%E4%B8%80%E6%99%9A%E6%9B%BE%E9%A3%B2%E9%85%92"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "數千人聚集悉尼邦迪海灘　紀念襲擊事件一周年並慶祝光明節",
+          "summary": "數千以至約1.5萬人星期日晚在悉尼邦迪海灘出席名為「We Are One」（我們是一體）的光明節活動，紀念去年12月14日造成15人死亡、其後再有一名傷者去世的襲擊事件一周年，活動先默哀悼念再轉為慶祝，澳洲總理阿爾巴尼斯等官員出席致辭。澳洲廣播公司、英國廣播公司、衛報、美國全國廣播公司財經頻道及法國24電視台均有報道。",
+          "time_hkt": "2026-12-06T17:02:51+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-06/nsw-we-are-one-hanukkah-event-honour-bondi-terror-attack-victims/107467442"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/06/thousands-gather-in-sydney-for-anniversary-of-deadly-attack.html"
+            },
+            {
+              "name": "法國24電視台",
+              "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美國參議院民主黨領袖舒默確認　計劃不在2028年尋求連任",
+          "summary": "美國紐約州聯邦參議員、參議院民主黨領袖舒默的辦公室確認，他計劃宣布不會在2028年尋求連任，這是在他早前擊退一場欲罷免其領袖職務的挑戰之後；消息由《紐約時報》率先報道。美聯社、衛報、美國全國廣播公司財經頻道及美國全國廣播公司均有報道。",
+          "time_hkt": "2026-12-06T18:56:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/06/chuck-schumer-will-not-seek-reelection-2028.html"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "法國勒龐預計在羅馬與意大利總理梅洛尼會面　尋求修補關係",
+          "summary": "法國極右翼領袖勒龐預計星期日在羅馬與意大利總理梅洛尼會面，為兩人多年關係降溫後的一次修復，並放眼明年法意等國選舉，以及在歐洲理事會形成杯葛少數的可能；半島電視台及法國24電視台均有報道。",
+          "time_hkt": "2026-12-06T16:10:09+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance"
+            },
+            {
+              "name": "法國24電視台",
+              "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "中國海警稱日本漁船進入釣魚島領海　依法警告驅離",
+          "summary": "中國海警局新聞發言人表示，日本「鶴丸」號漁船昨日及今日非法進入中國釣魚島領海，中國海警艦艇依法採取必要管控措施並警告驅離，重申釣魚島及其附屬島嶼是中國固有領土，敦促日方停止侵權挑釁。香港電台及日本時報均有報道。",
+          "time_hkt": "2026-12-06T17:33:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880492-20261206.htm"
+            },
+            {
+              "name": "日本時報",
+              "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股周一起改為每周五天、每天23小時交易",
+          "summary": "美國股市星期日晚上起將改為每周五天、每天23小時交易，全日僅留一小時休市，與現時平日美東時間上午9時半至下午4時的常規時段大不相同；交易所推動此項「23/5」安排，部分是為回應加密貨幣及預測市場的全日交易，以及方便亞洲等海外投資者。全國公共電台及紐約時報均有報道。",
+          "time_hkt": "2026-12-06T18:00:00+08:00",
+          "sources": [
+            {
+              "name": "全國公共電台",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "英國商業大臣拒絕立法拖慢人工智能發展　稱恐影響取得最新模型",
+          "summary": "英國商業大臣雷諾茲星期日表示，立法拖慢人工智能發展會適得其反，並可能令英國無法取得最新模型，政府希望將規管及人為控制置於方針核心，但不認為單憑一國立法便能減慢發展步伐。衛報及英國廣播公司均有報道。",
+          "time_hkt": "2026-12-06T18:28:41+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    }
+  ]
+}
