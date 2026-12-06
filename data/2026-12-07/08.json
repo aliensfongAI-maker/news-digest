@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-07",
+  "hour": "08",
+  "updatedAt": "2026-12-07T07:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美軍證實F-16在霍爾木茲海峽附近遭己方「錯誤瞄準」墜毀　飛行員緊急彈射後情況良好",
+          "summary": "美軍中央司令部周日表示，上周五一架F-16戰機在霍爾木茲海峽附近應對伊朗革命衛隊無人機及導彈威脅期間，遭另一架美軍飛機「錯誤瞄準」而墜毀，飛行員緊急彈射後情況良好，全面調查仍在進行；五角大樓同時宣布，往後將以「錯誤瞄準」取代「友軍誤擊」一詞。香港電台、哥倫比亞廣播公司、美聯社及衛報等均有報道。",
+          "time_hkt": "2026-12-07T05:01:15+08:00",
+          "sources": [
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880527-20261207.htm"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-07/f16-fighter-jet-crashed-after-incorrect-targeting-by-us-aircraft/107469146"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美國阿肯色州西北部錫洛姆泉市遭龍捲風重創　約25至30人受傷暫無死亡報告",
+          "summary": "周日凌晨一場強烈龍捲風襲擊阿肯色州近奧克拉荷馬州邊界的錫洛姆泉市，損毀或摧毀逾200幢建築物，當地警方指約25至30人送院治理、暫無死亡報告，州長桑德斯已宣布進入緊急狀態；南方多州同日亦錄得龍捲風或發出警報。美聯社、衛報及美國全國廣播公司等均有報道。",
+          "time_hkt": "2026-12-07T05:42:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/tornado-mississippi-storm-0d84d99bf1c8619888bd9695e3ac00b2"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/weather/tornadoes/tornado-damages-arkansas-city-rcna613088"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美軍再在加勒比海擊沉一艘疑運毒快艇　兩人死亡",
+          "summary": "美國南方司令部周日表示，美軍周六在加勒比海已知販毒航線上，擊沉一艘據稱正從事販毒的快艇並造成兩人死亡，令自2025年9月以來同類襲擊的死亡人數至少增至248人；軍方未有公開該船運毒的具體證據。美聯社、衛報及美國全國廣播公司等均有報道。",
+          "time_hkt": "2026-12-07T06:00:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/trump-cartels-caribbean-boat-strike-74cdebe88314914e7966ba641eaaa5dd"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/politics/politics-news/us-military-kills-2-strike-alleged-drug-boat-caribbean-rcna613185"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "澳洲新南威爾士州一名自剛果民主共和國返境男子疑似感染伊波拉　已送往隔離設施接受檢測",
+          "summary": "新南威爾士州衛生當局表示，一名從正爆發伊波拉疫情的剛果民主共和國公幹返澳後出現發熱等非特定症狀的男子，周一一早被轉送至悉尼Westmead生物安全中心接受檢測；首席衛生官指其登機時未有病徵、對社區風險極低，但仍未能排除伊波拉感染。衛報及澳洲廣播公司均有報道。",
+          "time_hkt": "2026-12-07T06:03:52+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-07/what-is-ebola-explainer-amid-potential-case-in-nsw/107468578"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "巴西最高法院多數法官裁定減刑法案合憲　博索納羅27年刑期或可縮短",
+          "summary": "巴西最高法院10名法官中已有6人在周日裁定「量刑法」合憲，該法可能改變危害民主罪行的刑期累加方式，從而縮短前總統博索納羅因密謀政變被判的27年監禁；其餘法官須在12月15日前作最終決定，目前該法仍暫停實施。半島電視台及金融時報均有報道。",
+          "time_hkt": "2026-12-07T05:07:38+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "厄瓜多爾暴雨引發山泥傾瀉　同一家庭五名兒童罹難",
+          "summary": "受聖嬰現象影響的暴雨周六晚在厄瓜多爾聖多明各省新以色列村引發山泥傾瀉，活埋一戶住所，同一家庭五名兒童死亡；沿海馬納比省亦有至少三人在洪水中喪生，當局指八月底以來全國因惡劣天氣死亡人數已達45人。美聯社及半島電視台均有報道。",
+          "time_hkt": "2026-12-07T04:31:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": []
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "美國國家安全局研議限制人工智能破解密碼研究　谷歌、OpenAI及Anthropic已應要求暫停相關工作",
+          "summary": "路透社引述知情人士報道，美國國家安全局正考慮對人工智能輔助密碼分析實施包括安全許可及先行審閱等限制，而谷歌、OpenAI及Anthropic已應其要求暫停相關研究；路透社未能確定有關建議會否成為正式規定，以及由哪個部門執行。路透社、美國全國廣播公司財經頻道及彭博均有報道。",
+          "time_hkt": "2026-12-07T04:29:04+08:00",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/us/exclusive-us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}
