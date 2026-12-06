@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-07",
+  "hour": "04",
+  "updatedAt": "2026-12-07T04:15:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "艾森科特宣布已籌組聯合政府　將提交議會審議以取代內塔尼亞胡",
+          "summary": "以色列前軍總參謀長、反對派領袖艾森科特周日在28日組閣期限屆滿前，向總統赫爾佐格通報已成功籌組聯合政府，並將向議會提交以色列第38屆政府議案；若通過信任投票，可望取代現任總理內塔尼亞胡。報道指其擬議聯盟或仍未足議會61席多數，需以少數派政府爭取簡單多數支持，相關表決料最早星期一舉行。衛報、美國全國廣播公司、澳洲廣播公司及美聯社等均有報道。",
+          "time_hkt": "2026-12-07T03:14:27+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "岡比亞總統巴羅險勝連任　取得第三個五年任期",
+          "summary": "岡比亞獨立選舉委員會公布，現任總統巴羅在周日選舉中取得39.3%選票，險勝主要對手、前副總統達博（Ousainu Darboe）的34.5%，勝出第三個五年任期，投票率接近七成。巴羅自2017年結束賈梅長期執政後一直擔任總統，早前曾承諾推動兩屆任期限制，但修憲未獲議會通過。英國廣播公司、路透社及彭博等均有報道。",
+          "time_hkt": "2026-12-07T01:23:44+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo"
+            },
+            {
+              "name": "法國24電視台",
+              "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "伊朗推出女性電單車牌照計劃　須遵守包括佩戴頭巾等條件",
+          "summary": "伊朗周日正式推出容許女性考取電單車牌照的計劃，警察總監拉丹在儀式上表示，符合安全規定及佩戴頭巾將是實施計劃的關鍵條件，並涉及引擎容量限制。以往電單車牌照基本上只發給男性，法律灰色地帶令女性騎士在保險及事故責任上面對不明朗；近年已有不少女性在沒有牌照下騎車。英國廣播公司、路透社及半島電視台均有報道。",
+          "time_hkt": "2026-12-07T00:45:42+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "紐約數千人遊行　要求為地鐵遇襲不治的華裔移民廚師伸張正義",
+          "summary": "紐約市周六有數千人走過布魯克林大橋遊行，要求為上月25日在地鐵列車及月台遭一班青少年毆打、留醫多日後不治的42歲華裔移民廚師伸張正義。警方已拘捕3名12至17歲青少年，涉嫌企圖謀殺及襲擊等；部分官員要求按仇恨罪調查。英國廣播公司及香港電台均有報道。",
+          "time_hkt": "2026-12-07T00:45:33+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880523-20261207.htm"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "特朗普要求聯儲局「大幅度減息」　時值市場普遍預期即將加息",
+          "summary": "美國總統特朗普周日在社交平台以全大寫發文，稱美國利率遠高於應有水平、責任在聯儲局，並要求「不是小幅減息，而是大幅度減息」，必須迅速行動。報道指此言發表之際，市場普遍預期聯儲局將在數日內再加息以抑制通脹，加息概率超過95%；特朗普同時聲稱「沒有真正的通脹，而是通縮」。彭博及美國全國廣播公司均有報道。",
+          "time_hkt": "2026-12-07T00:14:51+08:00",
+          "sources": [
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "渣打：香港手機銀行已恢復　網上銀行正測試新保安措施並爭取盡快重開",
+          "summary": "渣打集團表示，因網絡安全環境轉變而實施額外防護措施，近日暫停部分市場的手機及網上銀行服務，現正分階段恢復。渣打香港稱手機銀行已於星期日早前恢復並正常運作，正測試網上銀行新增保安措施並爭取盡快恢復，客戶當日可如常使用手機銀行、分行及自助銀行服務。香港電台有報道；路透社亦引述集團指新加坡及香港等市場的手機銀行已恢復。",
+          "time_hkt": "2026-12-07T01:49:10+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880521-20261207.htm"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "光碟技術先驅詹姆斯·羅素逝世　其光學儲存構想早於CD標準但未獲承認",
+          "summary": "紐約時報及The Verge報道，被視為光學儲存先驅的詹姆斯·羅素（James T. Russell）逝世。他早於1960年代構思以光束取代唱針、以數碼方式儲存音樂，並於1970年取得專利，但索尼與飛利浦其後合作在1982年推出CD標準時並未承認其貢獻。",
+          "time_hkt": "2026-12-07T00:24:50+08:00",
+          "sources": [
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    }
+  ]
+}
