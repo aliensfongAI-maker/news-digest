@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-08",
+  "hour": "00",
+  "updatedAt": "2026-12-08T00:09:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "河套香港園區批出五幅創科用地及一幅人才公寓　總中標價逾12億",
+          "summary": "河套香港園區公司公布，首兩輪共五組創科用地已完成評標，批出五幅創科用地及一幅人才公寓用地予五家中標企業，總樓面面積近170萬平方呎，總中標價超過12億港元；中標方包括招商局、華潤、富途及國富量子等，將發展人工智能、生命健康、量子計算及金融科技等，預計首三年創造超過7600個職位。香港電台及南華早報均有報道。",
+          "time_hkt": "2026-12-07T20:04:50+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880633-20261207.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3377169/hong-kong-listed-quantum-tech-firm-wins-site-northern-metropolis-park-source"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "百老匯院線會員系統遭網絡攻擊　約3萬名會員個人資料外洩",
+          "summary": "百老匯院線表示，上周六偵測到會員系統遭受網絡攻擊，涉及約3萬名會員的個人資料，包括姓名、電話、電郵及生日日期，部分或涉及會員編號、積分結餘及購票紀錄，但不涉及信用卡資料；院線已為受影響會員重設密碼，並提醒提防可疑來電、短訊或電郵。香港電台及南華早報均有報道。",
+          "time_hkt": "2026-12-07T21:05:24+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880641-20261207.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3377180/breach-hong-kong-cinema-chain-broadway-circuit-exposes-data-30000-members"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "陳茂波率代表團抵達西安　展開陝渝蓉訪問並晤趙一德",
+          "summary": "財政司司長陳茂波傍晚率領由公營機構、創新及科技園區和專業團體代表組成的代表團抵達西安，展開西安、重慶和成都的訪問行程，並與陝西省委書記趙一德會面；他表示希望加強兩地資源和產業對接，並透過舉辦推介大會，發揮香港國際化優勢，與陝西企業攜手出海。香港電台及政府新聞公報均有報道。",
+          "time_hkt": "2026-12-07T20:35:52+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880634-20261207.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700669.htm"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "英國宣布將向烏克蘭提供更多風暴陰影遠程導彈　澤連斯基訪英會晤首相",
+          "summary": "英國首相伯納姆在與到訪的烏克蘭總統澤連斯基會晤時宣布，英國將由明年1月起向烏克蘭提供「相當規模」的風暴陰影遠程巡航導彈；澤連斯基則呼籲加強對俄羅斯制裁並協助防空。美聯社、英國廣播公司及英國政府均有報道。",
+          "time_hkt": "2026-12-07T21:53:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
+            },
+            {
+              "name": "英國政府",
+              "url": "https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "以色列防長斥艾森科特急於組閣為阻止聯美打擊伊朗　對方否認",
+          "summary": "以色列看守國防部長卡茨指責準總理人選艾森科特急於宣布組建政府，目的是阻止以色列在新政府成立前聯合美國打擊伊朗，並稱若新政府依靠阿拉伯裔政黨上台，攻擊伊朗的可能性將被排除。艾森科特所屬正直黨反駁是謊言，指他支持以色列聯合美國對伊朗採取軍事行動，並曾與美國總統特朗普通電話討論。香港電台及半島電視台均有報道。",
+          "time_hkt": "2026-12-07T21:44:08+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880643-20261207.htm"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "荷蘭貿易部長將赴美遊說　力阻針對阿斯麥的出口限制法案",
+          "summary": "荷蘭貿易部長將於本周三、四前往華盛頓，遊說美國國會議員不要通過可能進一步限制阿斯麥（ASML）對華出口及維修較低階晶片設備的《MATCH法案》，其發言人表示將盡一切努力把該法案「拉下台」。彭博及荷蘭新聞網均有報道。",
+          "time_hkt": "2026-12-07T20:04:29+08:00",
+          "sources": [
+            {
+              "name": "彭博",
+              "url": "https://news.bloomberglaw.com/tech-and-telecom-law/dutch-trade-minister-to-visit-us-to-stop-asml-export-curbs"
+            },
+            {
+              "name": "荷蘭新聞網",
+              "url": "https://www.dutchnews.nl/2026/12/trade-minister-sjoerdsma-to-fly-to-us-to-lobby-against-match-act/"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "特斯拉終止與SpaceX合併談判後急跌約12%　美股開市納指初段跌逾1%",
+          "summary": "紐約股市開市後下跌，納斯達克指數初段跌逾1%，特斯拉因終止與太空探索技術公司（SpaceX）的合併談判急跌約12%，投資者亦關注人工智能前景及本周聯儲局議息結果。香港電台、英國廣播公司及美國全國廣播公司財經頻道均有報道。",
+          "time_hkt": "2026-12-07T22:51:18+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880647-20261207.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "國際清算銀行：人民幣債券規模超越歐元　成全球第二大債市",
+          "summary": "國際清算銀行季度回顧顯示，截至今年6月底，以人民幣計價的債券未償還餘額達30.9萬億美元，略高於歐元市場的30.4萬億美元，成為全球第二大債券市場，美元市場仍以76.3萬億美元居首；報告亦指出外國發行人僅佔人民幣債市約1%。南華早報有報道。",
+          "time_hkt": "2026-12-07T20:00:10+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/banking-finance/article/3377115/yuan-bonds-edge-ahead-euro-market-become-second-largest-world"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "威瑞森將以約65億美元收購光纖寬頻營運商Fidium　另斥15億購頻譜",
+          "summary": "美國電訊商威瑞森宣布，將以約65億美元收購光纖寬頻營運商Fidium，並另以15億美元向Array Digital Infrastructure購入98個市場的中頻段無線頻譜，以擴大寬頻覆蓋及網絡容量；Fidium交易尚待監管批准，預計於2028年初完成。威瑞森新聞稿有詳述，路透社亦有報道。",
+          "time_hkt": "2026-12-07T22:19:01+08:00",
+          "sources": [
+            {
+              "name": "威瑞森",
+              "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+            }
+          ],
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "特斯拉與SpaceX因估值等條款未能達成一致　終止合併談判",
+          "summary": "馬斯克旗下特斯拉與太空探索技術公司（SpaceX）宣布，雙方特別委員會未能就包括估值在內的合併條款達成一致，已終止有關潛在企業合併的討論，特斯拉特別委員會亦已解散。市場原先憧憬這將是史上規模最大的合併之一，特斯拉開市後股價一度下跌約12%。英國廣播公司、美國全國廣播公司財經頻道、衛報及香港電台均有報道。",
+          "time_hkt": "2026-12-07T20:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880637-20261207.htm"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "紐約時報協議以3.3億美元收購電影社群平台Letterboxd",
+          "summary": "《紐約時報》公司宣布以3.3億美元收購電影社群平台Letterboxd，為該報自2022年以5.5億美元收購《The Athletic》以來最大收購；平台將維持免費使用並設付費訂閱，總部留在紐西蘭奧克蘭，由現有領導層獨立營運，交易預計於2027年第一季完成。The Verge及衛報均有報道。",
+          "time_hkt": "2026-12-07T22:14:37+08:00",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    }
+  ]
+}
