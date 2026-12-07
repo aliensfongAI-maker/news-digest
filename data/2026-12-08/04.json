@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-08",
+  "hour": "04",
+  "updatedAt": "2026-12-08T03:52:22+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "比利時女子謀殺罪成與探監長女交換身分後越獄　當局全力搜捕",
+          "summary": "比利時當局公布，44歲女子蘭西尼因謀殺前夫被判囚30年，星期日在布魯塞爾附近一所高科技監獄接受無人監管探訪時，與15歲長女交換衣物後喬裝離開，獄方發現時出口大門已打開；蘭西尼仍在逃，長女被捕受查，司法部長已下令徹查。英國廣播公司及香港電台均有報道。",
+          "time_hkt": "2026-12-08T00:28:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880660-20261208.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "巴黎聖母院六扇當代彩色玻璃花窗亮相　馬克龍出席揭幕",
+          "summary": "在巴黎聖母院災後重開兩周年之際，由當代法國畫家設計、以聖靈降臨為主題的六扇新彩色玻璃花窗昨日揭幕，法國總統馬克龍出席儀式並稱圖案出色；有文物保育團體反對以新窗替換並未在2019年大火中受損的19世紀花窗，相關訴訟未果。衛報及香港電台均有報道。",
+          "time_hkt": "2026-12-08T00:50:59+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880658-20261208.htm"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "羅馬尼亞拒絕俄方要求北約撤出東歐　呂特稱東部部署不在和談範圍",
+          "summary": "羅馬尼亞外長發表聲明，指俄方要求北約從中東歐撤軍「不可接受」，強調接待盟軍是主權決定，任何勢力範圍邏輯都必須拒絕；北約秘書長呂特同日表示，俄方要求盟軍撤離東部成員國「不會發生、不會被放上談判桌」，北約在烏克蘭和談中不會討論東部部署。半島電視台有報道。",
+          "time_hkt": "2026-12-08T01:03:30+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "王毅晤德外長稱應共同維護自由貿易　並將與紹伊古舉行戰略安全磋商",
+          "summary": "外長王毅昨日在北京與德國外長瓦德富爾舉行外交與安全戰略對話，稱中德應共同支持多邊主義及維護自由貿易，德方表示不支持脫鉤斷鏈；外交部並宣布，俄羅斯聯邦安全會議秘書紹伊古已抵京，王毅將與他舉行中俄第二十一輪戰略安全磋商，並將舉行中俄蒙安全事務高級代表會晤。香港電台有報道。",
+          "time_hkt": "2026-12-08T00:16:04+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880652-20261208.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880651-20261208.htm"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "克宮稱俄美烏三方會談進程陷停滯　新年前新一輪會談未達協議",
+          "summary": "克里姆林宮發言人佩斯科夫在記者會上表示，為解決烏克蘭問題而舉行的俄美烏三方會談進程已陷入停滯，目前未就新年前舉行新一輪會談達成協議；上月在阿布扎比結束的最近一輪會談雖就大規模交換被俘人員達成協議，但在結束衝突、領土、安全保障及歐洲安全架構等問題上仍有重大分歧。香港電台有報道。",
+          "time_hkt": "2026-12-08T00:34:06+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880654-20261208.htm"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "加沙遭遇入冬以來最嚴重惡劣天氣　逾10萬頂帳篷被水浸或損毀",
+          "summary": "衛報報道，加沙受強風及暴雨打擊，當地當局將逾1000個流離失所營地列為災區，近數日至少10.36萬頂帳篷被水浸或損毀，沿海地區如邁瓦西受創最重；停火後近200萬居民仍主要棲身帳篷及損毀建築物，參與和平計劃的顧問卡格警告，時間並不站在平民一邊。",
+          "time_hkt": "2026-12-08T02:07:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "伊朗原子能組織主席：目前沒有國際原子能機構核查人員在伊朗",
+          "summary": "伊朗原子能組織主席伊斯拉米稱，最高領袖穆傑塔巴未授權開展核談判，伊方目前亦無相關計劃，並指目前國際原子能機構無任何核查人員身處伊朗；他指控美以推動核查是為收集受損設施信息，有關伊朗製造核武器的說法旨在誤導公眾。香港電台有報道。",
+          "time_hkt": "2026-12-08T00:45:05+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880657-20261208.htm"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "伊朗聲稱繳獲救援美軍F-16飛行員的美方無人艇",
+          "summary": "美國F-16早前在霍爾木茲海峽附近遭己方誤擊墜毀、飛行員獲救後，伊朗革命衛隊聲稱已繳獲參與救援的美軍Saronic Corsair無人艇，並發布疑似擱淺艇隻的照片及影片；有報道指或遭干擾訊號，亦有分析認為可能因故障漂至岸邊，美軍中央司令部及製造商尚未置評。Ars Technica有報道。",
+          "time_hkt": "2026-12-08T03:02:43+08:00",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "headline": "宋濤稱無論島內政局如何變化都阻擋不了祖國必然統一",
+          "summary": "國務院台辦主任宋濤在廈門會見兩岸企業家峰會台灣企業家代表時表示，無論台灣島內政局如何變化，都改變不了兩岸同屬一個中國的台海現狀及發展方向，更阻擋不了祖國必然統一的歷史大勢，並稱將與台灣同胞共同壯大中華民族經濟、完成統一。香港電台有報道。",
+          "time_hkt": "2026-12-08T00:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880653-20261208.htm"
+            }
+          ],
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "英偉達因黃仁勳婚外情等問題延遲季報　股價再跌最多約7%",
+          "summary": "英偉達上周五向美國證交會表示，因內部財務匯報控制存在「重大弱點」，無法如期提交季度10-Q報告，並指問題與行政總裁黃仁勳未按守則申報婚外情及其他政策違規有關；該股市星期一一度下跌最多約7%。英國廣播公司有報道。",
+          "time_hkt": "2026-12-08T00:46:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Reddit全球擴年齡預測並收緊青少年使用限制　將推家長監控",
+          "summary": "Reddit宣布在全球以年齡預測模型評估用戶，估計13至17歲者將被禁止瀏覽成人內容、關閉公開個人檔及追蹤功能、不能關掉安全搜尋並限制聊天；美歐青少年更設凌晨零時至6時「靜音時段」。公司稱多數成年用戶不受影響，被誤判者可透過Apple或第三方核實年齡，並計劃明年初推出家長監控。The Verge、TechCrunch及Engadget均有報道。",
+          "time_hkt": "2026-12-08T00:37:50+08:00",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "哥倫比亞廣播公司：英偉達2020年與北京達成「秘密協議」至上周才向美方披露",
+          "summary": "哥倫比亞廣播公司引述中國企業及政府文件報道，英偉達為獲准收購以色列公司Mellanox，與中國反壟斷監管機構達成具法律約束力的協議，包括繼續向中國市場供應加速器，其中條款更承諾不把該公司關鍵技術轉移至美國；英偉達首席法律顧問上周在國會承認存在協議，公司否認損害美國國安，中國政府及相關企業未回應置評。",
+          "time_hkt": "2026-12-08T03:17:04+08:00",
+          "sources": [
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "英偉達、微軟、OpenAI及Notion推動人工智能代理互通標準",
+          "summary": "The Verge報道，英偉達、微軟、OpenAI及Notion支持名為「Interoperable Context」的計劃，承諾採納或共同制定讓不同人工智能代理可共享技能、插件及指令的互通標準，以便用戶轉換平台時無需重新訓練代理。",
+          "time_hkt": "2026-12-08T02:26:12+08:00",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+            }
+          ],
+          "rank": 11
+        }
+      ]
+    }
+  ]
+}
