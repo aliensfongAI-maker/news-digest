@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-07",
+  "hour": "12",
+  "updatedAt": "2026-12-07T11:52:21+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "西貢東壩破邊洲段本月25日起第二階段預約　爽約半年內禁再預約　擬高峰期收費",
+          "summary": "漁護署公布，西貢東壩破邊洲路段將由本月25日起推行第二階段預約制，適用於周末、接連周末的公眾假期及內地黃金周至2027年4月；訪客最遲可於時段開始前24小時取消，若有爽約記錄則其後六個月不得再預約。署方將爭取明年年中完成修例，以便在訪客高峰期實施收費預約制，星島頭條、有線新聞及香港01引述建議收費約100元或以內。",
+          "time_hkt": "2026-12-07T10:25:57+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880562-20261207.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "中九龍繞道首個工作日運作暢順　陳美寶：車流逾2萬架次　觀塘繞道減約一成半",
+          "summary": "中九龍繞道（九龍灣段）啟用後首個工作日早上車流暢順。運輸及物流局局長陳美寶視察後表示，由周日開通至今早繁忙時段逾2萬架次車輛行經，觀塘繞道車流較平時減少約15%、將軍澳隧道減少約5%，將軍澳至油麻地車程可由以往約65分鐘縮至約12分鐘；目前已有3條巴士線行經全段六號幹線，年底前會增至20條，運輸署將繼續優化路牌指示。無線新聞、香港電台、星島頭條、香港01及香港經濟日報等均有報道。",
+          "time_hkt": "2026-12-07T10:05:57+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880558-20261207.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880567-20261207.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "藥物及醫療器械監督管理中心成立　李家超：助安全有效優質醫療產品更早惠及病人",
+          "summary": "衞生署轄下藥物及醫療器械監督管理中心今日成立，行政長官李家超、中聯辦副主任羅永綱及國家藥監局副局長雷平等出席典禮。李家超表示，中心成立是香港建設國際醫療創新樞紐的重要一步，旨在建立自主審批和監管制度，發展成為國際認可的藥械權威監管機構，讓安全、有效、優質的醫療產品更早惠及病人。香港電台、政府新聞公報及有線新聞均有報道。",
+          "time_hkt": "2026-12-07T10:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700232.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880564-20261207.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700203.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "馬來西亞重啟馬航MH370深海搜索　累計60天由Ocean Infinity在南印度洋進行",
+          "summary": "馬來西亞交通部證實已於周日重啟對2014年失聯馬航MH370航班殘骸的深海搜索，由勘探公司Ocean Infinity在印度洋南部指定約1.5萬平方公里海域以間歇方式進行，累計搜尋時間60天，須於2027年6月30日前完成；雙方按「尋獲才收費」協議，若尋獲殘骸可獲7000萬美元。該波音777客機由吉隆坡飛往北京途中失聯，機上239人。遇難者家屬表示仍抱希望。英國廣播公司、半島電視台、香港電台及加拿大廣播公司等均有報道。",
+          "time_hkt": "2026-12-07T08:56:12+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880563-20261207.htm"
+            },
+            {
+              "name": "加拿大廣播公司",
+              "url": "https://www.cbc.ca/news/world/search-for-missing-mh370-plane-resumes-9.7449971"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "巴基斯坦稱銅金礦遇襲使用約兩噸炸藥汽車炸彈　並指印度情報機關策動",
+          "summary": "巴基斯坦內政部長納克維周日表示，分離武裝周六清晨襲擊俾路支省雷科迪克銅金礦營地，先引爆載有約2000公斤炸藥的汽車，造成7名平民（包括1名澳洲籍及2名南非籍人士）及1名士兵死亡，23名工人曾被扣作人質、其中19人獲救；軍方稱擊斃全部7名襲擊者。俾路支解放陣線已承認責任，但巴方指印度情報機關RAW策動並稱掌握證據。路透社、半島電視台及美聯社均有報道。",
+          "time_hkt": "2026-12-07T09:28:11+08:00",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/5f374b32b07b/world/asia-pacific/huge-car-bomb-was-used-pakistan-gold-mine-attack-regional-minister-says-2026-12-06/"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/pakistan-canadian-mining-suspended-operations-hostages-balochistan-393310f09bc2832fe97034adbdd437a1"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股五個交易所今晨在亞洲時段啟動每天23小時交易",
+          "summary": "納斯達克及洲際交易所旗下紐交所Arca、Cboe EDGX、MEMX和24X等五個美國交易所，已於周日美東時間下午9時（香港時間周一上午10時）開始每周五天、每天23小時的延長交易，方便亞洲投資者在當地日間買賣美股，核心時段仍為美東時間上午9時半至下午4時，每晚暫停一小時作系統維護。紐交所高層稱有助增加流動性，亦有投資者警告非核心時段可能波動較大、成交較淡。英國廣播公司、路透社、彭博、金融時報、美國全國廣播公司財經頻道及南華早報等均有報道。",
+          "time_hkt": "2026-12-07T10:42:15+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "英偉達重審在台受管制產品出貨是否符合美國法規　台股一度急挫約5%　台積電跌逾4%",
+          "summary": "彭博報道，英偉達表示正重新評估部分在台灣的受管制產品付運，以確保符合美國法規，並檢視相關會計及財務申報影響，台灣加權指數周一一度下跌約5%，晶圓代工廠台積電跌逾4%。香港電台早段已報道台股急挫約4%並失守4萬點關口，星島頭條及香港經濟日報亦有報道。",
+          "time_hkt": "2026-12-07T10:14:00+08:00",
+          "sources": [
+            {
+              "name": "彭博",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880548-20261207.htm"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "陳茂波：已展開2027/28預算案籌備　今年度綜合帳目料錄盈餘　全年經濟增長預測維持4.8%",
+          "summary": "財政司司長陳茂波出席立法會財經事務委員會時表示，受惠於加強版財政整合計劃及經濟增長加快，2026/27年度政府經營帳目預計維持盈餘，非經營帳目因加快推展北部都會區等大型工程仍料錄赤字，但計入發行債券淨所得後綜合帳目會錄得盈餘；考慮到首三季實際數字及第四季有望繼續穩健增長，全年經濟增長預測為4.8%。他已展開本屆政府第五份預算案籌備，將於明年2月發表2027/28年度預算案時公布明年增長及通脹預測。香港電台、信報、無線新聞及am730均有報道。",
+          "time_hkt": "2026-12-07T10:03:17+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880557-20261207.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "LG Energy Solution遭網絡攻擊後暫停全球電池廠生產　包括韓、波、加、中、美廠房",
+          "summary": "南韓電池製造商LG Energy Solution周一表示，周日清晨偵測到外部網絡攻擊後，已預防性關閉網絡系統並暫停全球所有廠房生產，涵蓋韓國、波蘭、加拿大、中國及美國等地，待完成系統保安檢查後再分階段復產，目前未有復產時間表。路透社、彭博、日經亞洲、韓聯社及亞洲新聞台均有報道。",
+          "time_hkt": "2026-12-07T10:35:26+08:00",
+          "sources": [
+            {
+              "name": "日經亞洲",
+              "url": "https://asia.nikkei.com/spotlight/cybersecurity/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack2"
+            },
+            {
+              "name": "韓聯社",
+              "url": "https://en.yna.co.kr/view/AEN20261207004051320"
+            },
+            {
+              "name": "亞洲新聞台",
+              "url": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "紐約時報：特朗普政府將逾3億美元TikTok和解金撥作首都改造包括拱門及白宮宴會廳",
+          "summary": "《紐約時報》報道，特朗普政府將TikTok及其他聯邦訴訟被告的和解付款逾3億美元，撥入國家公園管理局一個用於收集有關工程捐款的帳戶，以資助華盛頓特區改造，包括拱門項目及白宮宴會廳；這類和解金過往通常會存入國庫或分配予受影響群體，有關用途此前並未公開說明。司法部是在報社追查一筆約3億美元入帳後才予確認。The Verge及華盛頓郵報亦有報道。",
+          "time_hkt": "2026-12-07T08:17:12+08:00",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+            },
+            {
+              "name": "華盛頓郵報",
+              "url": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
