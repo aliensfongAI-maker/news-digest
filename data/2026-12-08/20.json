@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-08",
+  "hour": "20",
+  "updatedAt": "2026-12-08T20:03:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "政府倡修例收緊狗隻管束及打擊殘酷對待動物　擬明年上半年向立法會提交修例草案",
+          "summary": "環境及生態局局長謝展寰在立法會食物安全及環境衞生事務委員會表示，政府建議修例收緊狗隻管束措施及打擊殘酷對待動物，並提高多項最高罰則以加強阻嚇；他指現時狗咬人狗主最多只可罰款一萬元，當局計劃在2027年上半年向立法會提交修例草案，爭取年內通過，社會仍有較大分歧的議題則留待第二階段檢討。香港政府新聞公報、香港電台、有線新聞及香港經濟日報均有報道。",
+          "time_hkt": "2026-12-08T16:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800469.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880767-20261208.htm"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/532761/%E7%AB%8B%E6%B3%95%E6%9C%83%E8%A8%8E%E8%AB%96%E7%AE%A1%E6%9D%9F%E7%8B%97%E9%9A%BB%E4%BF%AE%E4%BE%8B-%E8%AD%B0%E5%93%A1%E9%97%9C%E6%B3%A8%E6%A3%84%E9%A4%8A%E8%88%89%E8%AD%89-%E6%BC%81"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "長者安居協會網絡安全事件　涉約4萬名「管家易」帳戶持有人個人資料",
+          "summary": "長者安居協會昨晚發現一宗網絡安全事件，有未經授權的第三方盜用員工賬戶，存取「一線通管家易」系統內的個人資料，初步調查涉及約4萬名「管家易」應用程式帳戶持有人或服務使用者的姓名、性別、地址、電郵及電話號碼等，不涉及身份證明文件號碼，另或涉及約1,000名協會合約員工的個人資料；協會已限制系統存取權限、通報私隱專員公署並向警方報案。香港電台、有線新聞及香港經濟日報均有報道。",
+          "time_hkt": "2026-12-08T18:16:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880764-20261208.htm"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/532749/%E9%95%B7%E8%80%85%E5%AE%89%E5%B1%85%E5%8D%94%E6%9C%83%E5%93%A1%E5%B7%A5%E8%B3%AC%E6%88%B6%E9%81%AD%E7%9B%9C%E7%94%A8-%E7%B4%844%E8%90%AC%E7%AE%A1%E5%AE%B6%E6%98%93%E7%94%A8%E6%88%B6%E8%B3%87"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "中國女子在日本橫濱遭陌生男子毆打至嚴重顱腦損傷　駐日使館要求日方嚴懲施暴者",
+          "summary": "據中國駐日本大使館，12月3日一名61歲中國籍女性在日本橫濱橋通商店街購物途中，遭陌生男子尾隨並毆打至嚴重顱腦損傷，被緊急送醫搶救，疑犯被日本警方當場控制；使館已向當地警方提出交涉，要求日方依法嚴懲施暴者，並提醒在日中國公民提高安全防範。香港01、明報、星島頭條、am730、點新聞及大公文匯網均有報道。",
+          "time_hkt": "2026-12-08T16:42:08+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60419506/%E4%B8%AD%E5%9C%8B%E5%A5%B3%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%A9%AB%E6%BF%B1%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E5%B0%BE%E9%9A%A8%E4%B8%A6%E6%AF%86%E6%89%93%E8%87%B3%E5%9A%B4%E9%87%8D%E9%A1%B1%E8%85%A6%E6%90%8D%E5%82%B7-%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E5%9C%8B%E9%9A%9B/article/20261208/s00005/1796721320239/%E4%B8%AD%E5%9C%8B%E5%A5%B3%E5%AD%90%E6%A9%AB%E6%BF%B1%E9%81%87%E8%A5%B2%E9%A1%B1%E8%85%A6%E6%90%8D%E5%82%B7-%E9%A7%90%E6%97%A5%E4%BD%BF%E9%A4%A8%E8%A6%81%E6%B1%82%E5%9A%B4%E6%87%B2%E6%96%BD%E6%9A%B4%E8%80%85-%E6%8F%90%E9%86%92%E5%85%AC%E6%B0%91%E6%B3%A8%E6%84%8F%E5%AE%89%E5%85%A8"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3645716/%E4%B8%AD%E5%9C%8B%E5%85%AC%E6%B0%91%E6%A9%AB%E6%BF%B1%E9%81%87%E8%A5%B2%E8%87%B4%E9%A1%B1%E8%85%A6%E5%9A%B4%E9%87%8D%E6%90%8D%E5%82%B7-%E4%BD%BF%E9%A4%A8%E4%BF%83%E6%97%A5%E6%96%B9%E5%9A%B4%E6%87%B2%E6%96%BD%E6%9A%B4%E8%80%85"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E5%9C%8B%E9%9A%9B/1068035/%E8%8F%AF%E5%A9%A6%E6%A9%AB%E6%BF%B1%E5%B8%82%E9%9B%86%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E6%AF%86%E6%89%93%E9%A1%B1%E8%85%A6%E6%90%8D%E5%82%B7-%E4%B8%AD%E6%96%B9%E8%A6%81%E6%B1%82%E6%97%A5%E6%96%B9%E5%9A%B4%E6%87%B2-%E6%9C%89%E7%89%87-"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/08/AP6b17ca11e4b076e7d5724e31.html"
+            },
+            {
+              "name": "大公文匯網",
+              "url": "https://www.tkww.hk/a/202612/08/AP6b17ccdfe4b037d4c0533d81.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "德國另類選擇黨西格蒙德當選薩克森-安哈爾特州州長　二戰後首次有極右政黨執掌德國一州",
+          "summary": "德國東部薩克森-安哈爾特州議會投票選出極右翼德國另類選擇黨（AfD）領袖烏爾里希·西格蒙德出任州長，他在首輪投票未達所需票數後，於其後一輪取得足夠支持，成為二戰後首次掌舵德國一個州政府的極右政黨領袖；投票期間州府馬格德堡有數百名反AfD示威者抗議。英國廣播公司、美國全國廣播公司、彭博及衛報均有報道。",
+          "time_hkt": "2026-12-08T19:35:06+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+            },
+            {
+              "name": "美國全國廣播公司",
+              "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455"
+            },
+            {
+              "name": "彭博",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-08/german-far-right-takes-power-in-eastern-state-for-first-time"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "習近平晤波蘭總理圖斯克　稱中歐加強合作尤為重要　可在發展中解決分歧",
+          "summary": "國家主席習近平在北京人民大會堂與來華正式訪問的波蘭總理圖斯克會面，表示中方願同波方保持高層交往、深化交流合作，並指中歐是全面戰略伙伴，在全球不確定性上升背景下加強合作尤為重要，雙方分歧很多是階段性、可以在發展中得到解決；新華社報道圖斯克稱波蘭視中國為可靠、穩定的友好合作伙伴。香港電台及香港文匯報均有報道。",
+          "time_hkt": "2026-12-08T19:14:04+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880772-20261208.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/08/AP6b17e00fe4b028ec019747bc.html"
+            }
+          ],
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "路透：中國批准2023年實施出口管制以來首批鎵出口美國　數量不足1噸",
+          "summary": "路透社引述三名知情人士報道，中國監管機構已批准自2023年對戰略金屬鎵實施出口管制以來首批對美國出口的鎵產品，其中兩名消息人士表示獲批數量不足1噸，並稱批准大約發生在上個月特朗普與習近平在深圳會晤期間；鎵廣泛用於晶片製造。路透社、香港經濟日報、阿斯達克財經網、香港01及法國國際廣播電台均有報道。",
+          "time_hkt": "2026-12-08T16:04:01+08:00",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://china.hket.com/article/4237545/"
+            },
+            {
+              "name": "阿斯達克財經網",
+              "url": "https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1558629/2"
+            },
+            {
+              "name": "法國國際廣播電台",
+              "url": "https://www.rfi.fr/tw/%E7%B6%93%E8%B2%BF/20261208-%E4%B8%AD%E5%9C%8B%E8%87%AA2023%E5%B9%B4%E5%AF%A6%E6%96%BD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E4%BB%A5%E4%BE%86%E9%A6%96%E6%AC%A1%E6%89%B9%E5%87%86%E5%B0%8D%E7%BE%8E%E5%9C%8B%E5%87%BA%E5%8F%A3%E9%8E%B5"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "澳洲郵政遭網絡攻擊　約500萬名客戶個人資料外洩",
+          "summary": "澳洲政府擁有的郵政服務Australia Post表示遭網絡攻擊，約500萬名客戶的個人資料外洩，另有約33.5萬名現任及前任員工資料受影響；該公司稱銀行、信用卡、護照、駕駛執照或稅務資料未被存取，事件與同日Woolworths暫停網上商店的疑似網絡攻擊屬分開事故。澳洲廣播公司、路透社及英國廣播公司均有報道。",
+          "time_hkt": "2026-12-08T16:34:02+08:00",
+          "sources": [
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/legal/litigation/australia-post-says-hack-exposes-data-5-million-customers-2026-12-08/"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "國泰航空本月16日起調低多條航線客運燃油附加費　最高減幅逾三成",
+          "summary": "國泰航空宣布本月16日起調低多條航線的客運燃油附加費，往來香港及西南太平洋、北美、歐洲、中東和非洲的航班由1,362元減至1,191元，往來香港及南亞次大陸、哈薩克的航班由633元減至441元，其他航班由339元減至257元，往來香港和內地的航班則維持不變。香港電台、香港01、南華早報及am730均有報道。",
+          "time_hkt": "2026-12-08T17:26:32+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880773-20261208.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/article/60419568"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/transport/article/3377314/hong-kong-travellers-get-break-cathay-cuts-fuel-surcharges-30"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1068061/%E5%9C%8B%E6%B3%B0%E8%88%AA%E7%A9%BA12.16%E4%B8%8B%E8%AA%BF%E7%87%83%E6%B2%B9%E9%99%84%E5%8A%A0%E8%B2%BB-%E6%B8%9B%E5%B9%85%E6%9C%80%E9%AB%98%E9%81%94%E4%B8%89%E6%88%90-%E5%BE%80%E5%85%A7%E5%9C%B0%E8%88%AA%E7%B7%9A%E4%B8%8D%E8%AE%8A-%E9%99%84%E8%A9%B3%E6%83%85-"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "港股連升兩日　恒指收市升200點報22552　科指升逾1%",
+          "summary": "港股連升兩日，恒生指數最多曾升逾260點，收市報22552點，升200點或0.9%，主板成交額近1,779億元；恒生科技指數收報3548點，升1.33%，個別人工智能相關股份造好，智譜急升近13%，首日上市的晶片供應商酷芯收市較招股價升近1.2倍。香港電台、無綫新聞及有線新聞均有報道。",
+          "time_hkt": "2026-12-08T16:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880749-20261208.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/en/1210712-%E6%B8%AF%E8%82%A1%E6%94%B6%E5%B8%82%E5%A0%B122552%E9%BB%9E%E5%8D%87200%E9%BB%9E"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%E8%B2%A1%E7%B6%93%E8%B3%87%E8%A8%8A/532687/%E6%81%92%E6%8C%87%E9%87%8D%E4%B8%8A10%E5%A4%A9%E7%B7%9A-%E6%94%B6%E5%8D%87200%E9%BB%9E"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "歐盟將亞馬遜雲端服務AWS及微軟Azure列為《數字市場法》首批雲端「守門人」　須於六個月內全面合規",
+          "summary": "歐洲委員會宣布，根據《數字市場法》把亞馬遜的雲端服務AWS及微軟的Azure指定為首批雲端運算「守門人」，兩家公司須在六個月內確保其雲端服務全面符合相關義務；有關決定源於2025年11月18日展開的兩項調查。彭博、華爾街日報、美國全國廣播公司財經頻道及路透社均有報道。",
+          "time_hkt": "2026-12-08T16:00:00+08:00",
+          "sources": [
+            {
+              "name": "歐洲委員會",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704"
+            },
+            {
+              "name": "彭博",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules"
+            },
+            {
+              "name": "華爾街日報",
+              "url": "https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    }
+  ]
+}
