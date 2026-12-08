@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-08",
+  "hour": "08",
+  "updatedAt": "2026-12-08T08:06:10+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "秀茂坪道重型起重機失重心墮約20米山坡　43歲駕駛員一度被困受傷送院",
+          "summary": "今日凌晨約4時25分，一輛重型起重機在秀茂坪道懷疑失重心，撞毀路旁防撞欄及工程水馬後墮入約20至30米深山坡，43歲駕駛員一度被困，救出後清醒受傷送院；將軍澳道往將軍澳隧道方向通往秀茂坪道的支路一度封閉，運輸署表示其後已全線解封。香港電台、星島頭條及香港01均有報道。",
+          "time_hkt": "2026-12-08T06:28:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3645471/%E7%A7%80%E8%8C%82%E5%9D%AA%E9%81%93%E9%87%8D%E5%9E%8B%E8%B5%B7%E9%87%8D%E6%A9%9F%E5%A4%B1%E9%87%8D%E5%BF%83%E5%A2%AE20%E7%B1%B3%E5%B1%B1%E5%9D%A1-%E5%8F%B8%E6%A9%9F%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2-%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%81%93%E5%BE%80%E7%A7%80%E8%8C%82%E5%9D%AA%E9%81%93%E5%85%A8%E5%B0%81"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419244/%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%81%93%E5%90%8A%E8%87%82%E8%BB%8A%E5%A2%AE20%E7%B1%B3%E6%B7%B1%E5%B1%B1%E5%9D%A1-%E7%A7%80%E8%8C%82%E5%9D%AA%E9%81%93%E5%BE%80%E5%B0%87%E8%BB%8D%E6%BE%B3%E9%9A%A7%E9%81%93%E6%96%B9%E5%90%91%E5%85%A8%E7%B7%9A%E5%B0%81%E9%96%89"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880675-20261208.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普威脅若民主黨迫使政府停擺　將撤走包括烏克蘭在內海外駐軍並停止對外援助",
+          "summary": "美國總統特朗普在社交媒體表示，若民主黨迫使聯邦政府本周停擺，將被迫從亞洲、歐洲（包括烏克蘭及北約）、非洲等地撤走駐軍，並停止進一步對外援助，包括對烏克蘭的援助；國會須於周五前通過撥款，否則聯邦政府將停擺。半島電視台及衛報均有報道。",
+          "time_hkt": "2026-12-08T06:59:50+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "澳洲金礦商Northern Star拒絕Gold Fields修訂收購建議　指仍低估公司價值",
+          "summary": "澳洲金礦商Northern Star董事會一致拒絕Gold Fields修訂後的收購建議，主席指修訂建議仍遠未能反映公司基本價值，與對方進一步接觸會分散管理層對西澳KCGM礦場擴建等優先事項的精力；修訂建議為每股加入2.50澳元現金，並維持0.3125股Gold Fields股份的換股比例，路透社報道作價約259億美元。",
+          "time_hkt": "2026-12-08T05:53:54+08:00",
+          "sources": [
+            {
+              "name": "彭博",
+              "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/northern-star-rejects-gold-fields-santos-missiles-australia-briefing"
+            },
+            {
+              "name": "澳洲證券交易所",
+              "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077l318t5kldcs.pdf"
+            },
+            {
+              "name": "Proactive Investors",
+              "url": "https://www.proactiveinvestors.com/companies/news/1103103/northern-star-rejects-sweetened-gold-fields-takeover-bid-as-kcgm-remains-priority-1103103.html"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "酷芯公開發售獲逾4000倍超額認購　一手中籤率1%　今日掛牌",
+          "summary": "視覺處理人工智能系統晶片商酷芯公開發售部分錄得約4,514倍超額認購，一手中籤率1%，國際發售超購1倍；招股價定為每股131.2港元，集資淨額近4億港元，股份今日掛牌。無綫新聞報道。",
+          "time_hkt": "2026-12-08T05:52:00+08:00",
+          "sources": [
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1210623-%E9%85%B7%E8%8A%AF%E6%8B%9B%E8%82%A1%E7%8D%B2%E9%80%BE4000%E5%80%8D%E8%B6%85%E9%A1%8D%E8%AA%8D%E8%B3%BC"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "英國確認2027年5月26日起禁止16歲以下使用社交媒體　涵蓋範圍料廣於澳洲",
+          "summary": "英國政府確認，2027年5月26日起禁止16歲以下人士開設社交媒體帳戶，並須以高效年齡核查落實；當局預期YouTube、Instagram、TikTok、Facebook、Snapchat及X等平台在列，受影響服務或達約150至200個，遊戲、音樂串流、新聞及即時通訊應用程式則獲豁免。英國廣播公司、衛報及英國政府均有報道。",
+          "time_hkt": "2026-12-08T06:30:03+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+            },
+            {
+              "name": "英國政府",
+              "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "NASA羅曼太空望遠鏡公布首批七張影像　展示高解像度大範圍巡天能力",
+          "summary": "美國太空總署在三藩市美國地球物理聯盟年會公布南希·格雷斯·羅曼太空望遠鏡首批七張影像，包括逾100億像素的銀河系中心影像、船底座星雲複合體及天爐座A星系等，顯示其解像度接近哈勃而視野大得多；該望遠鏡於8月30日發射，用於研究暗能量、暗物質及系外行星。連線、The Verge及美國太空總署均有報道。",
+          "time_hkt": "2026-12-08T05:50:54+08:00",
+          "sources": [
+            {
+              "name": "連線",
+              "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+            },
+            {
+              "name": "美國太空總署",
+              "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
