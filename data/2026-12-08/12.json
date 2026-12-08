@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-08",
+  "hour": "12",
+  "updatedAt": "2026-12-08T12:02:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "ANOC全體代表大會在港開幕　陳國基稱為歷史時刻",
+          "summary": "國家及地區奧委會協會（ANOC）全體代表大會早上在本港開幕，國際奧委會主席考文垂及超過200個國家或地區奧委會領袖出席；政務司司長陳國基致辭稱這是香港的歷史性時刻，並指本港正循普及化、精英化、盛事化、專業化及產業化推動體育發展。香港電台、東網及am730均有報道。",
+          "time_hkt": "2026-12-08T10:06:46+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880705-20261208.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/sport/20261208/bkn-20261208102139965-1208_00882_001.html"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E9%AB%94%E8%82%B2/1067935/anoc%E5%A4%A7%E6%9C%83%E9%A6%96%E5%BA%A6%E8%90%BD%E6%88%B6%E9%A6%99%E6%B8%AF%E4%BB%8A%E6%97%A9%E6%8F%AD%E5%B9%95-%E9%99%B3%E5%9C%8B%E5%9F%BA-%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2%E6%80%A7%E6%99%82%E5%88%BB"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "首屆國際調解院論壇在港開幕　鄭若驊稱簽署國和加入國增至51個",
+          "summary": "首屆國際調解院論壇在港開幕，國際調解院秘書長鄭若驊表示簽署國和加入國已增至51個，截至今日有21個締約國，印證各方對調解院工作的信任。香港電台及香港文匯報均有報道。",
+          "time_hkt": "2026-12-08T10:22:01+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880695-20261208.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/08/AP6b177db1e4b028ec01973b39.html"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "銅鑼灣運動場65歲男子上跑步班　熱身後暈倒送院不治",
+          "summary": "一名65歲男子在銅鑼灣運動場參加跑步班，熱身後休息期間突然暈倒，送院搶救後不治。香港01、am730及東網均有報道。",
+          "time_hkt": "2026-12-08T10:40:15+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419282/%E9%8A%85%E9%91%BC%E7%81%A3%E9%81%8B%E5%8B%95%E5%A0%B465%E6%AD%B2%E7%94%B7%E5%AD%90%E4%B8%8A%E8%B7%91%E6%AD%A5%E7%8F%AD-%E7%86%B1%E8%BA%AB%E5%BE%8C%E4%BC%91%E6%81%AF%E6%9C%9F%E9%96%93%E6%9A%88%E5%80%92-%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1067927/%E9%8A%85%E9%91%BC%E7%81%A3%E9%81%8B%E5%8B%95%E5%A0%B465%E6%AD%B2%E7%94%B7%E5%AD%90%E4%B8%8A%E8%B7%91%E6%AD%A5%E7%8F%AD-%E7%86%B1%E8%BA%AB%E5%BE%8C%E6%9A%88%E5%80%92%E9%80%81%E9%99%A2%E4%B8%8D%E6%B2%BB"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261208/bkn-20261208105345092-1208_00822_001.html"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "澳洲聯邦警察悉尼拘捕40歲會計　涉為中國國安部搜集居澳香港民主派人士資料",
+          "summary": "澳洲聯邦警察周二在悉尼市中心拘捕一名40歲澳洲籍會計師，指他涉嫌主動聯絡中國國家安全部，並僱用私家偵探搜集一名居澳香港民主派人士的住址、職業、銀行資料及相關人士等個人資料；他被控一項蓄意外國干預及一項故意支持外國情報機構罪。澳洲廣播公司、半島電視台、英國廣播公司及香港01均有報道。",
+          "time_hkt": "2026-12-08T08:46:12+08:00",
+          "sources": [
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60419259/%E6%BE%B3%E6%B4%B2%E8%AD%A6%E6%96%B9%E6%82%89%E5%B0%BC%E6%8B%98%E4%B8%80%E7%94%B7%E6%9C%83%E8%A8%88-%E6%B6%89%E6%9B%BF%E4%B8%AD%E5%9C%8B%E7%9B%A3%E8%A6%96%E9%A6%99%E6%B8%AF%E6%B0%91%E4%B8%BB%E6%B4%BE%E4%BA%BA%E5%A3%AB"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "內地11月以美元計價出口按年升30.2%遜預期　進口升41.8%創五年半最快",
+          "summary": "海關總署公布，內地11月以美元計價出口按年增長30.2%，略低於市場預期的30.5%；進口按年增長41.8%，創五年半最快增速並高於預期的40%，上月貿易順差逾1,175億美元。香港電台、東網及美國全國廣播公司財經頻道均有報道。",
+          "time_hkt": "2026-12-08T10:54:11+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880702-20261208.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261208/bkn-20261208103129281-1208_00842_001.html"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "日本第3季GDP按季年率向下修訂至跌0.8%　遜預期",
+          "summary": "日本將第3季國內生產總值按季年率向下修訂至跌0.8%，前值為跌0.1%，市場原先估計持平，主要受出口疲弱拖累；10月實質薪酬按年升0.9%，增速放緩至9個月最慢。香港電台及日本時報均有報道。",
+          "time_hkt": "2026-12-08T09:59:35+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880692-20261208.htm"
+            },
+            {
+              "name": "日本時報",
+              "url": "https://www.japantimes.co.jp/business/2026/12/08/economy/japan-economic-contraction/"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "澳洲儲備銀行12月一致決定維持現金利率4.85厘不變",
+          "summary": "澳洲儲備銀行在今年最後一次議息會議一致決定維持現金利率於4.85厘，屬18年高位；今年已加息五次，下次議息為2027年2月9日。澳洲廣播公司及美國全國廣播公司財經頻道均有報道。",
+          "time_hkt": "2026-12-08T11:36:14+08:00",
+          "sources": [
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
+            }
+          ],
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "渣打香港稱網上銀行服務已恢復正常運作　數碼銀行服務全面恢復",
+          "summary": "渣打表示，渣打香港的網上銀行服務已恢復正常運作，手機銀行服務則於較早前恢復；隨着集團在全球逐步完成增設額外預防性安全防護措施，香港的數碼銀行服務已全面恢復正常運作，並就造成客戶不便深表歉意。香港電台、東網及香港文匯報均有報道。",
+          "time_hkt": "2026-12-08T10:37:25+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880697-20261208.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261208/bkn-20261208103912482-1208_00842_001.html"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/08/AP6b176fc3e4b028ec01973980.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "綠地香港復牌後一度急挫近三成　遭四間銀行入稟清盤呈請",
+          "summary": "綠地香港（00337）復牌後股價急挫，盤中最多下跌29%；公司公布於12月4日接獲滙豐、中國光大銀行香港分行、南洋商業銀行及大豐銀行向高等法院提交的清盤呈請，涉及未償還本金約1.33億美元，首次聆訊定於2027年2月17日。信報報道。",
+          "time_hkt": "2026-12-08T09:57:42+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4586933/%E7%95%B0%E5%8B%95%E8%82%A1%E4%B8%A8%E7%B6%A0%E5%9C%B0%E9%A6%99%E6%B8%AF%E6%8F%92%E8%BF%91%E4%B8%89%E6%88%90+%E9%81%AD%E5%82%B5%E6%AC%8A%E4%BA%BA%E5%85%A5%E7%A8%9F%E6%B8%85%E7%9B%A4"
+            },
+            {
+              "name": "香港交易所",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701356_c.pdf"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": []
+    }
+  ]
+}
