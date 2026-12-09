@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-09",
+  "hour": "16",
+  "updatedAt": "2026-12-09T15:58:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "香港機場部分航空公司旅客登記系統中午一度故障　國泰等須改人手辦理　下午1時45分起陸續恢復　日本羽田等地機場登機系統亦故障",
+          "summary": "機管局表示，受其中一個航空公司旅客登記系統供應商的系統故障影響，今日中午起香港國際機場部分航空公司包括國泰航空的旅客登記系統曾受影響，旅客登記須改由地勤人員人手進行，下午1時45分起已陸續恢復運作；日本航空亦稱當地時間約12時30分起，羽田等日本多個機場的登機系統故障，全日空部分系統同樣受影響，部分航班預計延誤。香港電台、無綫新聞、香港01、有線新聞、星島頭條及香港文匯報均有報道。",
+          "time_hkt": "2026-12-09T13:26:02+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880880-20261209.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1210881-%E6%A9%9F%E7%AE%A1%E5%B1%80%E9%83%A8%E5%88%86%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%99%BB%E8%A8%98%E7%B3%BB%E7%B5%B1%E4%B8%80%E5%BA%A6%E5%8F%97%E5%BD%B1%E9%9F%BF%E9%9C%80%E4%BA%BA%E6%89%8B%E9%80%B2%E8%A1%8C%E7%B3%BB%E7%B5%B1%E7%8F%BE%E5%B7%B2%E9%99%B8%E7%BA%8C%E6%81%A2%E5%BE%A9"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60419870/%E6%A9%9F%E5%A0%B4%E6%95%85%E9%9A%9C-%E6%A9%9F%E7%AE%A1%E5%B1%80-%E6%B6%89%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%99%BB%E8%A8%98%E7%B3%BB%E7%B5%B1%E4%BE%9B%E6%87%89%E5%95%86%E6%95%85%E9%9A%9C-%E7%B3%BB%E7%B5%B1%E9%99%B8%E7%BA%8C%E6%81%A2%E5%BE%A9"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/532983/%E6%97%A5%E8%88%AA-%E6%97%A5%E6%9C%AC%E9%83%A8%E5%88%86%E6%A9%9F%E5%A0%B4%E7%99%BB%E6%A9%9F%E7%B3%BB%E7%B5%B1%E6%95%85%E9%9A%9C-%E7%BE%BD%E7%94%B0%E6%94%B9%E4%BA%BA%E6%89%8B%E8%BE%A6"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3646027/%E6%A9%9F%E5%A0%B4%E6%95%85%E9%9A%9C%E6%A9%9F%E7%AE%A1%E5%B1%80%E6%B6%89%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E6%97%85%E5%AE%A2%E7%99%BB%E8%A8%98%E7%B3%BB%E7%B5%B1%E4%BE%9B%E6%87%89%E5%95%86%E6%95%85%E9%9A%9C-%E5%B7%B2%E9%99%B8%E7%BA%8C%E6%81%A2%E5%BE%A9"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "海洋公園2025至26年度整體虧損擴大至約3.85億元　總收入跌約7.6%　入場人次335萬",
+          "summary": "海洋公園公布2025至26年度業績，整體虧損擴大至約3.85億元，較2024至2025年度虧蝕的2.74億元還要多；該年度總收入11.9億元，按年減少約7.6%，海洋公園及水上樂園入場人次335萬，按年減少11萬，其中本地訪客人次減少7.7%，園方指反映市民跨境消費的宏觀趨勢。香港電台、香港01、無綫新聞、信報及am730均有報道。",
+          "time_hkt": "2026-12-09T12:02:05+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880868-20261209.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419608/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E8%99%A7%E6%90%8D3-85%E5%84%84-%E5%89%B5%E7%96%AB%E5%BE%8C%E6%96%B0%E9%AB%98-%E5%9C%92%E6%96%B9-%E5%85%A8%E7%90%83%E5%9C%B0%E7%B7%A3%E6%94%BF%E6%B2%BB%E5%8F%8A%E7%B6%93%E6%BF%9F%E5%BD%B1%E9%9F%BF"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4588069/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E4%B8%8A%E5%B9%B4%E5%BA%A6%E8%9D%953.85%E5%84%84+%E6%94%B6%E5%85%A5%E5%8F%8A%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1%E4%B8%8B%E8%B7%8C"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E8%B2%A1%E7%B6%93/1068182/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E6%95%B4%E9%AB%94%E8%99%A7%E6%90%8D%E6%93%B4%E8%87%B33.85%E5%84%84-%E5%8E%BB%E5%B9%B4%E5%BA%A6%E5%85%A5%E5%A0%B4%E4%BA%BA%E6%AC%A1335%E8%90%AC"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "截至3月底宏福苑援助基金收款逾47億元　推行援助項目及長遠居住安排預算支出約33億元",
+          "summary": "政府向立法會提交大埔宏福苑援助基金截至今年3月31日的財務報告，顯示援助基金收到的款項超過47億元，用於推行各援助項目及長遠居住安排的預算支出約33億元；截至3月底，援助項目支出超過7.14億元。香港電台、香港經濟日報及信報均有報道。",
+          "time_hkt": "2026-12-09T12:56:41+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880878-20261209.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4238060/%E5%AE%8F%E7%A6%8F%E8%8B%91%EF%BD%9C%E6%8F%B4%E5%8A%A9%E5%9F%BA%E9%87%91%E7%B4%AF%E8%A8%88%E6%94%B6%E8%BF%9144%E5%84%84%E6%8D%90%E6%AC%BE%E3%80%80%E9%A0%90%E7%95%9933%E5%84%84%E6%8E%A8%E6%8F%B4%E5%8A%A9%E9%A0%85%E7%9B%AE%E5%8F%8A%E9%95%B7%E9%81%A0%E5%B1%85%E4%BD%8F%E5%AE%89%E6%8E%92%E6%96%B9%E6%A1%88"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4588101/%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%9F%BA%E9%87%91%E4%B8%A8%E6%88%AA%E8%87%B33%E6%9C%88%E5%BA%95%E6%94%B647%E5%84%84+33%E5%84%84%E7%94%A8%E6%96%BC%E5%90%84%E6%8F%B4%E5%8A%A9%E5%8F%8A%E9%95%B7%E9%81%A0%E5%B1%85%E4%BD%8F%E5%AE%89%E6%8E%92"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "調查：本港學童快樂指數創近年新高　小四至中三學生學業壓力增加",
+          "summary": "嶺南大學、中文大學及香港大學合作的2025/26年度調查顯示，以10分為滿分，本港學童快樂指數及生命價值指數分別升至6.98和7.14，創近年新高；小四至中三學生的學業壓力均有增加，其中小四學生學業壓力急升11%，而「沒有受到欺凌」指數下跌1.34%。香港電台、嶺南大學及點新聞均有報道。",
+          "time_hkt": "2026-12-09T13:44:30+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880884-20261209.htm"
+            },
+            {
+              "name": "嶺南大學",
+              "url": "https://www.ln.edu.hk/cht/news/press-releases/20261209/hong-kong-school-children-s-happiness-and-sense-of-life-worth-living-indices-have-risen-to-new-highs-in-recent-years"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/09/AP6b18d527e4b076e7d57261d4.html"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "韓國執政黨等四黨提出最高法院院長曹喜大彈劾動議　憲政史上第二次",
+          "summary": "韓國執政共同民主黨等四個政黨共同提出針對最高法院院長曹喜大的彈劾動議，是韓國憲政史上第二次針對最高法院院長提出彈劾；動議列舉六大理由，包括前年12月緊急戒嚴期間未採取措施守護司法權等，國會須在動議提請全體會議審議後24至72小時內表決，若獲通過曹喜大將被暫停職務直至憲法法院裁決。香港電台、新華社、半島電視台及路透社均有報道。",
+          "time_hkt": "2026-12-09T12:31:16+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880870-20261209.htm"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "外交部：中歐經貿本質互利共贏　中方密切關注歐盟相關貿易工具推進動向",
+          "summary": "外交部發言人毛寧在例行記者會表示，中歐經貿關係的本質是互利共贏，保護主義無助於提升歐洲競爭力，只會損害企業和消費者利益，希望歐方恪守市場開放承諾和公平競爭原則，避免繼續出台限制性、歧視性措施；中方將密切關注歐盟相關貿易工具的推進動向，堅決維護自身正當權益。中新網、商業電台及香港文匯報均有報道。",
+          "time_hkt": "2026-12-09T15:25:00+08:00",
+          "sources": [
+            {
+              "name": "中新網",
+              "url": "http://www.chinanews.com.cn/gn/2026/12-09/10745533.shtml"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/china/2663538"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "美國證交會起訴26人及8家實體　涉跨境「唱高散貨」　當中17人居於內地、香港及美國",
+          "summary": "美國證券交易委員會宣布起訴26名個人及8家實體，涉跨境欺詐等不當行為，令投資者損失數億美元；其中針對10隻美股「唱高散貨」個案的起訴涉及17人，分別居於內地、香港及美國，被告涉嫌指示投資者同步交易以製造需求假象並抬高股價，其後拋售獲利。美國證交會、有線新聞、東網及香港經濟日報均有報道。",
+          "time_hkt": "2026-12-09T13:59:14+08:00",
+          "sources": [
+            {
+              "name": "美國證交會",
+              "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%e8%b2%a1%e7%b6%93%e8%b3%87%e8%a8%8a/533002/%E7%BE%8E%E8%AD%89%E4%BA%A4%E6%9C%83%E8%B5%B7%E8%A8%B426%E4%BA%BA%E5%8C%85%E6%8B%AC%E5%B1%85%E6%B8%AF%E5%8F%8A%E5%85%A7%E5%9C%B0%E4%BA%BA%E5%A3%AB-%E6%B6%89%E8%B7%A8%E5%A2%83-%E5%94%B1"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261209/bkn-20261209152519081-1209_00842_001.html"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4238031/%E5%94%B1%E9%AB%98%E6%95%A3%E8%B2%A8%EF%BD%9CSEC%E8%B7%A8%E5%9C%8B%E6%89%93%E6%93%8A%E4%B8%AD%E6%B8%AF%E7%BE%8E%E6%93%8D%E7%B8%B1%E9%9B%86%E5%9C%98%E3%80%80IPO%E6%89%BF%E9%8A%B7%E5%95%86%E5%90%8C%E9%81%AD%E6%AE%83"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}
