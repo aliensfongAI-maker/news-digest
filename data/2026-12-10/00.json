@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-10",
+  "hour": "00",
+  "updatedAt": "2026-12-09T23:59:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "伊朗宣布全國停擺一天　應對流感蔓延及燃料短缺　政府辦公室及公共場所關閉",
+          "summary": "伊朗政府宣布周三全國停擺一天，關閉全國政府辦公室及公共場所，學校及大學改為網上授課，政府發言人稱目的是遏止流感蔓延並節省燃料，背景是美國和以色列對伊朗的戰事、海上封鎖及制裁加劇能源短缺；銀行、緊急服務、軍警照常運作。紐約時報、半島電視台、衛報、英國廣播公司、法國24、澳洲廣播公司、美國全國廣播公司財經頻道及哥倫比亞廣播公司均有報道。",
+          "time_hkt": "2026-12-09T20:11:27+08:00",
+          "sources": [
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+            },
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
+            },
+            {
+              "name": "澳洲廣播公司",
+              "url": "https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
+            },
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "英國就伊朗涉嫌監控英外交部人員召見伊朗大使　一名英伊雙重國籍男子被控違反國家安全法",
+          "summary": "英國反恐警察表示，一名45歲、擁有英國和伊朗雙重國籍的男子涉嫌為伊朗監控英國外交、聯邦及發展事務部工作人員，被控在2025年5月至2026年3月期間從事可能協助外國情報機構的活動，英國外交部召見伊朗駐英大使表明不會容忍此類行為，伊朗駐英大使館據報拒絕接受指控。香港電台、新華社、美聯社、哥倫比亞廣播公司及路透社均有報道。",
+          "time_hkt": "2026-12-09T21:08:07+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880936-20261209.htm"
+            },
+            {
+              "name": "新華社",
+              "url": "https://www.news.cn/world/20261209/6d8350e8de454b959ead261133262cf3/c.html"
+            },
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/britain-iran-surveillance-court-london-siavash-rastinifard-af746202e00565815ec4a118b7869112"
+            },
+            {
+              "name": "哥倫比亞廣播公司",
+              "url": "https://www.cbsnews.com/news/uk-iran-war-spying-man-charged-foreign-office/"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "加拿大央行加息0.25厘　指標利率升至2.75厘　連續兩次會議加息",
+          "summary": "加拿大央行宣布加息0.25厘，指標利率升至2.75厘，連續兩次會議加息，符合市場預期；總裁麥克勒姆表示，利率回到中性區域中間點，貨幣政策處於應對未來風險的理想位置，並刪去10月聲明中或需進一步加息的措辭。香港電台、東網、無綫新聞、路透社及華爾街日報均有報道。",
+          "time_hkt": "2026-12-09T22:45:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880943-20261209.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261209/bkn-20261209224651830-1209_00842_001.html"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1210977-%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A4%AE%E8%A1%8C%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF025%E5%8E%98%E7%AC%A6%E5%90%88%E5%B8%82%E5%A0%B4%E9%A0%90%E6%9C%9F"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Google推出Gemini「minis」人工智能協作代理　可分派持續工作並在Workspace等平台協作",
+          "summary": "Google周三全球推出企業版Gemini代理，並推出名為「minis」的專責人工智能協作代理，可獲分派持續職責，擁有自己的電郵及Google Drive，並可在Gmail、Docs以至Microsoft 365、Slack等平台與團隊協作，冀追趕微軟及Anthropic的同類產品。TechCrunch、美國全國廣播公司財經頻道及彭博均有報道。",
+          "time_hkt": "2026-12-09T22:30:00+08:00",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "英國競爭及市場管理局調查Meta　涉限制競爭對手人工智能代理經WhatsApp使用",
+          "summary": "英國競爭及市場管理局周三就Meta涉嫌限制競爭對手人工智能代理透過WhatsApp接觸用戶展開調查，並表示傾向施加臨時措施，防止Meta在調查期間限制競爭對手人工智能代理接入WhatsApp；Meta上月在英國推出自家人工智能代理Muse。路透社、彭博及英國政府網站均有報道。",
+          "time_hkt": "2026-12-09T23:19:58+08:00",
+          "sources": [
+            {
+              "name": "英國政府網站",
+              "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}
