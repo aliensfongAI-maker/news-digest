@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-10",
+  "hour": "08",
+  "updatedAt": "2026-12-10T08:01:01+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美國眾議院一致通過法案　擬禁止中國聯網汽車進口、生產及銷售　至少至2042年",
+          "summary": "美國眾議院無異議通過《2026年聯網汽車安全法》，擬禁止與中國有關的聯網汽車、軟件及硬件在美國進口、生產及銷售，禁令至少延續至2042年；法案仍須參議院通過。紐約時報、美國全國廣播公司財經頻道、路透社、星島日報及民視均有報道。",
+          "time_hkt": "2026-12-10T05:22:54+08:00",
+          "sources": [
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+            },
+            {
+              "name": "美國全國廣播公司財經頻道",
+              "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+            },
+            {
+              "name": "星島日報",
+              "url": "https://www.singtaousa.com/2026/12/09/news/usa/u-s-house-of-representatives-passes-china-car-ban-until-at-least-2042/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "哥倫比亞總統稱其直升機成為無人機襲擊目標　爆炸致一死一重傷",
+          "summary": "哥倫比亞總統德拉埃斯普列亞表示，一架無人機在南部納里尼奧省首府帕斯托針對其直升機及保安人員發動「恐怖襲擊」，無人機未擊中目標，在停機坪不遠處墜落，造成一名女子死亡、另一人重傷；他其後指事件很可能由前哥倫比亞革命武裝力量異議組織「哈科沃·阿雷納斯西部陣線」發動。衛報、半島電視台、紐約時報、路透社及香港文匯報均有報道。",
+          "time_hkt": "2026-12-10T05:01:43+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "俄羅斯法院延長涉間諜案日本記者羈押期至2027年3月13日",
+          "summary": "俄羅斯莫斯科一個法院決定，將涉嫌觸犯間諜罪名的日本《北海道新聞》記者今井裕紀的羈押期限，由今年12月12日延長至2027年3月13日；國際文傳電訊社報道，俄羅斯調查機構正式指控這名記者從事間諜活動，報道引述消息指他不認罪，稱自己在俄羅斯從事新聞工作，日方並提出抗議。香港電台及無綫新聞均有報道。",
+          "time_hkt": "2026-12-10T05:10:54+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880956-20261210.htm"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股收市個別發展　道指曾挫近590點收市跌3點　納指升約0.2%",
+          "summary": "聯儲局公布議息結果後，美股三大指數早段下跌，收市個別發展但變動不大；道瓊斯指數尾市最多跌近590點，低見50151點，收報50735點，跌3點，標普500指數收報7258點，升不足1點，納斯達克指數收報24063點，升37點，升幅約0.2%。香港電台及無綫新聞均有報道。",
+          "time_hkt": "2026-12-10T05:18:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1880960-20261210.htm"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "金管局將基本利率上調25個基點至4.5厘　跟隨聯儲局加息",
+          "summary": "香港金融管理局一如預期，將基本利率上調25個基點至4.5厘，與美國聯邦儲備局加息的舉措保持一致。南華早報、新浪財經及每日經濟新聞均有報道。",
+          "time_hkt": "2026-12-10T07:52:25+08:00",
+          "sources": [
+            {
+              "name": "新浪財經",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqznr3689904.shtml"
+            },
+            {
+              "name": "每日經濟新聞",
+              "url": "https://www.nbd.com.cn/articles/2026-12-10/4674238.html"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "英偉達補交延遲季報　黃仁勳復任後基本年薪減至1美元　公司警告或面臨巨額罰款",
+          "summary": "英偉達在寬限期屆滿前向美國證交會補交季度報告，並披露復任行政總裁的黃仁勳基本年薪調降至1美元，2028財年結束前不獲現金獎勵，他此前辭任時已放棄價值約1.89億美元的未歸屬股權獎勵；文件又指美國證交會、司法部及商務部等正調查與Megaspeed或出口管制相關事項，公司警告或須繳付巨額罰款，並可能修訂過往財務報表。英國廣播公司、衛報、TechCrunch、紐約時報及香港01均有報道。",
+          "time_hkt": "2026-12-10T05:48:00+08:00",
+          "sources": [
+            {
+              "name": "英國廣播公司",
+              "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60420163/%E8%8B%B1%E5%81%89%E9%81%94%E8%A3%9C%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E6%8A%AB%E9%9C%B2%E9%BB%83%E4%BB%81%E5%8B%B3%E5%B9%B4%E8%96%AA%E7%A0%8D%E8%87%B31%E7%BE%8E%E5%85%83-%E7%8D%8E%E9%87%91%E8%82%A1%E7%A5%A8%E5%81%9C%E7%99%BC%E8%87%B32028"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
