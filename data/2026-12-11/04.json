@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-11",
+  "hour": "04",
+  "updatedAt": "2026-12-11T04:00:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "王毅晤法國外長巴羅　稱中方願同歐洲通過對話協商妥處經貿分歧",
+          "summary": "中共中央政治局委員、外交部長王毅在北京同法國外長巴羅舉行會談，表示中方願同歐洲分享中國的市場和發展機遇，通過對話協商妥處具體經貿分歧，推動中歐關係健康穩定發展，並希望法方為此發揮建設性作用；巴羅表示歐方不願打貿易戰，主張通過對話磋商妥處分歧。香港電台及都市日報均有報道。",
+          "time_hkt": "2026-12-11T00:16:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881088-20261211.htm"
+            },
+            {
+              "name": "都市日報",
+              "url": "https://metrohk.com.hk/%E4%B8%AD%E5%9C%8B/%E7%8E%8B%E6%AF%85%E6%99%A4%E6%B3%95%E5%A4%96%E9%95%B7%E5%80%A1%E5%B0%8D%E8%A9%B1%E8%A7%A3%E6%B1%BA%E7%B6%93%E8%B2%BF%E5%88%86%E6%AD%A7-86648b"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "卡尼稱美加貿易談判沒有取得任何進展　加拿大尋求降低美國對鋼鋁等產品關稅",
+          "summary": "加拿大總理卡尼表示，自上月美加兩國領導人會晤以來，雙方就潛在貿易協議進行的談判沒有取得任何進展，雙方需要找到更多時間解決談判中的一些關鍵問題；加拿大正尋求達成協議，以降低美國對鋼鐵和鋁等重要產品徵收的關稅，卡尼與美國總統特朗普定於下周在佛羅里達州舉行的二十國集團峰會期間再次會晤。香港電台及路透社均有報道。",
+          "time_hkt": "2026-12-11T00:38:19+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881096-20261211.htm"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/americas/us-canada-made-no-progress-trade-talks-since-last-month-says-carney-2026-12-10/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "刺殺作家魯西迪的兇徒被美國聯邦法院判處10年監禁",
+          "summary": "2022年在美國紐約州夏托誇一個講座舞台上持刀襲擊英國作家薩爾曼·魯西迪的兇徒，被美國聯邦法院判處監禁，衛報報道聯邦刑期為10年。路透社及衛報均有報道。",
+          "time_hkt": "2026-12-11T03:36:23+08:00",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/legal/government/salman-rushdie-stabber-get-federal-sentence-us-court-2026-12-10/"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": []
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": []
+    }
+  ]
+}
