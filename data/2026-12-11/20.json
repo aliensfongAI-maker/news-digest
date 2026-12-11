@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-11",
+  "hour": "20",
+  "updatedAt": "2026-12-11T20:01:23+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "瑪麗醫院新臨床大樓28部升降機完成執修及測試　機電署批出復用證　臨床服務料明年1月起分階段遷入",
+          "summary": "建築署匯報瑪麗醫院新臨床大樓所有28部升降機的執修、試運行及模擬測試已完成並交付醫管局，機電工程署覆檢後發出復用證，建築署計劃本月底前正式交付新大樓，醫管局預計明年1月起分階段將臨床服務遷入，整個搬遷預計於農曆新年後完成。",
+          "time_hkt": "2026-12-11T16:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881183-20261211.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261211/s00001/1796976990060/%e7%91%aa%e9%ba%97%e9%86%ab%e9%99%a2%e6%96%b0%e5%a4%a7%e6%a8%93%e5%8d%87%e9%99%8d%e6%a9%9f%e5%ae%8c%e6%88%90%e5%9f%b7%e4%bf%ae%e5%8f%8a%e9%81%8b%e8%a1%8c%e6%b8%ac%e8%a9%a6-%e6%96%99%e8%87%a8%e7%89%80%e6%9c%8d%e5%8b%99%e6%98%8e%e5%b9%b4%e4%b8%80%e6%9c%88%e8%b5%b7%e5%88%86%e9%9a%8e%e6%ae%b5%e9%81%b7%e5%85%a5"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3646935/瑪麗醫院壞𨋢全數升降機已完成執修及測試-料明年一月起分階段將臨床服務遷入新大樓"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377776/queen-mary-hospital-relocate-clinical-services-new-block-after-lifts-scandal"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100500.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "政府宣布高層官員任命　邱國鼎本月29日出任發展局常任秘書長　曾志深接任知識產權署署長",
+          "summary": "政府宣布，現任路政署署長邱國鼎將於12月29日出任發展局常任秘書長（工務），接替即將展開退休前休假的劉俊傑；現任知識產權署副署長曾志深將於12月16日出任知識產權署署長，接替即將展開退休前休假的黃福來。",
+          "time_hkt": "2026-12-11T16:00:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100301.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881181-20261211.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261211/s00001/1796977016125/%e8%b7%af%e6%94%bf%e7%bd%b2%e9%95%b7%e9%82%b1%e5%9c%8b%e9%bc%8e%e5%b0%87%e5%87%ba%e4%bb%bb%e7%99%bc%e5%b1%95%e5%b1%80%e5%b8%b8%e7%a7%98-%e5%89%af%e7%9f%a5%e8%ad%98%e7%94%a2%e6%ac%8a%e7%bd%b2%e9%95%b7%e6%9b%be%e5%bf%97%e6%b7%b1%e5%8d%87%e4%bb%bb%e7%bd%b2%e9%95%b7"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3646965/高官任命路政署長邱國鼎升官-月底出任發展局常秘-知識產權署副署長曾志深接任署長"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "香港中醫醫院即日起分階段展開24小時住院服務　加強中西醫協作深度治療",
+          "summary": "香港中醫醫院投入服務一周年，即日起分階段展開24小時住院服務，為病人進行密集式、更全面的中西醫協作深度治療。",
+          "time_hkt": "2026-12-11T18:41:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881208-20261211.htm"
+            }
+          ],
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "基輔市中心汽車爆炸釀4死　烏克蘭檢方以恐怖襲擊方向調查",
+          "summary": "烏克蘭首都基輔市中心鄰近聖索菲亞廣場一帶周五發生汽車爆炸，造成4人死亡，基輔市長及警方證實有人喪生，檢方以「恐怖襲擊」方向調查事件。",
+          "time_hkt": "2026-12-11T17:21:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/europe/people-killed-by-car-explosion-kyiv-mayor-says-2026-12-11/"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "印尼國會選出農業部長Amran出任副總統　填補吉布蘭請辭後空缺",
+          "summary": "印尼國會周五選出農業部長、總統普拉博沃的盟友Amran出任副總統，填補吉布蘭11月12日請辭後留下的空缺。",
+          "time_hkt": "2026-12-11T16:04:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377727/indonesia-picks-prabowo-ally-amran-new-vp-amid-power-reconfiguration"
+            },
+            {
+              "name": "民視新聞",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026C11W0552"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "國際油價重挫約5%　布蘭特原油跌至今年8月以來最低水平",
+          "summary": "以色列總理內塔尼亞胡下台及美國國會限制對伊朗動武，令市場對伊朗戰事降級的預期重燃，地緣風險溢價縮水，國際油價周五重挫約5%，布蘭特原油跌至今年8月以來最低水平。",
+          "time_hkt": "2026-12-11T16:42:00+08:00",
+          "sources": [
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261211/bkn-20261211161635201-1211_00842_001.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://m.hkej.com/landing/mobarticle2/id/4590182/%E6%AD%90%E8%82%A1%E6%97%A9%E6%AE%B5%E8%B7%8C%E9%80%BE1-%20%E6%B2%B9%E5%83%B9%E6%8C%AB5-"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/11/AP6b1be384e4b028ec0197b191.html"
+            },
+            {
+              "name": "鉅亨網",
+              "url": "https://news.cnyes.com/news/id/6690941"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指全日跌197點收報22227點　曾挫逾530點創年內新低　二萬二關失而復得",
+          "summary": "港股周五跌幅逐步收窄，恒指曾跌至21892點、跌逾530點創年內新低，收市報22227點，跌197點或0.88%，成交2143億元，恒生科技指數倒升0.31%，全周計恒指跌45點、連跌兩周。",
+          "time_hkt": "2026-12-11T16:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881184-20261211.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261211/1796976647572/%e6%81%92%e6%8c%87%e6%94%b6%e5%b8%82%e8%b7%8c197%e9%bb%9e-%e5%8c%97%e6%b0%b4%e6%b5%81%e5%85%a588%e5%84%84%e5%85%83-%e5%85%a8%e5%91%a8%e8%a8%88%e6%81%92%e6%8c%87%e8%b7%8c45%e9%bb%9e%e9%80%a3%e8%b7%8c%e5%85%a9%e5%91%a8-%e5%9c%8b%e6%8c%87-%e7%a7%91%e6%8c%87%e5%8d%87"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "金管局整合多區辦事處　租用西九龍環球匯第3座約53萬平方呎　租期10年",
+          "summary": "金管局表示將整合分布全港多區的不同部門及主要子公司，租用西九龍環球匯第3座約53萬平方呎辦公室，租期10年，明年下半年至2028年陸續遷入，總部仍設於中環國際金融中心二期，新辦公室租金較現時多區辦公室的平均租金水平低。",
+          "time_hkt": "2026-12-11T16:15:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881188-20261211.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261211/1796976888779/%e9%87%91%e7%ae%a1%e5%b1%80%e6%98%8e%e5%b9%b4%e7%a7%9f%e8%a5%bf%e4%b9%9d%e9%be%8digc%e7%ac%ac%e4%b8%89%e5%ba%a7-%e4%bd%94%e5%9c%b053%e8%90%ac%e5%b9%b3%e6%96%b9%e5%91%8e-%e7%a7%9f%e6%9c%9f10%e5%b9%b4"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/investment/3646939/金管局擴張辦公室-新租西九環球匯53萬呎10年-財務部明年起陸續進駐"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/banking-finance/article/3377742/hkma-strikes-10-year-deal-lease-18-floors-igc-tower-west-kowloon"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "聯交所刊發諮詢文件　建議將GEM併入主板並新增第十八D章　另擬設停牌公司有限度交易機制",
+          "summary": "聯交所刊發諮詢文件，建議將GEM併入主板，在《主板上市規則》新增第十八D章為中小企業訂立上市規定並廢除《GEM上市規則》，同時建議新設有限度交易機制，讓部分符合條件的停牌公司股份可進行有限度交易，諮詢期至明年2月。",
+          "time_hkt": "2026-12-11T16:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881197-20261211.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261211/1796981751972/%e6%b8%af%e4%ba%a4%e6%89%80%e5%bb%ba%e8%ad%b0gem%e4%bd%b5%e5%85%a5%e4%b8%bb%e6%9d%bf-%e8%a8%ad%e6%a9%9f%e5%88%b6%e4%be%9b%e5%81%9c%e7%89%8c%e5%85%ac%e5%8f%b8%e8%82%a1%e4%bb%bd%e4%ba%a4%e6%98%93"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3646985/港交所研將GEM併入主板-設立停牌有限度交易機制-散戶只沽不買"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "中原城市領先指數CCL按周跌0.59%　報156.93創近7個月新低　八大指數4周內第二度齊跌",
+          "summary": "反映本港二手樓價走勢的中原城市領先指數（CCL）最新報156.93，按周跌0.59%，創近7個月新低，八大指數再次齊跌，是4周內第二次，反映樓價下調速度加快。",
+          "time_hkt": "2026-12-11T16:05:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881182-20261211.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantp/20261211/1796977801583/ccl%e6%8c%89%e5%91%a8%e8%b7%8c0-59-%e8%bf%917%e5%80%8b%e6%9c%88%e6%96%b0%e4%bd%8e-%e5%85%ab%e5%a4%a7%e6%8c%87%e6%95%b84%e5%91%a8%e5%85%a7%e7%ac%ac%e4%ba%8c%e5%ba%a6%e9%bd%8a%e8%b7%8c"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}
