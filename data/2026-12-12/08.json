@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-12",
+  "hour": "08",
+  "updatedAt": "2026-12-12T07:56:50+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美國密爾沃基伊斯蘭中心槍擊案釀2死1傷　19歲槍手穿納粹標誌防彈衣遭持槍民眾擊斃",
+          "summary": "美國威斯康星州密爾沃基市一間伊斯蘭中心當地周五發生槍擊案，警方指身穿帶有納粹符號防彈衣的19歲槍手向民眾開火，造成1死1傷，其後被一名持槍民眾擊中，送院後傷重不治，警方相信襲擊針對穆斯林社群。",
+          "time_hkt": "2026-12-12T05:41:18+08:00",
+          "sources": [
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17378290"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/international/player?newsId=672970"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60421051/美國密爾沃基市清真寺爆槍擊案1死1傷-槍手遭持槍民眾擊斃-有片"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "澤連斯基表態支持俄烏節日停火　並列出包括聖誕假期的合共九天停火時段",
+          "summary": "烏克蘭總統澤連斯基與美國總統特朗普通話後表示支持節日停火建議，並列出除元旦及東正教聖誕節外亦包括12月24日至26日聖誕假期的停火時段，各方將盡快敲定細節。",
+          "time_hkt": "2026-12-12T06:19:21+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881238-20261212.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3647135/俄烏戰爭特朗普稱普京同意節日停火兼換戰俘-澤連斯基支持"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/international/player?newsId=672971"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股收市個別發展　道指跌154點連跌3日　納指反彈逾1%",
+          "summary": "美股周五收市個別發展，道瓊斯指數跌154點或0.31%報48,993點，連跌3日並失守49,000點，標普500指數升0.28%，納斯達克指數升1.09%，科技股反彈而油價急跌紓緩通脹憂慮。",
+          "time_hkt": "2026-12-12T05:29:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4590971/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881232-20261212.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3647131/美股日誌科技股反彈-道指失守四萬九-紐約期油急挫航空股起飛"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/finance/player?newsId=672978"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股ADR普遍向上　騰訊、阿里ADR高於本港收市價　夜期收市升184點",
+          "summary": "港股美國預託證券普遍向上，騰訊、美團及阿里巴巴ADR較本港昨日收市價升近1%或以上，滙控股ADR偏軟，恒指夜期收市升184點報22,394點，較現貨高水約166點。",
+          "time_hkt": "2026-12-12T06:16:18+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881234-20261212.htm"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/finance/player?newsId=672979"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": []
+    }
+  ]
+}
