@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "hour": "04",
+  "updatedAt": "2026-12-12T03:59:41+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": []
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普稱普京同意兩輪俄烏節日停火　涵蓋元旦假期及東正教聖誕節",
+          "summary": "美國總統特朗普表示與俄羅斯總統普京通話後，普京同意在12月31日至明年1月2日及明年1月6日至8日在俄烏戰場實施節日停火，雙方亦敲定交換共3,404名戰俘及被拘留人員，烏克蘭暫未確認停火。",
+          "time_hkt": "2026-12-12T01:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60421044/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E6%99%AE%E4%BA%AC%E5%90%8C%E6%84%8F%E5%85%A9%E8%BC%AA%E4%BF%84%E7%83%8F%E7%AF%80%E6%97%A5%E5%81%9C%E7%81%AB-%E6%B6%B5%E8%93%8B%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E5%8F%8A%E6%9D%B1%E6%AD%A3%E6%95%99%E8%81%96%E8%AA%95%E7%AF%80"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881229-20261212.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261212/bkn-20261212020529325-1212_00992_001.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股周五反彈　道指升逾300點　油價瀉逾7%紓緩加息壓力",
+          "summary": "美股經歷前一日急跌後於周五反彈，截至本港時間凌晨零時35分，道指升336點或0.68%報49,484點，標普500指數升1.04%，納指升1.56%，國際油價曾挫逾7%，紓緩市場對聯儲局加息的憂慮。",
+          "time_hkt": "2026-12-12T00:45:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4590956/%E7%BE%8E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E9%81%93%E6%8C%87%E5%8F%8D%E5%BD%88%E8%B6%85%E9%81%8E300%E9%BB%9E+%E6%B2%B9%E5%83%B9%E7%80%89%E9%80%BE7%25%E7%B4%93%E7%B7%A9%E5%8A%A0%E6%81%AF%E5%A3%93%E5%8A%9B"
+            },
+            {
+              "name": "Now財經",
+              "url": "https://finance.now.com/news/post.php?id=997039"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": []
+    }
+  ]
+}
