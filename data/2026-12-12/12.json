@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-12",
+  "hour": "12",
+  "updatedAt": "2026-12-12T11:58:52+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "洪水橋大學城三幅用地月底截止申請　蔡若蓮：不限院校申請數量　融資方案多元穩健評分較高",
+          "summary": "教育局局長蔡若蓮表示，洪水橋大學城三幅校園用地將於本月31日截止申請，當局不限制院校申請土地數量，有院校有意申請多於一幅，審批會一籃子考慮發展定位、院校實力及融資方案，融資方案越多元化穩健評分越高。",
+          "time_hkt": "2026-12-12T09:05:00+08:00",
+          "sources": [
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2664002"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3647152/北都大學城蔡若蓮院校申請北都用地無上限-融資方案多元穩建會較高分"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261212/bkn-20261212095020621-1212_00822_001.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4590977/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881250-20261212.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "第60屆工展會在維園開幕　李家超主持啟動儀式",
+          "summary": "由香港中華廠商聯合會主辦的第60屆工展會在維園開幕，行政長官李家超主持啟動儀式，會場設有11個主題展區及超過900個攤位，大會安排總值超過400萬元獎賞。",
+          "time_hkt": "2026-12-12T11:09:53+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881257-20261212.htm"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2664016"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美國參議院通過臨時撥款法案　聯邦政府避過停擺　資金延至明年3月19日",
+          "summary": "美國參議院在限期前通過已獲眾議院批准的臨時撥款法案，為大部分聯邦政府機構提供資金至明年3月19日，聯邦政府避過節日前停擺，法案將提交總統特朗普簽署。",
+          "time_hkt": "2026-12-12T10:16:00+08:00",
+          "sources": [
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/international/2663992"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "梁傑財案　紐約法官拒絕立即釋放15歲女疑犯　除非證明有適當監管",
+          "summary": "紐約布魯克林家事法庭拒絕立即釋放涉梁傑財遇襲案的15歲少女，法官表示若辯方能證明她在康涅狄格州住所會得到宵禁監控等適當監管，願意考慮讓她獲釋，她未被控參與導致梁傑財死亡的毆打。",
+          "time_hkt": "2026-12-12T10:56:36+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881248-20261212.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3647180/梁傑財案-辯方律師要求釋放15歲女疑犯-遭法官拒絕"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60421079/梁傑財-15歲女疑犯或獲釋-法官稱13歲疑犯收容設施-模範居民"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": []
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "許正宇：香港黃金中央清算及結算系統試營運暢順　有信心明年第一季正式啟用",
+          "summary": "財經事務及庫務局局長許正宇表示，香港黃金中央清算及結算系統自7月試營運以來運作十分暢順，試行階段有11間銀行參與，他有信心系統可於明年第一季正式啟用，並由黃金貨物結算拓展至貨銀對付。",
+          "time_hkt": "2026-12-12T10:19:55+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881252-20261212.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3647172/黃金中央清算系統7月試行-許正宇有信心明年首季啟用"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4590979/"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": []
+    }
+  ]
+}
