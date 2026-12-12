@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "hour": "08",
+  "updatedAt": "2026-12-13T07:48:57+08:00",
+  "sections": [
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "加拿大與印度完成自由貿易協定談判　卡尼稱將削減或取消逾95%貿易的關稅",
+          "summary": "加拿大總理卡尼在印度總理莫迪到訪渥太華期間宣布，兩國已完成全面自由貿易協定談判，將削減或取消逾95%貿易的關稅，卡尼形容這是印度歷來議定最全面的協議之一，有助加拿大推動貿易夥伴多元化。",
+          "time_hkt": "2026-12-13T04:45:00+08:00",
+          "sources": [
+            {
+              "name": "美聯社",
+              "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
+            },
+            {
+              "name": "CBC",
+              "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+            },
+            {
+              "name": "加拿大總理辦公室",
+              "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
