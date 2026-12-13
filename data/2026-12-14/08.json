@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "hour": "08",
+  "updatedAt": "2026-12-14T07:56:28+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "甘肅白銀市會寧縣清晨發生5.8級地震　震源深度10公里　震中附近部分農村房屋受損　中國地震局啟動三級應急響應",
+          "summary": "甘肅白銀市會寧縣14日清晨5時13分發生5.8級地震，震源深度10公里，蘭州及鄰近的青海、寧夏部分城市有震感；新華社其後報道震中附近部分農村房屋受損，有被困群眾被救出，當局正排查人員傷亡情況，中國地震局並啟動三級應急響應。",
+          "time_hkt": "2026-12-14T05:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881388-20261214.htm"
+            },
+            {
+              "name": "新華網",
+              "url": "https://www.news.cn/politics/20261214/02fb10c83a2743d8a35cdc84766a8f35/c.html"
+            },
+            {
+              "name": "中新網",
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748065.shtml"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "習近平在邁阿密會見歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩",
+          "summary": "新華社報道，國家主席習近平於美國當地時間13日在邁阿密出席二十國集團峰會期間，會見歐洲理事會主席科斯塔和歐盟委員會主席馮德萊恩。",
+          "time_hkt": "2026-12-14T07:02:00+08:00",
+          "sources": [
+            {
+              "name": "新華網",
+              "url": "http://www.news.cn/20261214/9df5335a1148412886ff5fcfb744a3c0/c.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881398-20261214.htm"
+            },
+            {
+              "name": "聯合早報",
+              "url": "https://www.zaobao.com.sg/news/china/story20261214-10149506"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
