@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "hour": "12",
+  "updatedAt": "2026-12-13T12:13:43+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "長沙灣道地盤兩男工墮約5米深坑昏迷　被困約兩小時獲救　一人清醒一人昏迷",
+          "summary": "深水埗長沙灣道一個地盤今日上午約8時40分發生工業意外，兩名男工人疑墮入約5米深坑並陷入昏迷，消防救援約兩小時後將兩人救出，其中一人回復清醒、另一人仍然昏迷送院，現場據報探測到不明氣體，警方正調查意外成因。",
+          "time_hkt": "2026-12-13T09:34:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60421275/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%9C%B0%E7%9B%A4%E5%85%A9%E7%94%B7%E5%B7%A5%E4%BA%BA%E8%B7%8C%E8%90%BD%E6%B7%B1%E5%9D%91-%E8%A2%AB%E5%9B%B02%E5%B0%8F%E6%99%82%E7%B5%82%E7%8D%B2%E6%95%91-%E4%B8%80%E6%B8%85%E9%86%92%E4%B8%80%E6%98%8F%E8%BF%B7"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881330-20261213.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3377862/rescue-under-way-two-hong-kong-construction-workers-after-5-metre-fall"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "習近平乘專機離京赴邁阿密　出席二十國集團領導人峰會",
+          "summary": "國家主席習近平今日上午乘專機離開北京，應美國總統特朗普邀請赴美國邁阿密出席二十國集團領導人第二十一次峰會，蔡奇、王毅、何立峰等陪同出訪。",
+          "time_hkt": "2026-12-13T10:31:00+08:00",
+          "sources": [
+            {
+              "name": "新華網",
+              "url": "https://www.news.cn/politics/leaders/20261213/93242953ee5d403cb2d5a7fe657ff936/c.html"
+            },
+            {
+              "name": "外交部",
+              "url": "https://www.fmprc.gov.cn/zyxw/202612/t20261213_12078825.shtml"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
