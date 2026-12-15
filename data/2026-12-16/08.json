@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-16",
+  "hour": "08",
+  "updatedAt": "2026-12-16T07:55:38+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "珍惜生命｜沙田乙明邨61歲男子疑從梯間墮下　當場不治",
+          "summary": "今日凌晨4時半左右，沙田乙明邨明耀樓對開發現一名61歲姓何男子倒臥，懷疑從梯間墮下，送院前證實不治，警方在現場檢獲遺書，死因有待驗屍確定。",
+          "time_hkt": "2026-12-16T07:27:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60422301/珍惜生命-沙田乙明邨男子疑高處墮下-當場不治"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3648501/珍惜生命沙田乙明邨男子高處墮下-當場不治"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "G20峰會結束後　特朗普設私人晚宴款待習近平　今年第四度會晤",
+          "summary": "美國總統特朗普在二十國集團邁阿密峰會結束後，於名下多拉爾度假村設私人晚宴款待國家主席習近平並舉行會晤，是兩國元首今年第四度會面，預計議題包括人工智能、經濟及地緣政治。",
+          "time_hkt": "2026-12-16T07:27:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881709-20261216.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216065845424-1216_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3648503/G20%E5%B3%B0%E6%9C%83%E7%B5%90%E6%9D%9F-%E7%BF%92%E8%BF%91%E5%B9%B3%E8%88%87%E7%89%B9%E6%9C%97%E6%99%AE%E8%88%89%E8%A1%8C%E6%9C%83%E6%99%A4"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "二十國集團領導人邁阿密峰會閉幕　英國接棒成為新一任輪值主席國",
+          "summary": "為期兩天的二十國集團邁阿密峰會閉幕，英國接棒成為2027年輪值主席國，白宮公布的《多拉爾宣言》未直接提及俄烏戰爭及伊朗戰爭，並重點提到人工智能。",
+          "time_hkt": "2026-12-16T05:28:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881695-20261216.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60422292/g20峰會閉幕-英國接任輪值主席國-宣言未直接提俄烏-伊朗戰爭"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "澤連斯基表示若俄羅斯結束戰爭　願意下台",
+          "summary": "烏克蘭總統澤連斯基表示，如果俄羅斯同意結束戰爭，他願意下台並不再參選。",
+          "time_hkt": "2026-12-16T05:25:00+08:00",
+          "sources": [
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+            },
+            {
+              "name": "聯合早報",
+              "url": "https://www.zaobao.com.sg/news/world/story20261216-10160498"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "明尼蘇達州檢方以謀殺罪起訴槍殺Alex Pretti的邊境巡邏人員",
+          "summary": "美國明尼蘇達州亨內平縣檢方以二級謀殺等罪名，起訴在明尼阿波利斯開槍打死美國公民Alex Pretti的邊境巡邏人員Jesus Ochoa。",
+          "time_hkt": "2026-12-16T06:03:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/cjx2r3pppwgwo"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "道指挫786點　甲骨文升近10%　Nvidia續受壓",
+          "summary": "美股先升後回，道指收市跌786點或1.62%報47713點，連跌5個交易日，標指跌1.3%、納指跌0.87%，甲骨文業績後急升近10%，Nvidia則低收近3.6%。",
+          "time_hkt": "2026-12-16T06:13:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881700-20261216.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://global.hk01.com/財經快訊/60422265/美股-道指收市跌786點-nvidia創今年新低-甲骨文飆近一成"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "油價跌近2%　布蘭特期油跌穿84美元",
+          "summary": "市場擔心全球經濟增長放緩及能源需求減弱，油價跌近2%至逾4個月收市低位，布蘭特期油收報每桶83.17美元，紐約期油收報76.08美元。",
+          "time_hkt": "2026-12-16T05:55:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881698-20261216.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "紐約期金高收超過1%",
+          "summary": "美元及美國國債息率回軟，紐約期金2月合約高收1.3%，報每盎司3738.1美元。",
+          "time_hkt": "2026-12-16T06:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881701-20261216.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股美國預託證券普遍向下　滙控跌逾3%",
+          "summary": "港股美國預託證券普遍向下，滙控ADR較本港昨日收市價跌逾3%，小米及阿里巴巴ADR跌逾2%至3%以上，港交所ADR跌近2%。",
+          "time_hkt": "2026-12-16T07:06:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881705-20261216.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "紐約時報與Google達成人工智能內容授權協議",
+          "summary": "《紐約時報》與Google達成人工智能授權協議，容許Google在其人工智能功能中使用紐時文章。",
+          "time_hkt": "2026-12-16T06:54:00+08:00",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
