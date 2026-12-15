@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-15",
+  "hour": "20",
+  "updatedAt": "2026-12-15T19:56:21+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "慈雲山慈正邨單位裝修工誤切斷燃氣喉　約50人疏散無人受傷",
+          "summary": "慈雲山慈正邨正遠樓一個單位下午約4時半，有裝修工人誤將廚房燃氣喉當作水喉切斷，住戶聽到異響以為發生爆炸報案；消防初步相信沒有發生爆炸，只是氣體洩漏，關掣後已停止，約50名住戶疏散，無人受傷。",
+          "time_hkt": "2026-12-15T17:31:00+08:00",
+          "sources": [
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261215/bkn-20261215173103246-1215_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3648337/慈正邨單位廚房維修時起火-初步無人受傷"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2664491"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/article/1069327"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1881639-20261215.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "香港歷來最大規模跨年倒數煙花匯演　旅發局：首次延長至15分鐘",
+          "summary": "旅發局公布，除夕夜將舉行歷來最大規模的跨年倒數煙花匯演，首次延長至15分鐘，在橫跨1.3公里的維港海面發放超過五萬枚煙花，匯演前並首次加入機械人熱舞表演。",
+          "time_hkt": "2026-12-15T16:14:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881614-20261215.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422140/%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1%E5%8C%AF%E6%BC%94-%E6%AD%B7%E5%B9%B4%E8%A6%8F%E6%A8%A1%E6%9C%80%E5%A4%A7-%E6%A9%AB%E8%B7%A81-3%E5%85%AC%E9%87%8C%E6%94%BE15%E5%88%86%E9%90%98-%E8%A7%80%E8%B3%9E%E9%BB%9E%E4%B8%80%E8%A6%BD"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4592586/%E9%99%A4%E5%A4%95%E7%85%99%E8%8A%B1%E6%BB%99%E6%BC%94%E4%B8%A8%E9%80%BE5%E8%90%AC%E6%9E%9A%E9%A6%96%E6%AC%A1%E5%BB%B6%E9%95%B7%E8%87%B315%E5%88%86%E9%90%98+%E8%A6%8F%E6%A8%A1%E6%AD%B7%E4%BE%86%E6%9C%80%E5%A4%A7"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648286/除夕倒數煙花2027匯演加長至15分鐘歷來規模最大-首設機械人熱舞-即睇八大推薦觀賞點"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2664475"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "政府擬推供水網升級計劃及首階段工程　涉約547億元",
+          "summary": "政府計劃推展「供水網升級計劃及第一階段工程」，預料首階段工程所需總承擔額約547億3百萬元，以更換及修復約570公里高風險老舊水管；有議員關注項目成本，發展局局長甯漢豪表示以承擔額模式申請有助各方及早部署。",
+          "time_hkt": "2026-12-15T18:48:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881636-20261215.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3648338/供水網升級計劃政府申547億10年換水管-議員關注造價-水務署非開挖技術令價錢上升"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500598.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "海關拘土耳其籍旅客　行李搜獲市值約224萬元懷疑可卡因",
+          "summary": "海關昨日在機場偵破一宗入境旅客販毒案，一名40歲土耳其籍男旅客從卡塔爾多哈抵港，人員在其手提行李內檢獲約3.3公斤懷疑可卡因，市值約224萬元，他被控一項販運危險藥物罪，明日提堂。",
+          "time_hkt": "2026-12-15T18:07:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881635-20261215.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422139/"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261215/bkn-20261215164229587-1215_00822_001.html"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500466.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "香港國際機場膺世界旅遊獎「全球最佳機場」",
+          "summary": "香港國際機場在第33屆「世界旅遊獎」中，從全球20多個獲提名機場脫穎而出，榮膺2026年「全球最佳機場」，並連續第二年獲選為「全球最佳顧客體驗機場」。",
+          "time_hkt": "2026-12-15T18:27:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648336/香港國際機場膺全球最佳機場-張李佳蕙世界頂尖機場中獨佔鰲頭令人振奮"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17399154"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "紐約甘迺迪機場兩架客機停機坪機尾相撞　3人輕傷",
+          "summary": "紐約甘迺迪國際機場當地時間凌晨零時11分左右，以色列航空與達美航空旗下奮進航空的兩架飛機在航廈停機坪機尾相撞，3人受輕傷、無生命危險，乘客其後乘接駁巴士返回航廈。",
+          "time_hkt": "2026-12-15T17:06:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378161/tails-2-planes-collide-tarmac-new-yorks-jfk-airport"
+            },
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/"
+            },
+            {
+              "name": "聯合新聞網",
+              "url": "https://udn.com/news/story/6813/9941900"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "南非憲法法院裁定強姦法同意條款違憲",
+          "summary": "南非憲法法院裁定，當地強姦法中有關同意的條文違憲，認為被告不合理地相信對方同意不能作為強姦罪的抗辯理由，並要求國會修訂相關條文。",
+          "time_hkt": "2026-12-15T17:29:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/ck792p1rv0xyo"
+            },
+            {
+              "name": "News24",
+              "url": "https://www.news24.com/southafrica/crime-and-courts/concourt-rules-sas-rape-law-unconstitutional-over-consent-loophole-20261215/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "在岸人民幣低收104點子　創逾2個月新低",
+          "summary": "在岸人民幣收市報6.6981兌1美元，較上日收市價跌104點子，創逾2個月新低；分析指近日美元指數持續強勢令人民幣受壓，但中間價保持穩定。",
+          "time_hkt": "2026-12-15T17:17:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881624-20261215.htm"
+            },
+            {
+              "name": "經濟通",
+              "url": "https://www.etnet.com.hk/www/tc/forex/news-article/20261215831"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指收市跌幅收窄至206點　守22000點關口",
+          "summary": "恒指收市報22126點，跌206點，跌幅0.92%，最多曾跌逾320點，主板成交1658億元；阿里巴巴、騰訊、美團及京東集團均跌近2%，Minimax跌近12%。",
+          "time_hkt": "2026-12-15T16:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881622-20261215.htm"
+            },
+            {
+              "name": "經濟通",
+              "url": "https://www.etnet.com.hk/www/tc/ashares/news-article/2026121566/"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4592581"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3648122/聯儲局放鷹兼三頭馬車數據遜預期-恒指跌206點守22000關-專家料年內22000上落港股收市"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "金管局與國際商會簽署協議　於香港成立全球貿易融資中心",
+          "summary": "金管局與國際商會簽署協議，深化貿易融資合作，並在香港成立「國際商會全球貿易融資中心」，是該商會在巴黎總部以外首個同類旗艦平台；香港明年將主辦「全球未來貿易峰會」。",
+          "time_hkt": "2026-12-15T16:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881612-20261215.htm"
+            },
+            {
+              "name": "香港金融管理局",
+              "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261215-3/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3648315/金管局與國際商會在港成立全球貿易融資中心-總部以外首設同類旗艦平台"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500398.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "證監會終身禁止群益證券前負責人員潘高峰重投業界",
+          "summary": "證監會終身禁止群益證券（香港）前負責人員兼經紀部主管潘高峰重投業界，指他促使一名客戶帳戶的簽署人資料被更改，其後在未經客戶授權下批准將570萬股股份轉走，並從中謀取100萬元私利。",
+          "time_hkt": "2026-12-15T17:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881627-20261215.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/15/AP6b2109f3e4b028ec01983011.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "港交所與金管局推出衍生品收市後交易時段數碼支付方案",
+          "summary": "港交所與金管局推出採用「數碼港元」的數碼支付方案，讓合資格結算參與者可在銀行營業時間以外的衍生產品收市後交易時段存入預繳按金，配合港交所計劃明年3月起延長該交易時段。",
+          "time_hkt": "2026-12-15T18:00:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881631-20261215.htm"
+            },
+            {
+              "name": "香港金融管理局",
+              "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261215-5/"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500407.htm"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}
