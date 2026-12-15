@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-15",
+  "hour": "16",
+  "updatedAt": "2026-12-15T15:57:45+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "卓永興：要求受網絡事故影響機構及承辦商參加攻防演練",
+          "summary": "政務司副司長卓永興在立法會聯席會議表示，政府會要求受網絡事故影響的機構及所有政府資訊科技承辦商參加攻防演練，並計劃修訂《個人資料私隱條例》，引入強制性資料外洩通報機制及行政罰款，本月21日就立法建議諮詢立法會。",
+          "time_hkt": "2026-12-15T15:35:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881607-20261215.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500321p.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "蔡天鳳案三被告獲批法援　法庭稱為確保被告獲公平審訊",
+          "summary": "蔡天鳳案法庭頒下早前向三名被告批出法援的理由，指案件涉及謀殺及複雜的環境證供，由大律師分別代表被告有助維持公平審訊。",
+          "time_hkt": "2026-12-15T15:05:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881605-20261215.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "本港血庫儲存量約4至6天　紅十字會呼籲市民捐血",
+          "summary": "紅十字會表示，本港血庫儲存量約4至6天，低於約10至11天的理想水平，O型及A型血較缺，呼籲市民捐血。",
+          "time_hkt": "2026-12-15T14:28:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881600-20261215.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普為G20峰會領袖舉行歡迎晚宴　黃仁勳獲邀但未有出席",
+          "summary": "美國總統特朗普在佛羅里達州海湖莊園為出席二十國集團峰會的領袖舉行歡迎晚宴，多名矽谷企業領袖出席，獲邀的Nvidia行政總裁黃仁勳則未有出席。",
+          "time_hkt": "2026-12-15T15:45:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881610-20261215.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "台股跌逾900點收市",
+          "summary": "台灣加權指數收報36102點，跌926點，跌幅2.5%。",
+          "time_hkt": "2026-12-15T14:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881595-20261215.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "韓股跌逾2%收市",
+          "summary": "韓國首爾綜合指數收報5010點，跌121點，跌幅2.36%。",
+          "time_hkt": "2026-12-15T14:43:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881604-20261215.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "日股收市跌近1%",
+          "summary": "日經指數收報58198點，跌485點，跌幅0.83%。",
+          "time_hkt": "2026-12-15T14:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881603-20261215.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港金所擬荃灣設立500噸黃金倉庫　建議在北都發展黃金產業園",
+          "summary": "香港黃金交易所主席張德熙表示，計劃在荃灣設立容量達500噸的黃金倉庫，並建議政府在北部都會區發展黃金產業園區，整合倉儲、精煉、物流及檢測等服務。",
+          "time_hkt": "2026-12-15T15:44:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881608-20261215.htm"
+            },
+            {
+              "name": "經濟通",
+              "url": "https://www.etnet.com.hk/www/tc/forex/news-article/20261215926/%E6%B8%AF%E9%87%91%E6%89%80%E7%A0%94%E5%8C%97%E9%83%BD%E5%BB%BA%E9%BB%83%E9%87%91%E7%94%A2%E6%A5%AD%E5%9C%92%EF%BC%8C%E8%8D%83%E7%81%A3%E6%93%AC%E8%A8%AD500%E5%99%B8%E5%80%89%E5%BA%AB"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "恒指下試22000點關口　半日跌275點",
+          "summary": "恒指半日收報22056點，跌275點，跌幅1.24%，一度跌至22010點，金融及科技股受壓。",
+          "time_hkt": "2026-12-15T12:15:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881584-20261215.htm"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
