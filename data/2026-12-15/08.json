@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-15",
+  "hour": "08",
+  "updatedAt": "2026-12-15T11:38:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "環保署承辦商電器捐贈申請系統被黑客入侵　涉約5400名申請人個人資料",
+          "summary": "環保署公布，廢電器電子產品處理及回收設施WEEE·PARK承辦商通報，其尚未推出使用的電器捐贈申請系統被黑客非法進入，初步涉及約5400名申請人的個人資料，以及約1300名協助申請的社工或非政府機構人員聯絡資料，承辦商已中斷系統、報警並通知私隱專員公署。",
+          "time_hkt": "2026-12-15T10:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500206.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881571-20261215.htm"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "headline": "多間學校發通告指eClass應用程式有保安問題　全日暫停服務",
+          "summary": "供學校及家長使用的eClass出現異常未能連線，有小學指系統昨日發現有人進行惡意攻擊，為保障學校系統及資料安全，雲端服務今日全日暫停，恢復時間視乎保安檢查及評估結果。",
+          "time_hkt": "2026-12-15T08:25:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881567-20261215.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "馬會網絡連接較早時出現短暫問題　足智彩服務已恢復正常",
+          "summary": "馬會確認網絡連接較早時出現短暫問題，導致足智彩服務暫停，其後表示服務已經恢復正常。",
+          "time_hkt": "2026-12-14T23:58:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881515-20261215.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881523-20261215.htm"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "大埔公路發生致命車禍　私家車疑越線與輕型貨車相撞　一名乘客死亡司機被扣查",
+          "summary": "警方表示，昨晚約10時10分，一輛私家車沿大埔公路沙田嶺段南行至近九龍水塘時懷疑越過對面線，與對頭輕型貨車相撞後起火，車上20歲男乘客死亡，20歲男司機盆骨受傷，其後涉嫌危險駕駛引致他人身體受嚴重傷害被捕扣查。",
+          "time_hkt": "2026-12-14T22:50:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881512-20261214.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881558-20261215.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "11個月大女嬰感染甲流併發急性壞死性腦病變　情況危殆",
+          "summary": "一名11個月大女嬰感染甲型流感，其後臨床診斷併發急性壞死性腦病變，情況危殆；衞生防護中心指她於潛伏期內沒有外遊，尚未接種季節性流感疫苗，並呼籲市民盡快接種流感疫苗。",
+          "time_hkt": "2026-12-14T20:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881499-20261214.htm"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "本港新增兩宗猴痘個案　分別外地輸入及本地感染",
+          "summary": "衞生防護中心公布新增兩宗猴痘個案，一宗為本地感染，涉及一名39歲男子；另一宗為外地輸入，涉及一名40歲男子，兩人均在潛伏期內曾與陌生男子有高風險性接觸，中心呼籲高風險人士盡快接種猴痘疫苗。",
+          "time_hkt": "2026-12-14T19:45:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400626.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881501-20261214.htm"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "樓宇大型維修專家小組舉行首次會議　首階段聚焦6範疇",
+          "summary": "因應大埔宏福苑火災獨立委員會報告而成立的樓宇大型維修專家小組舉行首次會議，同意首階段聚焦工地管理、內角及光井消防安全、臨時建築物料阻燃標準、逃生樓梯「生口」、樓與樓之間距及金屬棚時間表等六個範疇，並爭取明年上半年完成研究及敲定建議。",
+          "time_hkt": "2026-12-14T19:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400612.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881511-20261214.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "葵涌新豐中心火警三人受傷　其中兩人昏迷　初步懷疑電磁爐爆炸引致",
+          "summary": "葵涌新豐中心昨午約3時許有單位發生火警，現場一度傳出爆炸聲，三名女子受傷，其中兩人昏迷，當局初步懷疑是電磁爐爆炸引致，涉事單位有冷氣機被炸至飛脫。",
+          "time_hkt": "2026-12-14T15:47:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881467-20261214.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881508-20261214.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "葉玉如續任科大校長五年　新任期至2032年10月",
+          "summary": "香港科技大學校董會宣布，現任校長葉玉如獲續任五年，新任期由2027年10月19日起至2032年10月18日，校董會主席沈向洋讚揚她高瞻遠矚帶領大學向前。",
+          "time_hkt": "2026-12-14T10:43:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881429-20261214.htm"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "headline": "特區政府舉辦中共二十屆五中全會精神宣講會　李家超出席並致開場發言",
+          "summary": "特區政府昨日舉辦中共二十屆五中全會精神宣講會，行政長官李家超出席並致開場發言，感謝中央應特區政府請求批准中央宣講團成員來港宣講，其後亦會見傳媒。",
+          "time_hkt": "2026-12-14T09:32:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400245.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400718.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美國分別與印度和越南簽署貿易協議",
+          "summary": "總統特朗普在二十國集團峰會期間分別與印度總理莫迪及越南國家主席蘇林簽署貿易協議；他表示與印度的協議價值至少5000億美元，包括印度採購波音新飛機的計劃，而兩國商品最終關稅稅率尚未公布。",
+          "time_hkt": "2026-12-15T06:44:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881577-20261215.htm"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "美國法官駁回針對前聯邦調查局局長科米的洩密案",
+          "summary": "美國一名法官駁回針對前聯邦調查局局長詹姆斯·科米的機密洩密案，多家國際傳媒報道這是當局對他提出的最新刑事檢控被撤銷。",
+          "time_hkt": "2026-12-15T05:01:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey"
+            },
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "中方回應美國新增實施出口管制　敦促美方糾正錯誤做法",
+          "summary": "美國商務部日前對量子及半導體領域四類物項新增出口管制，中國商務部表示將深入評估影響，敦促美方糾正錯誤做法，並稱將採取必要措施維護自身正當權益。",
+          "time_hkt": "2026-12-15T03:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881522-20261215.htm"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "巴西原住民領袖勞尼逝世　享年94歲",
+          "summary": "長期推動保護亞馬遜雨林及原住民權利的巴西原住民領袖勞尼·梅圖克蒂雷逝世，享年94歲，多家國際傳媒報道他將守護亞馬遜的訴求帶到國際。",
+          "time_hkt": "2026-12-15T02:26:00+08:00",
+          "sources": [
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "習近平出席二十國集團領導人峰會並發表重要講話",
+          "summary": "國家主席習近平在美國邁阿密出席二十國集團領導人第二十一次峰會，並在圍繞「增長和去監管」的第一階段會議發表題為《建設合作夥伴關係　促進世界經濟增長》的講話，提出築牢全球增長基礎、營造開放包容環境及拓展合作共贏路徑。",
+          "time_hkt": "2026-12-15T00:52:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881518-20261215.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "俄羅斯宣布本月24日起先後停火三次　至明年1月8日",
+          "summary": "俄羅斯國防部宣布，由12月24日至明年1月8日在整條交火線先後停火三次、每次兩天，時段分別為莫斯科時間12月24日至26日、12月31日至明年1月2日，以及明年1月6日至8日，並稱若烏方破壞停火將作出對等回應。",
+          "time_hkt": "2026-12-14T23:12:00+08:00",
+          "sources": [
+            {
+              "name": "法國24",
+              "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881519-20261215.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "英國指俄羅斯須為能源業網絡攻擊負責",
+          "summary": "英國方面指俄羅斯須為針對英國能源業的網絡攻擊負責，美國哥倫比亞廣播公司及《紐約時報》均有報道。",
+          "time_hkt": "2026-12-14T20:44:00+08:00",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "以色列新政府批准設委員會查哈馬斯突襲事件所暴露安全疏漏",
+          "summary": "以色列新政府批准成立由5名成員組成的國家調查委員會，徹查2023年10月7日哈馬斯突襲所暴露的安全疏漏，調查範圍包括2014年至2023年相關決策，並須在第一年工作結束後提交中期報告。",
+          "time_hkt": "2026-12-14T18:44:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881495-20261214.htm"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "內地上月零售銷售按年升0.5%　工業增加值按年升4.6%",
+          "summary": "國家統計局數據顯示，內地11月零售銷售按年上升0.5%，規模以上工業增加值按年上升4.6%，低於市場預期的5%。",
+          "time_hkt": "2026-12-15T10:54:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881566-20261215.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "金價跌逾1%　失守3700美元",
+          "summary": "金價下跌逾1%並失守每盎司3700美元，現貨金一度跌2%，較早時報3664.2美元、跌1.75%，市場受美元強勢及能源價格上升引發的通脹憂慮拖累。",
+          "time_hkt": "2026-12-15T06:09:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881534-20261215.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "美股尾市跌幅擴大　3大指數跌逾1%收市",
+          "summary": "美股三大指數先升後跌，尾市跌幅擴大並跌逾1%收市，道瓊斯指數收報48499點、跌494點，標準普爾500指數收報6984點、跌近1.15%，納斯達克指數收報23308點、跌1.18%，晶片及人工智能相關股份延續沽壓。",
+          "time_hkt": "2026-12-15T05:44:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881535-20261215.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "甲骨文上季度收入好過預期　雲收入升八成",
+          "summary": "甲骨文截至11月底的第二季收入升38%至221億美元，高於市場預期，雲收入升80%至143億美元；公司並指最近一季簽署價值420億美元新合約，但因美國針對遠程存取先進人工智能晶片的新規定，部分交易被剔除。",
+          "time_hkt": "2026-12-15T05:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881546-20261215.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "BP同意以36億美元出售北海業務　結束逾60年營運",
+          "summary": "英國石油公司BP宣布以36億美元向英國Serica Energy出售餘下北海資產，結束在英國水域逾60年的營運，預計交易於明年底前完成。",
+          "time_hkt": "2026-12-14T08:12:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "李家超：駐港公司1.18萬間升7%再創新高　初創企業增8%",
+          "summary": "行政長官李家超表示，今年母公司在內地及海外的駐港公司達11810間，按年上升近7%，連續3年創新高；初創企業亦增至超過5654間，按年增加超過8%。",
+          "time_hkt": "2026-12-15T09:44:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881563-20261215.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121400599.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "恒指低開逾280點",
+          "summary": "港股受壓，恒指競價時段報22050點，跌282點，跌幅1.26%。",
+          "time_hkt": "2026-12-15T09:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881555-20261215.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "港交所計劃明年3月推出港元兌人民幣（香港）期貨",
+          "summary": "港交所計劃明年3月推出港元兌人民幣（香港）期貨，方便投資者管理港元兌離岸人民幣的匯率風險，每張合約金額20萬港元，並以人民幣現金結算。",
+          "time_hkt": "2026-12-14T17:09:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881477-20261214.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "港股高收104點　汽車股造好　金融及公用股受壓",
+          "summary": "港股收市靠穩，恒生指數收市報22332點，升104點，升幅0.47%，主板成交額逾1722億元；汽車股造好，金融及公用股受壓。",
+          "time_hkt": "2026-12-14T16:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881468-20261214.htm"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/finance/2664308"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "上月訪港旅客按年增11%　今年首11個月旅客超越去年全年",
+          "summary": "旅發局公布，11月初步訪港旅客為465萬人次，按年上升11%；今年首11個月累計5048萬人次，按年增加12%，並已超越去年全年總訪港旅客數字。",
+          "time_hkt": "2026-12-14T12:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881440-20261214.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Cloudflare與一家大型人工智能公司簽訂逾86億美元七年協議",
+          "summary": "Cloudflare宣布與一家未具名的美國人工智能公司簽訂七年協議，總值逾86億美元，包括79億美元中央處理器算力合約，以及逾7.5億美元雲端服務承諾。",
+          "time_hkt": "2026-12-15T05:24:00+08:00",
+          "sources": [
+            {
+              "name": "Cloudflare",
+              "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "Google為Gemini人工智能加入更接近Muse的代理人功能",
+          "summary": "Google大幅改版Gemini，令其外觀和運作更接近Meta的Muse等人工智能代理人，更新後的Gemini代理人可在同一段連續對話中交流，並開始在Gemini應用程式推出。",
+          "time_hkt": "2026-12-15T00:49:00+08:00",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "微軟雲端服務故障　印度最大航空公司取消逾200班航班",
+          "summary": "微軟雲端服務出現故障，印度最大航空公司其後取消逾200班航班，歐洲亦有多項服務受影響；《紐約時報》指這是距離上一次重大故障約一個月後再次出現的雲端服務中斷。",
+          "time_hkt": "2026-12-14T15:54:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+            },
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "Meta旗下多個平台疑故障　WhatsApp等無法傳送媒體檔",
+          "summary": "Meta旗下WhatsApp、Instagram、Threads及Facebook懷疑出現故障，多名用戶表示WhatsApp無法上載及傳送相片、錄音等媒體檔案，但仍能傳送文字，其後平台狀態顯示服務已復常。",
+          "time_hkt": "2026-12-14T12:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881450-20261214.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881473-20261214.htm"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3377964/global-meta-outage-hits-whatsapp-facebook-and-muse-disrupting-users-hong-kong"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
