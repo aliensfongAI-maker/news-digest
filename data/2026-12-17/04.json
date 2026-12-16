@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "hour": "04",
+  "updatedAt": "2026-12-17T03:56:07+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "跨部門旺角打擊非法勞工　28名女子被捕　年齡最輕19歲",
+          "summary": "旺角警區聯同入境處昨日在區內展開代號「冠軍」的跨部門反非法入境者及非法勞工行動，突擊搜查多個地點，拘捕27名內地女子及1名印尼籍女子，年齡介乎19至51歲，涉嫌違反逗留條件。",
+          "time_hkt": "2026-12-17T02:09:11+08:00",
+          "sources": [
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217020911309-1217_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422734/%E8%B7%A8%E9%83%A8%E9%96%80%E6%97%BA%E8%A7%92%E6%89%93%E6%93%8A%E9%9D%9E%E6%B3%95%E5%8B%9E%E5%B7%A5-28%E5%A5%B3%E8%A2%AB%E6%8D%95-%E5%B9%B4%E9%BD%A1%E6%9C%80%E8%BC%9519%E6%AD%B2"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "上水街頭斬人案　37歲刀手凌晨落網　累計兩男被捕",
+          "summary": "上水新功街及新康街交界昨日傍晚有兩名男子因金錢糾紛被刀襲擊腳部受傷，其中一人一度昏迷；警方其後拘捕一名36歲內地男子，並於今日凌晨在上水區拘捕涉案的37歲本地男子，兩人均涉嫌傷人被扣查。",
+          "time_hkt": "2026-12-17T02:27:18+08:00",
+          "sources": [
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217022718798-1217_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422733/%E4%B8%8A%E6%B0%B4%E8%A1%97%E9%A0%AD%E8%A1%80%E6%A1%88-%E5%85%A9%E6%BC%A2%E8%85%B3%E4%B8%AD%E5%88%80%E6%B5%B4%E8%A1%80%E9%80%81%E9%99%A2-37%E6%AD%B2%E5%88%80%E6%89%8B%E8%90%BD%E7%B6%B2-%E7%B4%AF%E8%A8%88%E5%85%A9%E7%94%B7%E8%A2%AB%E6%8D%95"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股先低後高　道指反彈284點　納指100指數飆逾2%",
+          "summary": "美股周三先低後高，科技股領漲；截至本港時間凌晨3時21分，道指報47997點，反彈284點或0.6%，標普500指數升1.21%，納指升1.52%，納斯達克100指數上揚2.04%，輝達升2.6%，AMD升8.7%。",
+          "time_hkt": "2026-12-17T03:33:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/international/article/4594470/%E7%BE%8E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E7%B4%8D%E6%8C%87100%E9%A3%86%E9%80%BE2%25+%E8%BC%9D%E9%81%94%E5%8D%872.6%25"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指夜期收報21846　低水111點",
+          "summary": "恒指夜市期指收報21846點，跌96點，較昨日恒指收市21956點低水111點，成交13103張；國指夜市期指收報7457點，較昨日國指收市低水31點。",
+          "time_hkt": "2026-12-17T03:19:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/hongkong/article/4594469/%E6%81%92%E6%8C%87%E5%A4%9C%E6%9C%9F%E4%B8%A8%E6%94%B6%E5%A0%B121846+%E4%BD%8E%E6%B0%B4111%E9%BB%9E"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Google同意支付10億美元與美國聯邦貿易委員會和解　學校可選擇關閉AI搜尋",
+          "summary": "Google同意向美國聯邦貿易委員會支付10億美元和解，並讓學校可選擇不使用人工智能搜尋，學生可在沒有人工智能的情況下搜尋網上內容。",
+          "time_hkt": "2026-12-17T01:49:10+08:00",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+            },
+            {
+              "name": "紐約時報",
+              "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
