@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-16",
+  "hour": "16",
+  "updatedAt": "2026-12-16T15:56:16+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "政府擬引入48小時強制資料外洩通報機制　違者最高罰款800萬元或營業額一成",
+          "summary": "政府建議修訂《私隱條例》，要求資料使用者在察覺個人資料外洩事故後48小時內向私隱專員通報，並建議私隱專員可直接施加行政罰款，最高800萬元，若全年營業額高於8000萬元則最高為營業額的10%。",
+          "time_hkt": "2026-12-16T14:17:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212179-%E4%BF%AE%E8%A8%82%E7%A7%81%E9%9A%B1%E6%A2%9D%E4%BE%8B%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A948%E5%B0%8F%E6%99%82%E5%85%A7%E5%BC%B7%E5%88%B6%E9%80%9A%E5%A0%B1%E9%81%95%E8%80%85%E6%9C%80%E9%AB%98%E7%BD%B0800%E8%90%AC%E5%85%83"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881748-20261216.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3648622/%E6%94%BF%E5%BA%9C%E6%93%AC%E8%A8%AD%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E4%BA%8B%E6%95%8548%E5%B0%8F%E6%99%82%E5%BC%B7%E5%88%B6%E9%80%9A%E5%A0%B1%E6%A9%9F%E5%88%B6-%E9%81%95%E8%80%85%E6%9C%80%E9%AB%98%E7%BD%B0800%E8%90%AC%E6%88%9610%E7%87%9F%E6%A5%AD%E9%A1%8D"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1069483/%E6%94%BF%E5%BA%9C%E6%93%AC%E8%A6%8F%E5%AE%9A%E6%A9%9F%E6%A7%8B%E6%96%BC%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E4%BA%8B%E6%95%8548%E5%B0%8F%E6%99%82%E5%85%A7%E9%80%9A%E5%A0%B1-%E9%81%95%E8%80%85%E6%9C%80%E9%AB%98%E7%BD%B0%E6%AC%BE800%E8%90%AC%E6%88%96%E7%87%9F%E6%A5%AD%E9%A1%8D10-"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "暗網聲稱出售逾百萬項港燈客戶資料　港燈：資料不真確　系統正常",
+          "summary": "有暗網聲稱出售逾100萬項港燈客戶資料，港燈表示已檢視所列資料並證實並不真確，系統及相關資料完整性亦維持正常。",
+          "time_hkt": "2026-12-16T12:34:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261216/s00001/1797395491791/%E6%9A%97%E7%B6%B2%E8%81%B2%E7%A8%B1%E5%87%BA%E5%94%AE%E9%80%BE%E7%99%BE%E8%90%AC%E9%A0%85%E6%B8%AF%E7%87%88%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99-%E6%B8%AF%E7%87%88-%E8%B3%87%E6%96%99%E4%B8%8D%E7%9C%9F%E7%A2%BA-%E7%B3%BB%E7%B5%B1%E6%AD%A3%E5%B8%B8"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881741-20261216.htm"
+            },
+            {
+              "name": "i-CABLE",
+              "url": "https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/535631/%E6%B8%AF%E7%87%88%E6%BE%84%E6%B8%85%E6%9A%97%E7%B6%B2%E5%87%BA%E5%94%AE%E8%81%B2%E7%A8%B1-%E6%B8%AF%E7%87%88-%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99%E9%9D%9E%E7%9C%9F%E7%A2%BA"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648654/%E5%AE%A2%E4%BA%BA%E8%B3%87%E6%96%99%E7%96%91%E7%B6%B2%E4%B8%8A%E8%A2%AB%E5%85%9C%E5%94%AE-%E6%B8%AF%E7%87%88%E8%B3%87%E6%96%99%E4%B8%8D%E7%9C%9F%E7%A2%BA-%E7%B3%BB%E7%B5%B1%E7%B6%AD%E6%8C%81%E6%AD%A3%E5%B8%B8"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "宏福苑總承建商宏業被指拖欠薪金遭呈請清盤　擬抗辯押明年1月11日再訊",
+          "summary": "大埔宏福苑大火的大維修總承建商宏業，因屯門怡樂花園工程被指拖欠薪金而遭入稟呈請清盤，宏業擬提出爭議，案件押後至明年1月11日再訊。",
+          "time_hkt": "2026-12-16T12:30:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648580/%E5%A4%A7%E5%9F%94%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A4%A7%E7%81%AB%E4%B8%A8%E7%B8%BD%E6%89%BF%E5%BB%BA%E5%95%86%E5%AE%8F%E6%A5%AD%E9%81%AD%E5%91%88%E8%AB%8B%E6%B8%85%E7%9B%A4-%E8%A2%AB%E6%8C%87%E6%8B%96%E6%AC%A0%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83%E8%96%AA%E9%87%91%E6%8A%BC%E5%BE%8C%E4%B8%8B%E6%9C%88%E5%86%8D%E8%A8%8A"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422445/%E5%AE%8F%E6%A5%AD%E8%A2%AB%E6%8C%87%E6%AC%A0%E8%96%AA%E8%A2%AB%E5%91%88%E8%AB%8B%E6%B8%85%E7%9B%A4-%E7%A8%B1%E6%9C%83%E6%8F%90%E5%87%BA%E7%88%AD%E8%AD%B0-%E6%98%8E%E5%B9%B41-11%E5%86%8D%E8%A8%8A"
+            },
+            {
+              "name": "i-CABLE",
+              "url": "https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/535695/%E5%AE%8F%E7%A6%8F%E8%8B%91-%E7%B8%BD%E6%89%BF%E5%BB%BA%E5%95%86%E5%AE%8F%E6%A5%AD%E9%81%AD%E5%85%A5%E7%A8%9F%E5%91%88%E8%AB%8B%E6%B8%85%E7%9B%A4-%E6%A1%88%E4%BB%B6%E6%8A%BC%E8%87%B3"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4593591/%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A4%A7%E7%81%AB%E4%B8%A8%E5%AE%8F%E6%A5%AD%E8%A2%AB%E5%82%B5%E6%AC%8A%E4%BA%BA%E5%91%88%E8%AB%8B%E6%B8%85%E7%9B%A4+%E6%98%8E%E5%B9%B41.11%E5%86%8D%E8%A8%8A"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/16/AP6b222fd5e4b028ec01984eff.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "數字辦：市民可經「智方便」啟動「信貸凍結」　減低被冒名借貸風險",
+          "summary": "數字政策辦公室表示，市民可透過「智方便」登入信貸資料機構的應用程式啟動「信貸凍結」，限制信貸機構查閱個人信貸報告，以減低個人資料外洩後被冒名申請貸款或信用卡的風險。",
+          "time_hkt": "2026-12-16T14:54:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648628/%E6%95%B8%E5%AD%97%E8%BE%A6%E5%B8%82%E6%B0%91%E5%8F%AF%E7%B6%93%E6%99%BA%E6%96%B9%E4%BE%BF%E5%95%9F%E5%8B%95%E4%BF%A1%E8%B2%B8%E5%87%8D%E7%B5%90-%E9%98%BB%E6%88%AA%E4%B8%8D%E6%B3%95%E5%88%86%E5%AD%90%E5%86%92%E5%90%8D%E7%94%B3%E8%AB%8B%E4%BF%A1%E7%94%A8%E5%8D%A1%E6%88%96%E8%B2%B8%E6%AC%BE"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/16/AP6b2239e4e4b028ec01985068.html"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "荃灣失蹤54歲男子已尋回　頭及手腳擦傷在醫院治療",
+          "summary": "前日在荃灣西樓角路最後露面後失蹤的54歲男子已被尋回，警方指案件沒有可疑，他在明愛醫院被尋回，頭部、手部及腳部擦傷。",
+          "time_hkt": "2026-12-16T13:43:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600361.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881755-20261216.htm"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "新華社：習近平闡述對台立場　特朗普稱美方對台政策不變　並願向中國出口更多晶片",
+          "summary": "新華社報道，習近平在G20峰會後出席特朗普舉行的晚宴並闡述台灣問題立場，特朗普表示美方對台政策不變、不支持台灣地區領導人的想法和舉動，又稱美國願向中國出口更多晶片，雙方同意在晶片領域合作。",
+          "time_hkt": "2026-12-16T12:11:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212149-G20%E5%B3%B0%E6%9C%83%E6%96%B0%E8%8F%AF%E7%A4%BE%E7%BF%92%E8%BF%91%E5%B9%B3%E7%B1%B2%E4%B8%AD%E7%BE%8E%E4%BA%92%E7%9B%B8%E5%B0%8A%E9%87%8D%E6%A0%B8%E5%BF%83%E5%88%A9%E7%9B%8A%E7%89%B9%E6%9C%97%E6%99%AE%E6%8C%87%E7%BE%8E%E6%96%B9%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E4%B8%8D%E8%AE%8A"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881738-20261216.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261216/s00004/1797395311031/g20%E5%B3%B0%E6%9C%83-%E6%96%B0%E8%8F%AF%E7%A4%BE-%E7%BF%92%E8%BF%91%E5%B9%B3%E9%97%A1%E8%BF%B0%E5%B0%8D%E5%8F%B0%E7%AB%8B%E5%A0%B4-%E7%89%B9%E6%9C%97%E6%99%AE-%E7%BE%8E%E6%96%B9%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E4%B8%8D%E8%AE%8A-%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E7%81%A3%E9%A0%98%E5%B0%8E%E4%BA%BA%E6%83%B3%E6%B3%95%E5%92%8C%E8%88%89%E5%8B%95"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3648598/G20%E7%BF%92%E8%BF%91%E5%B9%B3%E9%97%A1%E8%BF%B0%E5%B0%8D%E5%8F%B0%E7%AB%8B%E5%A0%B4-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E7%81%A3%E5%9C%B0%E5%8D%80%E9%A0%98%E5%B0%8E%E4%BA%BA%E6%83%B3%E6%B3%95%E8%88%89%E5%8B%95"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60422451/%E7%BF%92%E8%BF%91%E5%B9%B3%E9%97%A1%E8%BF%B0%E5%8F%B0%E7%81%A3%E7%AB%8B%E5%A0%B4-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E4%B8%8D%E8%AE%8A-%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E9%A0%98%E5%B0%8E%E4%BA%BA%E6%83%B3%E6%B3%95"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261216/bkn-20261216000009096-1216_00992_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "印度東部煤礦爆炸死亡人數升至至少18人　逾50名礦工一度被困",
+          "summary": "印度東部西孟加拉邦一座煤礦12月13日發生爆炸，至少50名礦工受困，當局表示死亡人數已升至18人，救援隊仍須克服瓦礫與有毒氣體搜救。",
+          "time_hkt": "2026-12-16T12:21:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422429/%E5%8D%B0%E5%BA%A6%E6%9D%B1%E9%83%A8%E7%99%BC%E7%94%9F%E7%85%A4%E7%A4%A6%E7%88%86%E7%82%B8-%E8%87%B3%E5%B0%9150%E5%90%8D%E7%A4%A6%E5%B7%A5%E8%A2%AB%E5%9B%B0-%E5%85%B6%E4%B8%AD18%E4%BA%BA%E8%AD%89%E5%AF%A6%E6%AD%BB%E4%BA%A1"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3647850/%E5%8D%B0%E5%BA%A6%E7%85%A4%E7%A4%A6%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%9118%E6%AD%BB%E9%80%BE50%E4%BA%BA%E8%A2%AB%E5%9B%B0-%E6%95%91%E6%8F%B4%E4%BA%BA%E5%93%A1%E7%94%9F%E9%82%84%E6%A9%9F%E6%9C%83%E6%B8%BA%E8%8C%AB"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17407389-%E5%8D%B0%E5%BA%A6%E7%85%A4%E7%A4%A6%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B8%E5%A2%9E%E8%87%B38%E4%BA%BA-%E6%95%B8%E5%8D%81%E4%BA%BA%E4%BB%8D%E8%A2%AB%E5%9B%B0%E5%9C%B0"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "俄烏展開戰爭以來最大規模換俘　首日雙方各交換500人",
+          "summary": "俄羅斯與烏克蘭周二起在白俄羅斯展開預計分兩天進行的大規模戰俘交換，俄羅斯國防部表示首日雙方各交換500名戰俘，美國與阿聯酋在過程中扮演斡旋角色。",
+          "time_hkt": "2026-12-16T12:27:00+08:00",
+          "sources": [
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E5%9C%8B%E9%9A%9B/1069438/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD-%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%8F%9B%E4%BF%98%E8%A1%8C%E5%8B%95-%E5%85%A9%E5%9C%8B%E9%A6%96%E6%97%A5%E5%90%84%E4%BA%A4%E6%8F%9B500%E4%BA%BA"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "韓亞航空結束38年業務　最後一班香港飛首爾航班今午啟航　將併入大韓航空",
+          "summary": "經營38年的韓亞航空今日最後一日以原品牌營運，最後一班香港飛首爾的OZ722航班於午後啟航，韓亞航空將於明日併入大韓航空。",
+          "time_hkt": "2026-12-16T14:18:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422479/38%E5%B9%B4%E6%AD%B7%E5%8F%B2%E9%9F%93%E4%BA%9E%E8%88%AA%E7%A9%BA%E5%91%8A%E5%88%A5-%E9%A3%9B%E9%A6%96%E7%88%BE%E5%B0%BE%E7%8F%AD%E6%A9%9F%E4%BB%8A%E5%8D%88%E5%95%9F%E8%88%AA-%E5%86%8D%E8%A6%8B%E9%A6%99%E6%B8%AF-%E7%8F%8D%E9%87%8D"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E5%9C%8B%E9%9A%9B/article/20261216/s00005/1797405199451/%E9%9F%93%E4%BA%9E%E8%88%AA%E7%A9%BA%E7%B5%90%E6%9D%9F38%E5%B9%B4%E6%A5%AD%E5%8B%99-%E5%B0%87%E4%BD%B5%E5%85%A5%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "台股先跌後升　收市升逾2%",
+          "summary": "台灣股市先跌後升，加權指數最多曾跌逾3%，收市報36866點，升764點，升幅2.12%。",
+          "time_hkt": "2026-12-16T13:44:00+08:00",
+          "sources": [
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17407282-%E5%8F%B0%E8%82%A1v%E5%BD%88-%E5%85%88%E8%B7%8C%E5%BE%8C%E5%80%92%E5%8D%872-12%E6%94%B6%E5%B8%82"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881750-20261216.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日股收市跌近0.3%　兩連跌",
+          "summary": "日股收市跌幅收窄，日經指數早段最多曾跌近1400點，午後曾經倒升，收市報58033點，跌165點，跌幅0.28%。",
+          "time_hkt": "2026-12-16T14:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881751-20261216.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4593599/%E4%BA%9E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E6%97%A5%E8%82%A1%E4%BD%8E%E6%94%B6165%E9%BB%9E+%E5%85%A9%E9%80%A3%E8%B7%8C"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "韓股收市升近0.6%　重上5000點",
+          "summary": "韓股低開高走，首爾綜合指數曾跌近3%，低見4862點，收市重上5000點大關，報5039點，升29點，升幅0.59%。",
+          "time_hkt": "2026-12-16T14:48:00+08:00",
+          "sources": [
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17407682-%E9%9F%93%E8%82%A15000%E9%BB%9E%E9%97%9C%E5%A4%B1%E5%BE%A9%E5%BE%97-%E6%94%B6%E5%B8%82%E5%80%92%E5%8D%870-59-%E4%B8%89%E6%98%9F%E8%88%87sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%9D%87%E6%BC%B2%E9%80%BE1"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881752-20261216.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指半日跌182點　再創今年新低",
+          "summary": "港股延續跌勢，恒指早段再創今年新低並曾跌逾410點，其後跌幅收窄，中午收報21943點，跌182點，跌幅0.83%，成交額逾901億元。",
+          "time_hkt": "2026-12-16T12:17:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881737-20261216.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17406667-%E5%8D%8A%E6%97%A5%E6%94%B6%E5%B8%82%EF%BD%9C%E6%B8%AF%E8%82%A1%E5%8D%8A%E6%97%A5%E8%B7%8C182%E9%BB%9E-%E6%B1%BD%E8%BB%8A%E8%82%A1%E6%8D%B1%E6%B2%BD-%E8%97%A5%E6%98%8E%E7%B3%BB%E5%81%9A%E5%A5%BD"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/market/article/4593567/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E5%8D%8A%E5%A0%B4%E8%B7%8C182%E9%BB%9E+%E5%90%89%E5%88%A9%E6%AF%94%E4%BA%9E%E8%BF%AA%E7%90%86%E6%83%B3%E9%BD%8A%E8%B7%8C4%25"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "澳洲多家企業遭網攻　Woolworths稱網上商店要到明年才恢復",
+          "summary": "澳洲零售商Woolworths表示網站遭黑客入侵後，網上商店要到2027年才恢復；總理阿爾巴尼斯表示正調查近期針對大型企業的網絡攻擊是否由犯罪集團所為，並強調須為人工智能設立安全保障。",
+          "time_hkt": "2026-12-16T15:13:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422477/%E6%BE%B3%E6%B4%B2%E5%A4%9A%E5%AE%B6%E4%BC%81%E6%A5%AD%E9%81%AD%E7%B6%B2%E6%94%BB-%E9%98%BF%E7%88%BE%E5%B7%B4%E5%B0%BC%E6%96%AF-%E7%96%91%E6%B6%89%E7%8A%AF%E7%BD%AA%E9%9B%86%E5%9C%98-%E9%A0%88%E8%A8%ADai%E8%AD%B7%E6%AC%84"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
