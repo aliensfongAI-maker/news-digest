@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-17",
+  "hour": "08",
+  "updatedAt": "2026-12-17T07:58:00+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "俄烏互換俘虜第二日各交換502人　威特科夫及庫什納到場監督",
+          "summary": "俄羅斯和烏克蘭互換俘虜行動進入第二日，雙方各交換502人，美國特使威特科夫及庫什納到場監督，烏方稱雙方已就年底前再次各向對方移交約700人初步達成共識。",
+          "time_hkt": "2026-12-17T04:18:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881819-20261217.htm"
+            },
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/news/article/351633/Morning-Recap-December-17-2026"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "伊朗革命衞隊公布霍爾木茲海峽新管理方案　稱4艘油輪起火",
+          "summary": "伊朗半官方媒體報道，兩艘油輪在霍爾木茲海峽以東進行船對船原油轉運時爆炸起火，另有兩艘油輪在該水道以西觸雷；革命衞隊海軍稱已在海峽啟動新一階段海上交通管理及智能監測。",
+          "time_hkt": "2026-12-17T06:07:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/international/article/4594476/%E4%B8%AD%E6%9D%B1%E5%B1%80%E5%8B%A2%E4%B8%A8%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E8%A1%9E%E9%9A%8A%E5%85%AC%E5%B8%83%E9%9C%8D%E5%B3%BD%E6%96%B0%E7%AE%A1%E7%90%86%E6%96%B9%E6%A1%88+%E7%A8%B14%E8%89%98%E6%B2%B9%E8%BC%AA%E8%B5%B7%E7%81%AB"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股收市反彈　道指升202點　納指高收近1.5%　美光升近8%",
+          "summary": "美股周三反彈，道指收報47916點，升202點或0.43%，標普500指數升1.17%，納指升1.48%，費城半導體指數急升約6%，美光與蘋果簽署85億美元協議後急升近8%。",
+          "time_hkt": "2026-12-17T05:22:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/international/article/4594475/%E7%BE%8E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E5%8D%87202%E9%BB%9E+%E7%B4%8D%E6%8C%87%E6%BC%B21.48%25"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881829-20261217.htm"
+            },
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/news/article/351633/Morning-Recap-December-17-2026"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "油價升近3%或以上　美國原油庫存出乎意料減少",
+          "summary": "國際油價由超過4個月低位反彈，布蘭特期油收報每桶86.18美元，升3.62%，紐約期油收報78.34美元，升2.97%，因美國原油庫存意外減少及海灣地區油輪再度遇襲。",
+          "time_hkt": "2026-12-17T05:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881826-20261217.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美元指數突破106　交易員料美國下月加息機率近83%",
+          "summary": "美元指數升穿106，較早時報106.59，升0.72%，聯儲局官員鷹派言論令市場預期進一步加息，利率期貨顯示下月加息0.25厘的機會接近83%。",
+          "time_hkt": "2026-12-17T06:28:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881830-20261217.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "金價跌逾1%至近3%　美元偏強及聯儲局鷹派言論施壓",
+          "summary": "金價跌超過1%至近3%，受美元持續偏強及聯儲局官員鷹派言論影響，現貨金較早時報每盎司3638.5美元，跌1.8%，紐約期金2月合約收報3638.8美元，跌2.7%。",
+          "time_hkt": "2026-12-17T06:08:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881827-20261217.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "德科斯正式獲委任為歐洲央行新任行長　2027年2月接替拉加德",
+          "summary": "歐盟領袖任命西班牙資深央行官員德科斯出任下一任歐洲央行行長，他將於2027年2月8日接替拉加德，成為歐洲央行史上首位西班牙籍行長，任期八年。",
+          "time_hkt": "2026-12-17T06:51:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/international/article/4594494/%E5%BE%B7%E7%A7%91%E6%96%AF%E6%AD%A3%E5%BC%8F%E7%8D%B2%E5%A7%94%E4%BB%BB%E7%82%BA%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E6%96%B0%E4%BB%BB%E8%A1%8C%E9%95%B7"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股美國預託證券普遍向下　滙控ADR跌近2%",
+          "summary": "港股美國預託證券普遍向下，滙控ADR較本港昨日收市價跌近2%，友邦及建行ADR跌近1%，美團、阿里巴巴及小米ADR跌近1%或以上，聯想集團ADR則升逾1%。",
+          "time_hkt": "2026-12-17T06:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881833-20261217.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "蘋果據報縮減Vision Pro銷售　耗盡庫存後或徹底停售",
+          "summary": "蘋果據報正在縮減Vision Pro頭戴式裝置的銷售規模，消費者已無法透過網上商店下單，並大幅放緩新一代硬件開發，零售員工指庫存減少且無補貨計劃。",
+          "time_hkt": "2026-12-17T04:25:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/international/article/4594473/%E8%98%8B%E6%9E%9C%E6%93%9A%E5%A0%B1%E7%B8%AE%E6%B8%9BVision+Pro%E9%8A%B7%E5%94%AE+%E6%88%96%E5%BE%B9%E5%BA%95%E5%81%9C%E5%94%AE"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "Google發布最強網絡安全模型Gemini Titanium　早期測試發現逾100個零日漏洞",
+          "summary": "Google母公司Alphabet發布專門用於發現軟件漏洞、驗證漏洞及產生修補程式的網絡安全AI模型Gemini Titanium，早期測試中研究人員借助它發現並報告超過100個零日漏洞，並只向經審核合作夥伴開放。",
+          "time_hkt": "2026-12-17T04:05:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/current/article/4594472/Google%E7%99%BC%E5%B8%83%E6%9C%80%E5%BC%B7%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E6%A8%A1%E5%9E%8BGemini+Titanium"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "Meta推出Muse Video 2和Image 2模型　可生成最長30秒短片",
+          "summary": "Meta推出Muse Video 2和Muse Image 2人工智能模型，Muse Video 2可生成最長30秒、具備同步音訊的短片，並將為Instagram、Edits和WhatsApp的新功能提供支援。",
+          "time_hkt": "2026-12-17T07:03:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www2.hkej.com/instantnews/international/article/4594499/AI%E4%B8%A8Meta%E6%8E%A8%E5%87%BAMuse+Video+2%E5%92%8CImage+2%E6%A8%A1%E5%9E%8B"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "SpaceX據報與博通合作開發AI晶片　減少對英偉達依賴",
+          "summary": "英媒引述知情人士透露，SpaceX正與博通合作開發自研人工智能晶片，計劃最快2028年中開始生產，並可能交由台積電製造，用於地球數據中心。",
+          "time_hkt": "2026-12-17T07:00:00+08:00",
+          "sources": [
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261217/bkn-20261217070024612-1217_00992_001.html"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}
