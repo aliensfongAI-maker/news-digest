@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-16",
+  "hour": "20",
+  "updatedAt": "2026-12-16T20:02:29+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "中港澳洲三地海關聯手打擊私煙　合共檢獲約1億支　涉稅款逾7億元",
+          "summary": "香港海關聯同國家海關總署緝私局及澳洲邊境執法局，在9月至12月展開聯合執法行動，合共檢獲約1億支懷疑未完稅香煙、約10噸製成煙草及約2萬件另類吸煙產品，若成功走私將導致當地損失超過7億元稅款，本港行動中一名42歲男子被捕。",
+          "time_hkt": "2026-12-16T16:04:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3648637/%E4%B8%AD%E6%B8%AF%E6%BE%B3%E6%B4%B2%E4%B8%89%E5%9C%B0%E6%B5%B7%E9%97%9C%E8%81%AF%E6%89%8B%E7%A0%B4%E8%B7%A8%E5%9C%8B%E8%B5%B0%E7%A7%81%E9%8F%88-%E6%AA%A21%E5%84%84%E6%94%AF%E7%A7%81%E7%85%99%E6%B6%89%E7%A8%85%E6%AC%BE7%E5%84%84-%E6%9A%B4%E5%88%A9%E9%80%BE50%E5%80%8D"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422551/%E4%B8%AD%E6%B8%AF%E6%BE%B3%E6%B5%B7%E9%97%9C%E8%81%AF%E6%89%8B%E6%AA%A21%E5%84%84%E6%94%AF%E7%A7%81%E7%85%9910%E5%99%B8%E7%85%99%E8%8D%89-%E8%8B%A5%E6%88%90%E5%8A%9F%E8%BD%89%E5%8F%A3%E6%BE%B3%E6%B4%B2%E7%8D%B250%E5%80%8D%E6%9A%B4%E5%88%A9"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216150013540-1216_00822_001.html"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212207-%E6%B5%B7%E9%97%9C%E6%AA%A2%E7%8D%B2%E7%B4%841700%E8%90%AC%E6%94%AF%E6%87%B7%E7%96%91%E7%A7%81%E7%85%99%E6%90%97%E7%A0%B4%E5%9D%AA%E8%BC%8B%E5%84%B2%E5%AD%98%E5%80%89"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261216/s00001/1797411047309/%E4%B8%AD%E6%B8%AF%E6%BE%B3%E6%B4%B2%E4%B8%89%E5%9C%B0%E6%B5%B7%E9%97%9C%E8%81%AF%E5%90%88%E5%8F%8D%E7%A7%81%E7%85%99%E8%A1%8C%E5%8B%95-%E6%AA%A2%E4%B8%80%E5%84%84%E6%94%AF%E7%A7%81%E7%85%99%E6%B6%89%E7%A8%85%E6%AC%BE%E4%B8%83%E5%84%84%E5%85%83-%E6%9C%AC%E6%B8%AF%E4%B8%80%E7%94%B7%E8%A2%AB%E6%8D%95"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881776-20261216.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600492.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "兩宗懷疑打邊爐一氧化碳中毒個案涉4人　衞生防護中心提醒保持室內通風",
+          "summary": "衞生防護中心調查兩宗懷疑因享用火鍋而一氧化碳中毒的個案，一宗涉及一名女子在銅鑼灣食肆包廂用餐後不適，另一宗涉及三名市民在家中使用手提卡式石油氣爐打邊爐後不適，其中一人一度失去知覺，當局提醒使用輕便爐具時須保持室內通風。",
+          "time_hkt": "2026-12-16T17:15:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261216/s00001/1797413393571/4%E5%90%8D%E5%B8%82%E6%B0%91%E7%96%91%E6%89%93%E9%82%8A%E7%88%90%E6%9C%9F%E9%96%93%E4%B8%80%E6%B0%A7%E5%8C%96%E7%A2%B3%E4%B8%AD%E6%AF%92-%E8%A1%9B%E7%94%9F%E9%98%B2%E8%AD%B7%E4%B8%AD%E5%BF%83%E6%8F%90%E9%86%92%E6%87%89%E4%BF%9D%E6%8C%81%E5%AE%A4%E5%85%A7%E9%80%9A%E9%A2%A8"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242240/%E4%B8%80%E6%B0%A7%E5%8C%96%E7%A2%B3%E4%B8%AD%E6%AF%92%EF%BD%9C%E5%A4%A9%E5%86%B7%E6%89%93%E9%82%8A%E7%88%90%E9%80%A3%E9%8C%84%E5%85%A9%E5%AE%97%E4%B8%AD%E6%AF%92%E5%80%8B%E6%A1%88%E3%80%80%E4%B8%80%E5%A5%B3%E5%85%89%E9%A1%A7%E9%8A%85%E9%91%BC%E7%81%A3%E9%A3%9F%E8%82%86%E4%B8%AD%E6%8B%9B%E3%80%80%E4%B8%89%E4%BA%BA%E5%AE%B6%E4%B8%AD%E7%94%A8%E8%86%B3%E6%9C%9F%E9%96%93%E4%B8%8D%E9%81%A9"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422619/%E6%89%93%E9%82%8A%E7%88%90%E6%B3%A8%E6%84%8F-%E5%85%A9%E5%AE%97%E7%96%91%E7%81%AB%E9%8D%8B%E4%B8%80%E6%B0%A7%E5%8C%96%E7%A2%B3%E4%B8%AD%E6%AF%92%E5%80%8B%E6%A1%88-%E6%B6%894%E4%BA%BA1%E4%BA%BA%E4%B8%80%E5%BA%A6%E5%A4%B1%E5%8E%BB%E7%9F%A5%E8%A6%BA"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216171803084-1216_00822_001.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4593828/%E9%98%B2%E8%AD%B7%E4%B8%AD%E5%BF%83%E4%B8%A8%E6%89%93%E9%82%8A%E7%88%90%E9%80%9A%E9%A2%A8%E4%B8%8D%E8%B6%B3+4%E4%BA%BA%E7%96%91%E4%B8%80%E6%B0%A7%E5%8C%96%E7%A2%B3%E4%B8%AD%E6%AF%92%E9%80%81%E9%99%A2"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881777-20261216.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600445.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "新地及載通子公司以33億元奪得啟德智慧綠色集體運輸系統　料2031年投入服務",
+          "summary": "運輸及物流局公布，新鴻基地產及載通國際的子公司綠色智軌集團以33億元中標啟德智慧綠色集體運輸系統項目，將採用中國中車的智能軌道快運系統，系統長約3.5公里、設6個高架車站，預計2031年投入服務，每程票價約6元。",
+          "time_hkt": "2026-12-16T16:33:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648683/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B%E4%B9%9D%E5%B7%B4%E6%AF%8D%E5%85%AC%E5%8F%B8%E8%88%87%E6%96%B0%E5%9C%B0%E5%90%88%E8%B3%87%E5%85%AC%E5%8F%B833%E5%84%84%E5%85%83%E4%B8%AD%E6%A8%99-%E5%BC%95%E5%85%A5%E4%B8%AD%E8%BB%8A%E6%99%BA%E8%BB%8C%E7%B3%BB%E7%B5%B1-%E6%89%B93%E5%B9%85%E5%95%9F%E5%BE%B7%E5%9C%B0%E4%BD%9C%E8%B2%A1%E5%8B%99%E8%B3%87%E5%8A%A9"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2664647"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4593714/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B%E4%B8%A8%E6%96%B0%E5%9C%B0%E5%A4%A5%E4%B9%9D%E5%B7%B4%E6%AF%8D%E4%BC%8133%E5%84%84%E4%B8%AD%E6%A8%99+%E5%BC%95%E5%85%A5%E4%B8%AD%E8%BB%8A%E6%99%BA%E8%BB%8C%E7%B3%BB%E7%B5%B1"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422595/%E5%95%9F%E5%BE%B7%E7%B6%A0%E8%89%B2%E9%9B%86%E9%81%8B-%E6%96%B0%E5%9C%B0%E4%BC%99%E8%BC%89%E9%80%9A33%E5%84%84%E6%8A%95%E5%BE%97-%E6%8E%A1%E4%B8%AD%E5%9C%8B%E4%B8%AD%E8%BB%8A%E6%99%BA%E8%BB%8C%E6%96%992031%E5%B9%B4%E9%80%9A%E8%BB%8A"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216170435557-1216_00822_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881779-20261216.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600465.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "75歲的士司機涉轉載貼文煽惑他人於立法會選舉不投票　遭廉署起訴",
+          "summary": "一名75歲的士司機涉嫌在去年立法會換屆選舉期間，在社交媒體個人專頁轉載貼文煽惑他人不投票，被廉政公署落案起訴；被告獲准保釋，星期五在西九龍裁判法院答辯。",
+          "time_hkt": "2026-12-16T16:33:00+08:00",
+          "sources": [
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2664645"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648681/%E4%B8%83%E6%97%AC%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E6%B6%89%E7%B6%B2%E4%B8%8A%E7%85%BD%E6%83%91%E4%BB%96%E4%BA%BA%E7%AB%8B%E6%B3%95%E6%9C%83%E9%81%B8%E8%88%89%E4%B8%8D%E6%8A%95%E7%A5%A8-%E9%81%AD%E5%BB%89%E7%BD%B2%E8%B5%B7%E8%A8%B4"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881766-20261216.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216164030107-1216_00822_001.html"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/article/1069528"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212197-%E5%BB%89%E7%BD%B2%E8%B5%B7%E8%A8%B4%E4%B8%80%E5%90%8D%E7%94%B7%E5%AD%90%E6%B6%89%E7%AB%8B%E6%B3%95%E6%9C%83%E6%8F%9B%E5%B1%86%E9%81%B8%E8%88%89%E7%B1%B2%E4%BB%96%E4%BA%BA%E4%B8%8D%E6%8A%95%E7%A5%A8"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "入境處明日起擴展e-道至簽證身份書持有人　港人適用年齡調整為7歲或以上",
+          "summary": "入境處公布，12月17日起擴展e-道服務至合資格的香港特區簽證身份書持有人，並將香港居民使用「登機易e-道」及「容易飛e-道」的適用年齡調整為7歲或以上、身高達1.1米。",
+          "time_hkt": "2026-12-16T17:45:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600433.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216174538255-1216_00822_001.html"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242317/%E6%A9%9F%E5%A0%B4%E9%81%8E%E9%97%9C%EF%BD%9C%E5%85%A5%E5%A2%83%E8%99%95%E4%B8%8B%E8%AA%BF%E6%B8%AF%E4%BA%BA%E7%94%A8%E3%80%8C%E4%BA%BA%E8%87%89%E8%AD%98%E5%88%A5%E3%80%8D%E5%87%BA%E5%85%A5%E5%A2%83%E5%B9%B4%E9%BD%A1%E3%80%80%E6%BB%BF7%E6%AD%B2%E5%85%BC%E7%AC%A6%E5%90%88%E4%B8%80%E6%A2%9D%E4%BB%B6%E5%8F%AF%E3%80%8C%E5%88%B7%E8%87%89%E9%81%8E%E9%97%9C%E3%80%8D"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261216/s00001/1797416432202/%E5%85%A5%E5%A2%83%E8%99%95-%E6%98%8E%E6%97%A5%E8%B5%B7%E6%93%B4%E5%B1%95%E3%80%8Ce-%E9%81%93%E3%80%8D%E6%9C%8D%E5%8B%99%E7%AF%84%E5%9C%8D%E8%87%B37%E6%AD%B2%E4%BB%A5%E4%B8%8A%E9%A6%99%E6%B8%AF%E5%B1%85%E6%B0%91"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212237-e%E9%81%93%E6%93%B4%E5%B1%95%E8%87%B3CI%E7%B0%BD%E8%AD%89%E8%BA%AB%E4%BB%BD%E6%9B%B8%E6%8C%81%E6%9C%89%E4%BA%BA%E9%81%A9%E7%94%A8%E5%B9%B4%E9%BD%A1%E8%AA%BF%E6%95%B4%E8%87%B37%E6%AD%B2%E6%88%96%E4%BB%A5%E4%B8%8A"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422667/%E5%85%A5%E5%A2%83%E8%99%95%E6%98%8E%E8%B5%B7%E6%93%B4%E5%B1%95e-%E9%81%93%E6%9C%8D%E5%8B%99%E7%AF%84%E5%9C%8D-7%E6%AD%B2%E4%BB%A5%E4%B8%8A%E6%8C%81%E7%B0%BD%E8%AD%89%E8%BA%AB%E4%BB%BD%E6%9B%B8%E9%A6%99%E6%B8%AF%E5%B1%85%E6%B0%91%E5%8F%AF%E7%94%A8"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "廣華醫院新生嬰兒深切治療部3名男嬰染耐藥性金黃葡萄球菌　1人情況嚴重",
+          "summary": "廣華醫院表示，新生嬰兒深切治療部自12月1日起先後有3名男嬰確診帶有耐藥性金黃葡萄球菌，其中1人因自身疾病情況嚴重，另外2人情況穩定，所有病人已按指引隔離，醫院已加強感染控制措施。",
+          "time_hkt": "2026-12-16T18:25:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600535.htm"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/local/2664678"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242332/%E6%8A%97%E8%97%A5%E6%83%A1%E8%8F%8C%EF%BD%9C%E5%BB%A3%E8%8F%AF%E9%86%AB%E9%99%A2%E6%96%B0%E7%94%9F%E5%AC%B0%E5%85%92%E6%B7%B1%E5%88%87%E6%B2%BB%E7%99%82%E9%83%A8%E7%88%86%E7%96%AB%E3%80%803%E5%AC%B0%E5%85%92%E6%9F%93%E6%8A%97%E8%97%A5%E6%80%A7%E9%87%91%E9%BB%83%E8%91%A1%E8%90%84%E7%90%83%E8%8F%8C%E3%80%801%E4%BA%BA%E6%83%85%E6%B3%81%E5%9A%B4%E9%87%8D"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216182536115-1216_00822_001.html"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212239-%E5%BB%A3%E8%8F%AF%E9%86%AB%E9%99%A2%E4%B8%89%E5%90%8D%E7%94%B7%E5%AC%B0%E7%A2%BA%E8%A8%BA%E5%B8%B6%E6%9C%89%E8%80%90%E8%97%A5%E6%80%A7%E9%87%91%E9%BB%83%E8%91%A1%E8%90%84%E7%90%83%E8%8F%8C%E4%B8%80%E4%BA%BA%E6%83%85%E6%B3%81%E5%9A%B4%E9%87%8D"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "朝鮮向西部海域發射包括短程彈道導彈在內的多枚飛行器　今年來第21次",
+          "summary": "韓國聯合參謀本部表示，軍方下午4時20分左右發現朝鮮從平安北道定州郡一帶向西部海域發射包括短程彈道導彈在內的多枚飛行器，是朝鮮相隔6日再次發射彈道導彈，亦是今年以來第21次。",
+          "time_hkt": "2026-12-16T18:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422546/%E9%9F%93%E5%9C%8B%E8%BB%8D%E6%96%B9-%E6%9C%9D%E9%AE%AE%E5%90%91%E8%A5%BF%E9%83%A8%E6%B5%B7%E5%9F%9F%E7%99%BC%E5%B0%84%E5%A4%9A%E6%9E%9A%E9%A3%9B%E8%A1%8C%E7%89%A9-%E5%8C%85%E6%8B%AC%E8%BF%91%E7%A8%8B%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261216/bkn-20261216155617592-1216_00992_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881785-20261216.htm"
+            },
+            {
+              "name": "韓聯社",
+              "url": "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/view/ACK20261216003700881"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "英國擬向全國所有家庭每年徵收150英鎊　資助BBC運作　取代電視牌照費",
+          "summary": "英國首相貝安德宣布，將向全國所有家庭每年徵收150英鎊的強制性費用資助BBC，取代現行每年180英鎊的電視牌照費，若獲國會通過將於2028年起實施。",
+          "time_hkt": "2026-12-16T16:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881771-20261216.htm"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4242271/uk-forces-all-homes-pay-150-pounds-bbc-fee-from-2028"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "在岸人民幣收跌168點子　報6.7149兌1美元　創近3個半月新低",
+          "summary": "在岸人民幣收報6.71489兌1美元，較昨日收市價跌168點子，創近3個半月新低。",
+          "time_hkt": "2026-12-16T16:31:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881768-20261216.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/china/article/4593801/%E4%BA%BA%E6%B0%91%E5%B9%A3%E8%B5%B0%E5%8B%A2%E4%B8%A8CNY%E6%94%B6%E8%B7%8C168%E9%BB%9E%E5%AD%90%20%E8%BF%913%E5%80%8B%E5%8D%8A%E6%9C%88%E4%BD%8E"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指收市跌169點　報21956點　失守兩萬二關口",
+          "summary": "港股連跌兩日，恒指早段最多跌逾410點，低見21714點再創年內新低，收市報21956點，全日跌169點或約0.8%，主板成交額逾1675億元；科技指數收市跌1.1%，汽車股及滙控等沽壓較大。",
+          "time_hkt": "2026-12-16T16:10:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212183-%E6%B8%AF%E8%82%A1%E6%94%B6%E5%B8%82%E5%A0%B121956%E9%BB%9E%E8%B7%8C169%E9%BB%9E"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261216/1797410239597/%E6%81%92%E6%8C%87%E7%84%A1%E5%8A%9B%E6%94%B6%E5%BE%A9%E4%BA%8C%E8%90%AC%E4%BA%8C-%E6%94%B6%E8%B7%8C169%E9%BB%9E-%E8%BB%8A%E8%82%A1%E6%8D%B1%E6%B2%BD-%E6%AF%94%E4%BA%9E%E8%BF%AA%E6%8C%AB4-5-%E4%BF%9D%E6%BF%9F%E5%85%83%E5%92%8C%E9%A6%96%E6%8E%9B%E8%B7%8C6-4"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/cnt/finance/20261216/bkn-20261216092005584-1216_00842_001.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4593622/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E5%85%A9%E9%80%A3%E8%B7%8C%E5%86%8D%E8%B7%8C169%E9%BB%9E%E5%A4%B1%E5%85%A9%E8%90%AC%E4%BA%8C+%E8%BB%8A%E8%82%A1%E6%8D%B1%E6%B2%BD"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881765-20261216.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "英國零售商The Range、Wilko及Homebase遭網攻　客戶姓名、地址及部分付款資料外洩",
+          "summary": "The Range、Wilko及Homebase的母公司CDS Superstores向顧客發出電郵，表示有未經授權第三方入侵其系統，網上帳戶及訂單相關資料受影響，包括姓名、地址及部分銀行卡付款資料，公司已關閉受影響系統並建議顧客更改密碼。",
+          "time_hkt": "2026-12-16T16:09:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
