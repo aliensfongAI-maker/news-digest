@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-18",
+  "hour": "00",
+  "updatedAt": "2026-12-18T00:17:59+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "醫管局主席陳健波：研在保障私隱下將病人資料庫供大學或藥廠做科研",
+          "summary": "新任醫管局主席陳健波表示，外地醫院會將病人資料庫提供予藥廠或大學做研究，若香港要這樣做必定要符合私隱條例，並稱會研究處理壞帳問題包括考慮修例。",
+          "time_hkt": "2026-12-17T20:05:00+08:00",
+          "sources": [
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=673682"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881932-20261217.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4243070/%E9%86%AB%E7%AE%A1%E5%B1%80%E9%96%8B%E6%94%AF%EF%BD%9C%E9%99%B3%E5%81%A5%E6%B3%A2%E5%80%A1%E7%A0%94%E8%88%87%E5%A4%A7%E5%AD%B8%E8%97%A5%E5%BB%A0%E5%85%B1%E4%BA%AB%E7%97%85%E6%AD%B7%E9%96%8B%E6%8B%93%E6%94%B6%E5%85%A5%E3%80%80%E9%86%AB%E7%99%82%E6%94%B6%E8%B2%BB%E6%94%B9%E9%9D%A9%E5%BE%8C%E5%A2%9E%E7%B4%846%E5%84%84%E6%94%B6%E5%85%A5?mtc=10009"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "本港機場首11個月客運量達6000萬人次　按年升8.7%",
+          "summary": "機管局表示，今年首11個月香港國際機場客運量達6000萬人次，按年升8.7%，11月單月客運量536萬人次，按年升3.2%。",
+          "time_hkt": "2026-12-17T21:16:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881945-20261217.htm"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "英國首相貝安德公布十年計劃　擬廢除上議院　改由參議院取代",
+          "summary": "英國首相貝安德公布國家十年發展計劃，提出廢除由約800名終身議員組成的上議院，改為由下次大選投票產生的「國家及地區參議院」。",
+          "time_hkt": "2026-12-17T20:50:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881940-20261217.htm"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212464-%E8%B2%9D%E5%AE%89%E5%BE%B7%E6%8F%90%E5%87%BA%E5%BB%A2%E9%99%A4%E8%8B%B1%E5%9C%8B%E5%9C%8B%E6%9C%83%E4%B8%8A%E8%AD%B0%E9%99%A2%E6%94%B9%E7%94%B1%E6%B0%91%E9%81%B8%E5%8F%83%E8%AD%B0%E9%99%A2%E5%8F%96%E4%BB%A3"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美國眾議院以415票對5票推翻特朗普對愛潑斯坦檔案法案的否決",
+          "summary": "美國眾議院以415票贊成、5票反對，推翻總統特朗普對《愛潑斯坦檔案透明法案》的否決，法案將交參議院處理。",
+          "time_hkt": "2026-12-17T23:48:00+08:00",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "歐盟正式通過第22輪對俄制裁　涉115個實體及個人",
+          "summary": "歐盟正式完成第22輪對俄羅斯制裁方案的通過程序，包括禁止俄羅斯運動員在歐盟境內參加體育賽事，並制裁另外115個實體及個人。",
+          "time_hkt": "2026-12-17T21:04:00+08:00",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "以色列新政府推進逾3000個約旦河西岸定居點房屋　遭巴勒斯坦方面譴責",
+          "summary": "以色列新政府上台後，國防部轄下規劃機構推進興建逾3000個約旦河西岸定居點房屋單位，巴勒斯坦及以色列和平團體予以譴責。",
+          "time_hkt": "2026-12-17T21:27:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "英倫銀行出乎市場預期維持利率4厘不變　以5比4票險勝",
+          "summary": "英倫銀行以5比4票決定維持基準利率於4厘不變，市場原本預期加息0.25厘，行長貝利承認是一個接近的決定。",
+          "time_hkt": "2026-12-17T20:03:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212447-%E8%8B%B1%E5%80%AB%E9%8A%80%E8%A1%8C%E5%87%BA%E4%B9%8E%E5%B8%82%E5%A0%B4%E9%A0%90%E6%9C%9F%E7%B6%AD%E6%8C%81%E5%88%A9%E7%8E%87%E4%B8%8D%E8%AE%8A%E5%B8%82%E5%A0%B4%E5%8E%9F%E6%9C%AC%E6%96%99%E5%8A%A0%E6%81%AF025%E5%8E%98"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881934-20261217.htm"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美股早段造好　納指升約3%　英偉達彈逾8%",
+          "summary": "美股周四早段造好，三大指數上升，納指升約3%，標指升2.2%，英偉達股價反彈逾8%。",
+          "time_hkt": "2026-12-17T23:30:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212478-%E7%BE%8E%E8%82%A1%E7%B9%BC%E7%BA%8C%E9%80%A0%E5%A5%BD%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E6%97%A9%E6%AE%B5%E5%8D%87%E7%B4%841%E8%87%B32"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "歐洲央行加息0.25厘　年內第三次加息",
+          "summary": "歐洲央行宣布將三大關鍵利率上調25個基點，是年內第三次加息，符合市場預期，並上調明年通脹率預測。",
+          "time_hkt": "2026-12-17T21:27:00+08:00",
+          "sources": [
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/17/AP6b23e840e4b028ec01987c1f.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4595483/%E6%8B%89%E5%8A%A0%E5%BE%B7%3A%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E6%87%89%E7%BA%8C%E6%8E%A1%E5%8F%96%E5%AF%A9%E6%85%8E%E7%A9%A9%E5%81%A5%E6%94%BF%E7%AD%96%E6%96%B9%E9%87%9D"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "美國上周初領失業救濟人數降至18.1萬　創1969年以來最低",
+          "summary": "美國上周首次申領失業救濟人數減少1.4萬人至18.1萬人，低於市場預期，為1969年以來最低水平。",
+          "time_hkt": "2026-12-17T21:41:00+08:00",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612170370.aspx"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指夜期造好　晚上8時21分報22036點　升96點",
+          "summary": "恒指夜期周四晚造好，截至晚上約8時21分，12月期指夜市報22036點，升96點或0.44%，高水163點。",
+          "time_hkt": "2026-12-17T20:28:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4595352/%E6%81%92%E6%8C%87%E5%A4%9C%E6%9C%9F%E4%B8%A8%E5%A0%B122036+%E5%8D%8796%E9%BB%9E"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "盧特尼克參議院作證　稱涉輝達晶片案的黃樂將很快被起訴",
+          "summary": "美國商務部長盧特尼克在參議院聽證會上表示，預計涉及輝達晶片調查的中國籍行政人員黃樂很快會被起訴，民主黨參議員沃倫則質疑其執法是否涉及利益衝突。",
+          "time_hkt": "2026-12-17T23:03:00+08:00",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "快手因「幽靈外賣」被罰沒4.17億元人民幣　暫停新增外賣店舖3個月",
+          "summary": "國家市場監管總局指快手對3740家入網餐飲店舖未依法履行資質審查義務，責令其暫停新增網絡餐飲外賣店舖業務3個月，並處罰沒款合共4.17億元人民幣。",
+          "time_hkt": "2026-12-17T20:47:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881941-20261217.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "貝森特劃紅線：美國不會向中國出售較輝達H200更先進的AI晶片",
+          "summary": "美國財長貝森特表示，華府不會向中國出售比輝達H200更先進的AI晶片，並指總統特朗普已就此劃下嚴格紅線。",
+          "time_hkt": "2026-12-17T22:52:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3649208/%E8%B2%9D%E6%A3%AE%E7%89%B9%E5%8A%83%E7%B4%85%E7%B7%9A%E7%A6%81%E5%94%AE%E8%BC%83%E8%BC%9D%E9%81%94H200%E5%85%88%E9%80%B2AI%E6%99%B6%E7%89%87%E4%BA%88%E4%B8%AD%E5%9C%8B"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
