@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-17",
+  "hour": "16",
+  "updatedAt": "2026-12-17T15:58:07+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "蔡天鳳碎屍案鄺港傑亦就謀殺定罪提上訴　鄺球三父子均已提出上訴",
+          "summary": "蔡天鳳碎屍案中被裁定謀殺罪成、判囚終身的鄺港傑，繼鄺球及鄺港智後亦就定罪及刑期向上訴庭提出上訴，案件暫未排期。",
+          "time_hkt": "2026-12-17T12:01:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3648990/%E8%94%A1%E5%A4%A9%E9%B3%B3%E7%A2%8E%E5%B1%8D%E6%A1%88%E9%84%BA%E7%90%83%E4%B8%89%E7%88%B6%E5%AD%90%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90%E5%9B%9A%E7%B5%82%E8%BA%AB-%E7%B9%BC%E9%84%BA%E7%90%83%E9%84%BA%E6%B8%AF%E6%99%BA%E5%BE%8C-%E9%84%BA%E6%B8%AF%E5%82%91%E4%BA%A6%E6%8F%90%E4%B8%8A%E8%A8%B4"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422857/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88-%E7%B9%BC%E9%84%BA%E7%90%83%E5%92%8C%E9%84%BA%E6%B8%AF%E6%99%BA%E5%BE%8C-%E9%84%BA%E6%B8%AF%E5%82%91%E4%BA%A6%E6%8F%90%E5%87%BA%E4%B8%8A%E8%A8%B4"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261217/s00001/1797480309295/%E3%80%90%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%E3%80%91%E8%AC%80%E6%AE%BA%E7%BD%AA%E6%88%90%E5%88%A4%E5%9B%9A%E7%B5%82%E8%BA%AB-%E9%84%BA%E6%B8%AF%E5%82%91%E4%B8%8D%E6%9C%8D%E5%AE%9A%E7%BD%AA%E7%94%B3%E4%B8%8A%E8%A8%B4"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212351-%E8%94%A1%E5%A4%A9%E9%B3%B3%E7%A2%8E%E5%B1%8D%E6%A1%88%E8%A3%81%E6%B1%BA%E5%89%8D%E5%A4%A7%E4%BC%AF%E9%84%BA%E6%B8%AF%E5%82%91%E6%8F%90%E4%B8%8A%E8%A8%B4%E4%B8%89%E8%A2%AB%E5%91%8A%E5%9D%87%E6%8F%90%E4%B8%8A%E8%A8%B4"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242659/%E8%94%A1%E5%A4%A9%E9%B3%B3%E6%A1%88%EF%BD%9C%E7%B9%BC%E9%84%BA%E7%90%83%E5%92%8C%E9%84%BA%E6%B8%AF%E6%99%BA%E5%BE%8C%E3%80%80%E9%84%BA%E6%B8%AF%E5%82%91%E4%BA%A6%E5%B0%B1%E8%AC%80%E6%AE%BA%E5%AE%9A%E7%BD%AA%E5%8F%8A%E5%88%91%E6%9C%9F%E6%8F%90%E4%B8%8A%E8%A8%B4?mtc=20023"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "房協啟德「翱然」及安達臣道「灝然」共約3200伙按市價七折發售　明日起接受申請",
+          "summary": "房協公布兩個市區資助出售房屋項目「翱然」及「灝然」合共約3202個單位，以市值約七折出售，售價約262萬至1098萬元，12月18日起接受申請。",
+          "time_hkt": "2026-12-17T12:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港經濟日報",
+              "url": "https://ps.hket.com/article/4242656/%E6%88%BF%E5%8D%94%E5%B1%85%E5%B1%8B2026%20%EF%BD%9C%E5%95%9F%E5%BE%B7%E7%BF%B1%E7%84%B6%E5%8F%8A%E5%AE%89%E9%81%94%E8%87%A3%E7%81%9D%E7%84%B6%E6%8E%A83,202%E4%BC%99%E4%B8%83%E6%8A%98%E7%99%BC%E5%94%AE%20%2012.18%E8%B5%B7%E6%8E%A5%E5%8F%97%E7%94%B3%E8%AB%8B?mtc=80015"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881872-20261217.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-property/3649019/%E6%88%BF%E5%8D%94%E5%95%9F%E5%BE%B7%E7%BF%B1%E7%84%B6%E8%A7%80%E5%A1%98%E5%AE%89%E9%81%94%E8%87%A3%E9%81%93%E7%81%9D%E7%84%B6-%E5%B8%82%E5%83%B9%E4%B8%83%E6%8A%98%E7%99%BC%E5%94%AE-261%E8%90%AC%E8%87%B31098%E8%90%AC-%E6%98%8E%E8%B5%B7%E6%8E%A5%E5%8F%97%E7%94%B3%E8%AB%8B"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60422872/%E6%88%BF%E5%8D%94%E5%B1%85%E5%B1%8B%E5%95%9F%E5%BE%B7%E7%BF%B1%E7%84%B6-%E5%AE%89%E9%81%94%E8%87%A3%E7%81%9D%E7%84%B6%E6%98%8E%E6%97%A5%E5%8F%AF%E7%94%B3%E8%AB%8B-%E6%9C%80%E5%B9%B326%E8%90%AC%E4%B8%8A%E8%BB%8A-%E9%99%84%E9%A0%88%E7%9F%A5"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=673610"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "緊急警示系統下月6日西貢荔枝莊測試　政府稱系統升級後可分區發放",
+          "summary": "保安局表示緊急警示系統將於下月6日在西貢荔枝莊測試，動用原則不變；東網報道系統升級後可由以往只能全港發放改為分區發放。",
+          "time_hkt": "2026-12-17T12:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242647/%E7%B7%8A%E6%80%A5%E8%AD%A6%E7%A4%BA%E7%B3%BB%E7%B5%B1%EF%BD%9C%E4%B8%8B%E6%9C%886%E6%97%A5%E8%A5%BF%E8%B2%A2%E8%8D%94%E6%9E%9D%E8%8E%8A%E6%B8%AC%E8%A9%A6%E3%80%80%E4%BF%9D%E5%AE%89%E5%B1%80%EF%BC%9A%E7%B7%8A%E6%80%A5%E8%AD%A6%E7%A4%BA%E7%B3%BB%E7%B5%B1%E5%8B%95%E7%94%A8%E5%8E%9F%E5%89%87%E4%B8%8D%E8%AE%8A?mtc=20023"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217111502833-1217_00822_001.html"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=673577"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "筲箕灣愛賢街及愛禮街交界鹹水管爆裂　水柱約3米高射向行車線　交通受阻",
+          "summary": "繼上周五筲箕灣道鹹水管爆裂後，筲箕灣愛賢街及愛禮街交界近愛東邨今日中午再有鹹水管爆裂，水柱約3米高，巴士須改道，水務署到場關掣維修。",
+          "time_hkt": "2026-12-17T13:38:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60422897/%E6%9C%89%E7%89%87-%E7%AD%B2%E7%AE%95%E7%81%A3%E5%8F%88%E7%88%86%E6%B0%B4%E7%AE%A1-%E6%B0%B4%E6%9F%B1%E5%8B%81%E5%B0%843%E6%A2%9D%E8%A1%8C%E8%BB%8A%E7%B7%9A-%E5%B0%8F%E5%B7%B4%E9%81%AD%E5%81%B4%E6%93%8A%E6%8E%89%E9%A0%AD%E8%B5%B0"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=673632"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "聖保羅男女中學資料外洩影響約2800人　或包括學生照片及電郵內容",
+          "summary": "私隱專員公署表示，聖保羅男女中學的資料外洩事故影響約2800名學生、家長及教職員，涉及資料可能包括姓名、電話、電郵地址、電郵內容及學生照片。",
+          "time_hkt": "2026-12-17T13:59:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881881-20261217.htm"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普在限期前數分鐘否決愛潑斯坦檔案法案　國會仍可投票推翻否決",
+          "summary": "特朗普在午夜限期前數分鐘否決要求公開更多愛潑斯坦相關文件的法案，若國會投票推翻否決，法案仍可成為法律。",
+          "time_hkt": "2026-12-17T13:09:00+08:00",
+          "sources": [
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日本自衛隊疑爆「私刑案」5人被捕　軍官在私人訓練中遭竹劍抽打及電擊致死",
+          "summary": "長野縣與青森縣警方逮捕5名現役及前自衛隊成員，他們涉嫌在9月一次「私人訓練」中以竹劍等抽打並電擊一名陸上自衛隊少尉，導致其死亡。",
+          "time_hkt": "2026-12-17T12:00:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422844/%E6%97%A5%E6%9C%AC%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%96%91%E7%88%86-%E7%A7%81%E5%88%91%E6%A1%88-5%E4%BA%BA%E8%A2%AB%E6%8D%95-%E8%BB%8D%E5%AE%98%E9%81%AD%E7%AB%B9%E5%8A%8D%E6%8A%BD%E6%89%93%E5%8F%8A%E9%9B%BB%E6%A7%8D%E9%9B%BB%E6%93%8A%E4%BA%A1"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3648939/%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E9%80%BE%E5%85%A9%E6%9C%88%E7%8D%B2%E5%A0%B1%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%93%A1%E6%85%98%E6%AD%BB-%E8%A6%81%E6%B1%82%E9%98%B2%E8%A1%9E%E7%9C%81%E5%8F%8D%E7%9C%81"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美國眾議院否決國防政策法案　1961年以來每年通過的法案面臨首次失敗",
+          "summary": "美國眾議院否決國防授權法，民主黨及部分共和黨反對伊朗戰爭開支，這項自1961年以來每年均獲通過的法案可能首次未能通過。",
+          "time_hkt": "2026-12-17T13:24:00+08:00",
+          "sources": [
+            {
+              "name": "衛報",
+              "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "商務部：中美將落實吉隆坡經貿磋商聯合安排進一步延期",
+          "summary": "商務部表示，中美雙方經貿團隊將以兩國元首重要共識為引領，落實吉隆坡經貿磋商聯合安排進一步延期，為雙方企業提供穩定預期。",
+          "time_hkt": "2026-12-17T15:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881892-20261217.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://china.hket.com/article/4242799/%E5%95%86%E5%8B%99%E9%83%A8%EF%BC%9A%E4%B8%AD%E7%BE%8E%E9%97%9C%E7%A8%85%E4%BC%91%E6%88%B0%E5%8D%94%E8%AD%B0%E5%B0%87%E9%80%B2%E4%B8%80%E6%AD%A5%E5%BB%B6%E6%9C%9F?mtc=30008"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日股高收1732點或約3%　報59765點　創1星期收市新高",
+          "summary": "日經平均指數以全日高位收市，報59765點，升1732點或約2.99%，終止兩連跌並創1星期收市新高，亞太股市受美股科技股造好帶動。",
+          "time_hkt": "2026-12-17T14:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881885-20261217.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4594665/%E4%BA%9E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E6%97%A5%E8%82%A1%E9%AB%98%E6%94%B63%25+%E6%AD%A2%E5%85%A9%E9%80%A3%E8%B7%8C"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "台股急升1400點或3.8%　收報38267點　重上38000點",
+          "summary": "台灣加權指數收報38267點，升1400點，升幅3.8%，重上38000點以上。",
+          "time_hkt": "2026-12-17T14:31:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881882-20261217.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "韓股高收約2.3%　報5153點　連升兩日創1星期新高",
+          "summary": "南韓首爾綜合指數收報5153點，升113點或約2.3%，連升兩日並創1星期新高。",
+          "time_hkt": "2026-12-17T14:37:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881886-20261217.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "菲律賓央行加息0.25厘至5.75厘　連續5次加息以壓抑通脹",
+          "summary": "菲律賓央行加息0.25厘，指標利率升至5.75厘，為連續第5次加息，央行預計可推動通脹回到目標水平。",
+          "time_hkt": "2026-12-17T15:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881888-20261217.htm"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指半日跌39點報21916點　曾跌近200點後收窄跌幅　受制兩萬二",
+          "summary": "恒指低開後曾跌近200點，低見21757點後逐步收復失地，半日收報21916點，跌39點或0.18%，成交額近800億元，仍受制兩萬二關口。",
+          "time_hkt": "2026-12-17T12:00:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212349-%E6%B8%AF%E8%82%A1%E4%B8%AD%E5%8D%88%E6%94%B6%E5%B8%82%E5%A0%B121916%E9%BB%9E%E8%B7%8C39%E9%BB%9E"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261217/1797480133744/%E6%81%92%E6%8C%87%E5%8D%8A%E6%97%A5%E8%B7%8C39%E9%BB%9E-%E5%8C%97%E6%B0%B4%E6%B5%81%E5%85%A525%E5%84%84%E5%85%83"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881870-20261217.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4594636/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E5%8D%8A%E6%97%A5%E8%B7%8C39%E9%BB%9E%E5%8F%97%E5%88%B6%E5%85%A9%E8%90%AC%E4%BA%8C+%E8%81%AF%E6%83%B3%E5%BD%88%E9%AB%984%25"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "業聚醫療獲溢價約84%提私有化　復牌曾飆逾七成",
+          "summary": "業聚醫療公布要約人以協議安排方式私有化，每股現金註銷代價7元，較停牌前收市價3.8元溢價約84%，復牌後曾最多升73.7%。",
+          "time_hkt": "2026-12-17T14:29:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4594658/%E7%95%B0%E5%8B%95%E8%82%A1%E4%B8%A8%E6%A5%AD%E8%81%9A%E9%86%AB%E7%99%82%E6%8A%BD%E5%8D%87%E9%80%BE%E5%85%AD%E6%88%90+%E7%8D%B2%E6%BA%A2%E5%83%B984%25%E6%8F%90%E7%A7%81%E6%9C%89%E5%8C%96"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "加州警方在高速公路追逐中追回價值2億美元被盜輝達晶片　兩人被捕",
+          "summary": "加州警方在高速公路追逐中追回價值約2億美元的被盜輝達晶片，兩人被捕，警方正調查加州多宗輝達晶片失踪案是否相關。",
+          "time_hkt": "2026-12-17T12:32:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212354-2arrestedin200milNvidiachipheist"
+            },
+            {
+              "name": "半島電視台",
+              "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "貝森特稱AI驅動網絡攻擊主要源自中國模型　呼籲警惕外國AI基建的數碼安全威脅",
+          "summary": "美國財長貝森特在邁阿密的商業論壇上稱，全球AI驅動的網絡攻擊主要來自中國AI模型，同時表態支持美國企業向中國出售低端AI晶片。",
+          "time_hkt": "2026-12-17T12:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60422833/%E8%B2%9D%E6%A3%AE%E7%89%B9-ai%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E4%B8%BB%E8%A6%81%E6%BA%90%E6%96%BC%E4%B8%AD%E5%9C%8B%E6%A8%A1%E5%9E%8B-%E8%AD%A6%E6%83%95%E6%95%B8%E7%A2%BC%E5%AE%89%E5%85%A8%E5%A8%81%E8%84%85"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "馬斯克獲豁免SpaceX股份禁售期　以向全美兒童每人贈送1股",
+          "summary": "SpaceX表示高盛同意豁免馬斯克的股份禁售協議，讓他可為每名已申領「特朗普帳戶」的合資格美國兒童提供1股，首批捐贈股份價值約212億美元。",
+          "time_hkt": "2026-12-17T14:40:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3649050/%E9%A6%AC%E6%96%AF%E5%85%8B%E7%8D%B2%E8%B1%81%E5%85%8DSpaceX%E7%A6%81%E5%94%AE%E6%9C%9F-%E5%90%91%E5%85%A8%E7%BE%8E%E5%85%92%E7%AB%A5%E6%AF%8F%E4%BA%BA%E9%80%811%E8%82%A1"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
