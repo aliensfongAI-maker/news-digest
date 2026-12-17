@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-17",
+  "hour": "20",
+  "updatedAt": "2026-12-17T20:02:33+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "李家超晤東帝汶總理夏納納　冀加強雙邊合作促進貿易投資",
+          "summary": "行政長官李家超在禮賓府與訪港的東帝汶總理夏納納會面，祝賀東帝汶去年正式加入東盟，並期待兩地進一步加強合作，促進雙邊貿易投資。",
+          "time_hkt": "2026-12-17T16:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700417.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4594731/%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%99%A4%E6%9D%B1%E5%B8%9D%E6%B1%B6%E7%B8%BD%E7%90%86+%E5%86%80%E4%BF%83%E9%80%B2%E9%9B%99%E9%82%8A%E8%B2%BF%E6%98%93%E6%8A%95%E8%B3%87"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242862/%E7%89%B9%E9%A6%96%E5%8B%95%E6%85%8B%EF%BD%9C%E6%99%A4%E6%9D%B1%E5%B8%9D%E6%B1%B6%E7%B8%BD%E7%90%86%E5%A4%8F%E7%B4%8D%E7%B4%8D%E3%80%80%E6%9D%8E%E5%AE%B6%E8%B6%85%E9%BC%93%E5%8B%B5%E6%9B%B4%E5%A4%9A%E6%9D%B1%E5%B8%9D%E6%B1%B6%E5%AD%B8%E7%94%9F%E4%BE%86%E6%B8%AF%E5%8D%87%E5%AD%B8?mtc=j0001"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881905-20261217.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "通訊局就檢視電視業務守則展開公眾諮詢　建議放寬廣告限制",
+          "summary": "通訊事務管理局就檢視電視節目及廣告標準的業務守則諮詢公眾，建議放寬廣告規管，容許引入節目「廣告彩蛋」及屏幕邊緣廣告，諮詢期至2027年1月16日。",
+          "time_hkt": "2026-12-17T16:00:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700190.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242785/%E9%9B%BB%E8%A6%96%E5%8F%B0%EF%BD%9C%E9%80%9A%E8%A8%8A%E5%B1%80%E5%80%A1%E5%BC%95%E5%85%A5%E3%80%8C%E5%BB%A3%E5%91%8A%E5%BD%A9%E8%9B%8B%E3%80%8D%E5%8F%8A%E5%B1%8F%E5%B9%95%E9%82%8A%E7%B7%A3%E5%BB%A3%E5%91%8A%E3%80%80%E6%93%AC%E8%A6%8F%E7%AE%A1AI%E7%94%9F%E6%88%90%E5%85%A7%E5%AE%B9%E3%80%80%E6%96%B0%E8%81%9E%E3%80%81%E7%B4%80%E9%8C%84%E7%89%87%E7%A6%81%E5%B0%87%E5%90%88%E6%88%90%E5%85%A7%E5%AE%B9%E7%95%B6%E7%9C%9F%E5%AF%A6%E4%BA%8B%E4%BB%B6?mtc=10009"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=673639"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "本港9月至11月失業率維持3.8%　就業不足率微跌至1.9%",
+          "summary": "政府統計處公布，今年9月至11月經季節性調整的失業率維持3.8%，與上一期相同，就業不足率則由2%微跌至1.9%，失業人數減至約14.59萬人。",
+          "time_hkt": "2026-12-17T16:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700390.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881901-20261217.htm"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217163014100-1217_00822_001.html"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4242854/%E5%A4%B1%E6%A5%AD%E7%8E%87%EF%BD%9C%E6%95%B4%E9%AB%94%E5%A4%B1%E6%A5%AD%E7%8E%87%E7%B6%AD%E6%8C%813.8-%E3%80%8020%E8%87%B329%E6%AD%B2%E9%9D%92%E5%B9%B4%E5%A4%B1%E6%A5%AD%E7%8E%87%E9%81%948.5-%E3%80%80%E6%8C%89%E5%B9%B4%E5%A2%9E%E5%8A%A00.9%E5%80%8B%E7%99%BE%E5%88%86%E9%BB%9E?mtc=10012"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212411-%E6%9C%AC%E6%B8%AF%E6%9C%80%E6%96%B0%E5%A4%B1%E6%A5%AD%E7%8E%87%E7%B6%AD%E6%8C%81%E6%96%BC38"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "瑪麗醫院新大樓下月11日起陸續遷入　下月20日啟用新急症室",
+          "summary": "瑪麗醫院新臨床大樓將於明年1月11日起陸續把服務遷入，並計劃於1月20日啟用新急症室。",
+          "time_hkt": "2026-12-17T17:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881910-20261217.htm"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=673657"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "霍震霆卸任港協暨奧委會會長　霍啟剛接棒",
+          "summary": "擔任港協暨奧委會會長逾28年的霍震霆卸任，由長子霍啟剛接任會長，杜凱琹出任運動員委員會主席。",
+          "time_hkt": "2026-12-17T18:08:26+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://m.hkej.com/landing/mobarticle2/id/4594918/%E6%B8%AF%E5%8D%94%E6%9A%A8%E5%A5%A7%E5%A7%94%E6%9C%83%E4%B8%A8%E9%9C%8D%E9%9C%87%E9%9C%86%E5%8D%B8%E4%BB%BB%E6%9C%83%E9%95%B7%20%E9%9C%8D%E5%95%9F%E5%89%9B%E6%8E%A5%E6%A3%92"
+            },
+            {
+              "name": "東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/sport/20261217/bkn-20261217192125907-1217_00882_001.html"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "香港與哈薩克簽署互免簽證協定修訂議定書　逗留期限延長至30日",
+          "summary": "香港與哈薩克斯坦簽署互免簽證協定的修訂議定書，將雙方互免簽證的逗留期限由最長14日延長至最長30日，待哈薩克完成內部程序後生效。",
+          "time_hkt": "2026-12-17T18:38:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700419.htm"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "菲律賓參議院裁定副總統莎拉彈劾罪名成立　將被免職並喪失2028年參選總統資格",
+          "summary": "菲律賓參議院以20名參議員中15票裁定副總統莎拉·杜特爾特積累來歷不明財富罪名成立，她將被免職並永久禁止擔任公職，2028年總統夢告終。",
+          "time_hkt": "2026-12-17T17:04:16+08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3649110/%E8%8F%B2%E5%8F%83%E8%AD%B0%E9%99%A2%E9%80%9A%E9%81%8E%E5%BD%88%E5%8A%BE%E5%89%AF%E7%B8%BD%E7%B5%B1%E8%8E%8E%E6%8B%89"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "澤連斯基斥特朗普稱烏克蘭不想結束戰爭是無稽之談　稱願作出公平妥協",
+          "summary": "烏克蘭總統澤連斯基在布魯塞爾與歐盟領導人會面期間，批評特朗普指烏克蘭不想結束戰爭的說法是無稽之談，並表示願意作出公平妥協。",
+          "time_hkt": "2026-12-17T18:58:14+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "以色列在敘利亞襲擊聯合國設施　4名尼泊爾維和人員死亡　尼泊爾要求調查",
+          "summary": "以色列部隊周三在敘利亞襲擊一處聯合國設施，造成4名尼泊爾籍聯合國維和人員死亡，以方稱是誤擊，尼泊爾要求展開調查。",
+          "time_hkt": "2026-12-17T16:35:06+08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "英國平價連鎖店Poundland售予物業投資者　料保住逾1萬個職位",
+          "summary": "英國平價連鎖店Poundland以最後一刻的救援交易，售予 Blackburn 物業投資者 Salim Patel，交易涵蓋英國及愛爾蘭約600間分店，料可保住超過1萬個職位。",
+          "time_hkt": "2026-12-17T18:51:49+08:00",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "帝國煙草拒絕Altria與日本煙草288億英鎊收購要約",
+          "summary": "帝國煙草拒絕美國Altria與日本煙草提出的288億英鎊現金收購要約，稱該出價嚴重低估公司價值。",
+          "time_hkt": "2026-12-17T17:21:13+08:00",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指收市跌84點報21872點　三連跌創逾一年收市新低　成交降至1504億元",
+          "summary": "恒生指數全日跌84點或0.38%，收報21872點，連跌三日累跌459點，創逾一年收市新低，主板成交降至約1504億元，為兩個月低位，AI大模型股智譜及MiniMax逆市上升。",
+          "time_hkt": "2026-12-17T16:10:00+08:00",
+          "sources": [
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17416109-%E5%85%A8%E6%97%A5%E6%94%B6%E5%B8%82%EF%B8%B1%E5%8D%88%E5%BE%8C%E6%A9%AB%E8%A1%8C-%E6%81%92%E6%8C%87%E6%94%B6%E8%B7%8C84%E9%BB%9E%E5%A0%B121872%E9%BB%9E-%E6%99%BA%E8%AD%9C%E8%88%87minimax%E7%BA%8C"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881899-20261217.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "積金局擬推「減費6招」　冀5年內削減收費約44%",
+          "summary": "積金局計劃推出多項強積金減費措施，料2030至31年度平均收費降至0.8%，Now新聞指5年內收費可減約44%。",
+          "time_hkt": "2026-12-17T17:17:00+08:00",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/money/article/3378497/hong-kong-pension-regulator-plans-wide-ranging-mpf-fee-cuts-after-us13b-loss"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/finance/player?newsId=673680&home=1"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "香港貴金屬市場協會成立　許正宇相信可成政府與業界橋樑",
+          "summary": "香港貴金屬市場協會正式成立，財庫局局長許正宇表示協會將在政府與業界之間發揮橋樑作用，推動香港發展國際黃金交易中心。",
+          "time_hkt": "2026-12-17T16:25:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700287.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "歐盟向TikTok罰款19億歐元　指其「令人沉迷」設計危害用戶尤其年輕人",
+          "summary": "歐盟以TikTok的設計容易令人沉迷、忽視對用戶尤其年輕人的傷害為由，向其罰款19億歐元，並要求停止相關功能。",
+          "time_hkt": "2026-12-17T19:34:48+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美國商務部長盧特尼克將就AI晶片出口管制接受參議院質詢",
+          "summary": "美國商務部長盧特尼克將出席參議院聽證會，回應有關其曾拖延打擊晶片走私、以及AI晶片出口管制的疑問。",
+          "time_hkt": "2026-12-17T18:04:18+08:00",
+          "sources": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
