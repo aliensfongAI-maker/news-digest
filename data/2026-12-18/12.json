@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-18",
+  "hour": "12",
+  "updatedAt": "2026-12-18T11:56:20+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "鄧炳強：修訂消防條例涵蓋六大範疇　強化消防裝置規管及責任人制",
+          "summary": "立法會審議消防修訂條例草案及定額罰款消防條例草案，保安局局長鄧炳強表示今次是回歸以來最全面的相關條例修訂，涵蓋強化消防裝置規管、引入消防裝置責任人制度、提升罰則和刑責等六大範疇。",
+          "time_hkt": "2026-12-18T10:07:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882001-20261218.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/18/AP6b24a0a5e4b028ec01988b6e.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4595661/"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800277.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "食環署人員擅離職守　袁旭健：不排除進行紀律程序　最嚴重包括革職",
+          "summary": "13名食環署人員涉嫌騙取部門批准參與工會事務而擅離職守，署長袁旭健表示署方配合警方刑事調查，不排除下令進行紀律程序，嚴重失當個案最嚴重可被革職。",
+          "time_hkt": "2026-12-18T11:21:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882010-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4595658/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423218/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B-%E8%A2%81%E6%97%AD%E5%81%A5%E7%A8%B1%E7%A0%94%E7%B4%80%E5%BE%8B%E8%99%95%E5%88%86%E7%AE%A1%E5%B7%A5-%E5%B0%87%E6%AA%A2%E8%A6%96%E7%97%85%E5%81%87%E5%8F%8A-%E8%BC%95%E5%B7%A5-%E5%88%B6%E5%BA%A6"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4243285/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218110219754-1218_00822_001.html"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美國國務院：中方引述特朗普涉台言論不準確　美對台政策未變",
+          "summary": "美國國務院表示，中國外交部引述總統特朗普與國家主席習近平會晤時有關台灣領導人的言論並不準確，並重申美國對台政策沒有改變。",
+          "time_hkt": "2026-12-18T10:37:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4595634/"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261218/s00004/1797563110735/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E5%8B%99%E9%99%A2-%E4%B8%AD%E6%96%B9%E5%BC%95%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%89%E9%97%9C%E5%8F%B0%E7%81%A3%E9%A0%98%E5%B0%8E%E4%BA%BA%E8%AA%AA%E6%B3%95%E4%B8%8D%E6%BA%96%E7%A2%BA-%E7%BE%8E%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E6%9C%AA%E8%AE%8A"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "涉梁傑財案15歲少女獲有條件保釋　外出須母親陪同　庭外集會者促檢控",
+          "summary": "華裔移民廚師梁傑財在紐約地鐵遇襲身亡案中，涉案15歲少女在家事法庭出庭後獲准保釋，須留在康涅狄格州住所並在母親陪同下才可外出，案件押後至下月11日再訊，庭外有亞裔美國人集會要求檢控施襲者。",
+          "time_hkt": "2026-12-18T10:04:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882000-20261218.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/18/AP6b2495d1e4b028ec0198881f.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "和平委員會與埃及簽約　將在埃及訓練新的加沙警察部隊",
+          "summary": "和平委員會與埃及簽署協議，在埃及訓練新的加沙民事警察部隊，預計近400名巴勒斯坦人參與，該部隊將在權力由哈馬斯移交的計劃下協助管治加沙。",
+          "time_hkt": "2026-12-18T08:07:00+08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "日本央行加息0.25厘至1.5厘　符預期　創31年新高",
+          "summary": "日本央行以7比2票通過將基準利率上調0.25厘至1.5厘，符合市場預期，創31年以來新高，央行預計日本經濟將維持溫和增長。",
+          "time_hkt": "2026-12-18T11:14:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882008-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4595659/"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4243246/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/macroeconomics/3649358/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日本11月核心CPI按年升2.6%　創1年新高",
+          "summary": "日本11月核心消費物價指數按年升2.6%，創1年新高，整體CPI按年升2.5%，均符合市場預期，分析認為數據鞏固日本央行進一步加息的理由。",
+          "time_hkt": "2026-12-18T08:43:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881990-20261218.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "寧德時代起訴美國防部　不服被列中國軍企名單",
+          "summary": "中國電池製造商寧德時代向華盛頓聯邦地區法院起訴美國國防部，挑戰被認定為中國軍方企業的做法，指公司研發民用電池，並非由中國政府或軍方擁有或控制。",
+          "time_hkt": "2026-12-18T10:03:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/china/article/4595627/"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指高開170點　重上22000點　晶片股反彈",
+          "summary": "港股跟隨隔夜美股及亞洲區內股市高開，恒指競價時段報22043點，升170點或0.78%，重上22000點，科技指數升0.92%。",
+          "time_hkt": "2026-12-18T09:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881993-20261218.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4243179/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "沙田石門住宅地暫收最少7份標書　長實、信和、華懋等角逐",
+          "summary": "沙田石門大涌橋路住宅地中午截標，現場暫收7份標書，入標財團包括華懋、長實、中國海外、嘉華及信置，市場估值介乎24.1億元至42.8億元。",
+          "time_hkt": "2026-12-18T11:42:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882013-20261218.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-property/3649386/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "結算公司因網絡安全考慮曾短暫停止公眾網站服務　現已復常",
+          "summary": "金管局表示，香港銀行同業結算有限公司基於網絡安全考慮，曾短暫停止其公眾網站服務作為預防性措施，網站已恢復正常運作，銀行同業支付系統等其他服務不受影響。",
+          "time_hkt": "2026-12-18T11:44:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261218/bkn-20261218114406502-1218_00842_001.html"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
