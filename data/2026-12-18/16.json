@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-18",
+  "hour": "16",
+  "updatedAt": "2026-12-18T16:16:36+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "基層醫療署12月30日起推「長者健齡服務」　為長者提供認知、視聽、泌尿等7大範疇篩查　首年設12萬名額",
+          "summary": "基層醫療署宣布本月30日起在地區康健中心推出「長者健齡服務」，為65至69歲長者及衞生署長者健康中心會員提供跨專業身心健康篩查及評估，涵蓋認知、行動、視覺、營養、聽覺、泌尿及心理7大範疇，首年提供12萬個名額。",
+          "time_hkt": "2026-12-18T12:21:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882017-20261218.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218123017605-1218_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/社會新聞/60423302/基層醫療署12-30起推長者健齡服務-提供身心健康篩查及評估"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/港聞/article/20261218/s00001/1797569034589/"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4243337/"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4595708/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17421928"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800336.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3649464/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "跨部門搗破三合會操控「鬼油」走私供應鏈　檢逾2萬公升非法燃油　拘10至11人",
+          "summary": "警方聯同海關及消防處於12月9日至17日展開代號「勇盟」的跨部門行動，瓦解一個由三合會操控的跨境非法燃油走私及分銷團伙，檢獲超過2萬公升懷疑非法燃油（市值約73.7萬元），拘捕10至11名男子。",
+          "time_hkt": "2026-12-18T13:00:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218130001830-1218_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3649443/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60423336/跨部門破偷運鬼油-檢改裝中港車及2萬公升油-拘11男"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/本地/1069947/跨部門搗黑幫-鬼油-供應鏈-檢73.7萬元油拘10男"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4243431/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17423227"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "銀行公會發現網站異常情況　已暫停服務並採取額外保安措施",
+          "summary": "香港銀行公會表示發現網站出現異常情況，已即時暫停網站服務並採取額外保安措施，公眾可轉往財資市場公會網站查閱港元拆息；同日銀行同業結算公司網站亦曾因網絡安全考慮短暫暫停。",
+          "time_hkt": "2026-12-18T12:46:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4595699/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882023-20261218.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17422077"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4243346/"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/財經/1069946/銀公及結算公司同日停止網站服務-方保僑稱或是聖誕前第二波網絡攻擊"
+            },
+            {
+              "name": "AAstocks",
+              "url": "https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1560362/2"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "大角咀旅遊巴違規左轉撞斃男途人　司機承認4罪判囚36個月及停牌5年",
+          "summary": "大角咀海泓道前年發生旅遊巴違規左轉撞倒並輾斃過路男途人的致命車禍，司機在區域法院承認危駕致死等4罪，法官斥其駕駛態度粗疏，判囚36個月及停牌5年。",
+          "time_hkt": "2026-12-18T13:33:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3649431/"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/港聞/article/20261218/s00001/1797574394261/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218151740119-1218_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/社會新聞/60423414/旅遊巴違規左轉撞斃男途人-官斥司機駕駛態度粗疏-判囚36個月"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "何俊仁因非法集結罪成被裁定違操守　遭吊銷律師執業資格12個月",
+          "summary": "政府憲報公布，律師紀律審裁組因前支聯會主席何俊仁的非法集結罪成而裁定他違反專業操守，吊銷其律師執業資格12個月。",
+          "time_hkt": "2026-12-18T14:52:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/政情/60423386/何俊仁被律師紀律審裁組吊銷律師執業資格12個月"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17423334"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "私隱條例修訂建議獲兩個諮詢委員會一致支持",
+          "summary": "私隱專員公署就修訂私隱條例的擬議方向諮詢個人資料諮詢委員會及科技發展常務委員會，包括設立強制性資料外洩通報機制及引入行政罰款，獲兩個委員會一致支持。",
+          "time_hkt": "2026-12-18T15:18:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882043-20261218.htm"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "愉景灣食水管爆裂　北一帶暫停食水供應　水務署派水車供水",
+          "summary": "愉景灣道一個地盤的食水管昨日傍晚爆裂，導致愉景灣北一帶暫停食水供應，水務署正進行維修並安排水車及水缸供水。",
+          "time_hkt": "2026-12-18T13:30:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218133024011-1218_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60423371/愉景灣有食水管爆裂-多戶受影響-水務署派水車供水"
+            }
+          ],
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "日本內閣正式通過新版「安保三文件」　提出推動「防衛力變革」　將研究引進核動力潛艇",
+          "summary": "日本政府召開內閣會議，正式通過新版「安保三文件」，提出推動「防衛力變革」、增強持續作戰能力，2027至2031財年防衛預算總額約66.3萬億日圓，並將研究是否引進核動力潛艇；中國外交部重申不擁核是日方不可推卸的國際法義務。",
+          "time_hkt": "2026-12-18T15:10:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261218/bkn-20261218151054191-1218_00992_001.html"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/18/AP6b24e401e4b028ec01989412.html"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/國際/article/20261218/s00005/1797579926740/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3649332/"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/18/AP6b24e4e3e4b076e7d5733f5a.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4595760/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "克里米亞大橋受襲　交通暫停",
+          "summary": "克里米亞佔領當局指克里米亞地區周五凌晨遭大規模攻擊，連接俄羅斯與克里米亞的克里米亞大橋受襲，大橋交通已暫停。",
+          "time_hkt": "2026-12-18T15:02:00+08:00",
+          "sources": [
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261218/bkn-20261218150248499-1218_00992_001.html"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "內地股市收市個別發展　滬指升3點報3619點止三連跌　創業板指數跌逾1%",
+          "summary": "內地股市高開低走，上證指數收報3619點，升3點或0.1%，終止三連跌；深證成指跌90點或0.84%報10722點，創業板指數跌28點或1.19%報2338點。",
+          "time_hkt": "2026-12-18T15:18:00+08:00",
+          "sources": [
+            {
+              "name": "明報財經",
+              "url": "https://finance.mingpao.com/fin/instantf/20261218/1797578305287/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17423202"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/china/article/4595754/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882048-20261218.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日股高收1.2%　日經指數升716點報60482點　重上6萬點關口",
+          "summary": "日經平均指數收報60482點，升716點或1.2%，重上6萬點關口並連升兩日，全周累計升約5.1%。",
+          "time_hkt": "2026-12-18T14:43:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882038-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4595740/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "台股收報38437點升170點　全周累計升4.4%",
+          "summary": "台灣加權指數曾升近3%，升幅其後收窄，收市報38437點，升170點或0.44%，全周累計升4.4%。",
+          "time_hkt": "2026-12-18T14:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882034-20261218.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "韓股全日跌3點　收報5150點",
+          "summary": "韓國首爾綜合指數尾市轉跌，收報5150點，跌3點或約0.1%，本周累計升1.7%。",
+          "time_hkt": "2026-12-18T14:45:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882040-20261218.htm"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指半日升181點　報22054點重上22000點　金融股及生科股支持大市",
+          "summary": "恒生指數半日收報22054點，升181點或0.83%，重上22000點關口，主板半日成交約848.5億元；金融股及醫藥股支持大市，恒生科技指數半日報3554點，變動不大。",
+          "time_hkt": "2026-12-18T12:01:00+08:00",
+          "sources": [
+            {
+              "name": "明報財經",
+              "url": "https://finance.mingpao.com/fin/instantf/20261218/1797566496843/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882016-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4595688/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17422039"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "恒指午後維持升勢　下午初段升逾150點　於兩萬二關口爭持",
+          "summary": "港股午後維持升勢，恒指下午初段報22026點，升153點；截至下午1時24分報22003點，升131點，在兩萬二關口爭持。",
+          "time_hkt": "2026-12-18T13:21:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882029-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4595718/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "積金評級：強積金12月上旬人均暫蝕約1萬元　全年正回報有難度",
+          "summary": "積金評級表示，截至12月15日強積金錄得月度投資虧損3.12%，約503億元，即每名成員平均虧損約10096元，若情況持續，全年或錄得虧損。",
+          "time_hkt": "2026-12-18T12:12:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4595681/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17422853"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "本港豪宅租金第三季按年升9%　升幅全球第二",
+          "summary": "萊坊《全球豪宅租金指數》顯示，香港豪宅租金第三季按年升9%，僅次於悉尼的10.1%，過去六個月升5.8%，為指數中最高的半年升幅。",
+          "time_hkt": "2026-12-18T14:59:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261218/bkn-20261218145945925-1218_00842_001.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/property/article/4595747/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "加科思JAB-BX467新藥臨床試驗申請獲美國FDA批准",
+          "summary": "加科思宣布，其HER2-STING抗體偶聯藥物JAB-BX467的新藥臨床試驗申請獲美國FDA批准，計劃在美國開展I/IIa期晚期實體瘤臨床試驗。",
+          "time_hkt": "2026-12-18T12:20:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261218/bkn-20261218122042516-1218_00842_001.html"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "路透：華為計劃2027年AI晶片出貨量倍增至逾200萬顆　惟受制高頻寬記憶體短缺",
+          "summary": "路透引述知情人士報道，華為計劃在2027年將AI晶片出貨量翻一番至200萬顆以上，以爭奪輝達在中國市場的份額，但因高頻寬記憶體（HBM）短缺及先進製程產能有限，目標未必能實現。",
+          "time_hkt": "2026-12-18T14:04:00+08:00",
+          "sources": [
+            {
+              "name": "明報財經",
+              "url": "https://finance.mingpao.com/fin/instantf/20261218/1797573844877/"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/china/article/4595727/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "蘋果調整Apple帳戶轉區規則　涉及中國內地轉區須綁定+86號碼並設90日等待期",
+          "summary": "據報道，蘋果調整Apple帳戶轉區規則，用戶將帳戶地區更改為中國內地須以+86手機號碼驗證，並須等待90日方可再次轉區。",
+          "time_hkt": "2026-12-18T15:43:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/財經快訊/60423402/iphone內地用戶受限-蘋果轉區新規-需等足90日-海外app難快閃"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
