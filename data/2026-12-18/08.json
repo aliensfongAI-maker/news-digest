@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-18",
+  "hour": "08",
+  "updatedAt": "2026-12-18T08:05:00+08:00",
+  "sections": [
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股收市顯著上升　道指升1057點報48973點　納指升逾4%　Nvidia飆約12%",
+          "summary": "美股周四在科技股帶動下連升兩日，道指收報48973點升1057點或2.21%，標普500指數升3.19%報7196點，納指升4.14%報24420點，Nvidia急升近12%，英偉達及AMD均升約12%。",
+          "time_hkt": "2026-12-18T05:56:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881970-20261218.htm"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212492-%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E5%A0%B148973%E9%BB%9E%E5%8D%871057%E9%BB%9E"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4595550/"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4240723/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "油價延續升勢　高收約4%　布蘭特期油報89.66美元",
+          "summary": "國際油價延續升勢，收市升約4%，中東地區再度有油輪遇襲，引發市場對供應中斷的憂慮，布蘭特期油2月合約收報每桶89.66美元，紐約期油收報每桶81.51美元。",
+          "time_hkt": "2026-12-18T06:28:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881971-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4595550/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "現貨金升逾1%　重上3700美元　紐約期金升2.63%",
+          "summary": "金價反彈，現貨金較早時報每盎司3700.4美元升1.15%，紐約期金2月合約收報每盎司3734.6美元升2.63%，市場指美元由21個月高位回落支持金價。",
+          "time_hkt": "2026-12-18T06:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881972-20261218.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "英法德股市升近0.8%至逾1%收市　歐洲三大指數反彈",
+          "summary": "歐洲三大指數反彈，英國富時100指數收報10596點升0.95%，德國DAX指數收報25175點升1.42%，法國CAC指數收報8074點升0.77%，科技及大宗商品相關股份上升。",
+          "time_hkt": "2026-12-18T06:12:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881967-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4595507/"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股ADR個別發展　滙控ADR升逾1%　夜期升101點收報22041點",
+          "summary": "港股美國預託證券個別發展，滙控ADR較本港昨日收市價升逾1%，港交所及友邦ADR分別升逾0.4%及0.6%，恒指夜期升101點收報22041點。",
+          "time_hkt": "2026-12-18T06:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881976-20261218.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4242533/"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "美光季度盈利與營收勝預期　收入增逾3.6倍　新增360億美元回購",
+          "summary": "美光科技公布季度盈利與經營收入均優於市場預期，經調整後經營收入按年增長3.66倍至636.1億美元，並新增360億美元股票回購授權，惟業績指引未完全打動投資者，市後股價一度滑落逾4%。",
+          "time_hkt": "2026-12-18T05:20:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4595549/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "Newsweek入稟集體訴訟　指控OpenAI未經授權抓取新聞內容訓練模型",
+          "summary": "美國《Newsweek》在曼哈頓聯邦法院向OpenAI提出集體訴訟，指控對方未經許可、未有付費，抓取其網站內容訓練大型語言模型，並稱事件影響整個新聞出版業。",
+          "time_hkt": "2026-12-18T05:46:00+08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
