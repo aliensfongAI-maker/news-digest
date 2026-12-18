@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-19",
+  "hour": "04",
+  "updatedAt": "2026-12-19T03:54:22+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "兒童醫院疑調亂配方奶餵長期病童　院方承認職員未按程序核對病人資料",
+          "summary": "東方日報報道，一名3歲半女童在香港兒童醫院兒童深切治療部留醫期間，疑被錯誤餵食另一名病童的配方奶，院方承認職員派發及注輸配方奶時未有按照既定程序核對容器標籤上的病人資料，女童現時情況穩定。",
+          "time_hkt": "2026-12-19T03:30:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219033042925-1219_00822_001.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "俄羅斯指日本正推進新一輪軍事化　稱會全面評估「安保三文件」",
+          "summary": "俄羅斯外交部發言人扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化，將仔細研究日本內閣批准的新版「安保三文件」並全面評估，在構建國防與安全體系時將其納入考量。",
+          "time_hkt": "2026-12-19T01:28:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882100-20261219.htm"
+            },
+            {
+              "name": "聯合新聞網",
+              "url": "https://udn.com/news/story/6809/9949544"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "俄羅斯批評歐盟對俄實施非法單邊限制不可接受　稱會作出同等回應",
+          "summary": "歐盟通過新一輪對俄制裁並將經濟制裁延長至2029年後，俄羅斯外交部發言人扎哈羅娃表示，歐盟對俄實施的非法單邊限制不可接受，俄方將對任何新的不友好行為作出同等和及時的回應。",
+          "time_hkt": "2026-12-19T01:55:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882101-20261219.htm"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://metroradio.com.hk/news/details.aspx?NewsId=20261219021711"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美國將Megaspeed印尼業務等47個實體列入貿易黑名單",
+          "summary": "美國商務部工業與安全局基於國家安全考慮，將47家企業列入「實體清單」，當中包括Megaspeed的印尼業務，部分企業位於中國。",
+          "time_hkt": "2026-12-19T02:04:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4596628/"
+            },
+            {
+              "name": "Now財經",
+              "url": "https://finance.now.com/news/post.php?id=997896&type=world"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://metroradio.com.hk/news/details.aspx?NewsId=20261219031450"
+            },
+            {
+              "name": "鉅亨網",
+              "url": "https://news.cnyes.com/news/id/6698898"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "歐股收市升1.13%　泛歐Stoxx 600報643點　晶片股先跌後升",
+          "summary": "歐洲股市受美股升勢激勵，泛歐指數Stoxx 600收市反彈1.13%報643點，英飛凌與愛思強等晶片股升逾4%，英國富時100指數升0.84%，德國DAX指數升1.15%。",
+          "time_hkt": "2026-12-19T02:30:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4596629/"
+            },
+            {
+              "name": "Now財經",
+              "url": "https://finance.now.com/news/post.php?id=997897"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "輝達董事會致函國會　稱憂失去黃仁勳後公司前景堪憂　不得不讓他復職",
+          "summary": "據《紐約時報》報道，輝達本周致函民主黨參議員布克，表示恢復黃仁勳行政總裁職務，是因為公司沒有合適繼任人選，並披露董事會在黃仁勳辭職翌日已開始與特朗普政府官員接觸。",
+          "time_hkt": "2026-12-19T01:30:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4596627/"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://metroradio.com.hk/News/details.aspx?NewsId=20261219014011"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
