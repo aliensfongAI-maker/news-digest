@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-19",
+  "hour": "00",
+  "updatedAt": "2026-12-18T23:49:18+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "醫衞局研究基金秘書處系統本月2日疑遭入侵　約5000個帳戶受影響　約1000項評審員紀錄載有銀行帳戶號碼",
+          "summary": "醫務衞生局公布，轄下研究基金秘書處的研究項目管理電腦系統12月2日懷疑遭未經授權取用，受影響帳戶約5000個，另約2600名非本地評審員的收款資料被查閱，其中約1000項紀錄載有銀行帳戶號碼，當局已通知受影響人士並報警跟進。",
+          "time_hkt": "2026-12-18T20:40:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800763.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882086-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596500/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218205306079-1218_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3649606/"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4243670/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "甄沾記椰子雪糕樣本大腸菌群超標　食安中心指令停售及回收受影響批次",
+          "summary": "食物安全中心從銅鑼灣一個展覽攤檔抽取的甄沾記椰子雪糕樣本，大腸菌群含量為每克240個，超出每克100個的法例上限，已指令生產商停售、下架並回收受影響批次。",
+          "time_hkt": "2026-12-18T20:13:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800666.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882082-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596517/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3649590/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "日本北海道東部近海發生7.2級地震　氣象廳指沒有海嘯風險",
+          "summary": "日本北海道東部近海當地時間晚上約9時55分發生7.2級地震，震源深度40公里，最大震度5強，日本氣象廳表示地震沒有引發海嘯風險。",
+          "time_hkt": "2026-12-18T21:12:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882087-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596518/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60423563/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "外交部強烈不滿和堅決反對日本新版「安保三文件」　已向日方提出嚴正交涉",
+          "summary": "日本內閣通過新版「安保三文件」後，外交部批評日方以安保為幌子擴軍備武並炒作所謂中國威脅，表示強烈不滿和堅決反對，已向日方提出嚴正交涉。",
+          "time_hkt": "2026-12-18T22:47:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882092-20261218.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/18/AP6b2545a5e4b028ec01989f05.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596620/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17426436-"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "載有49名非法移民的橡皮艇在意大利蘭佩杜薩島附近觸礁　至少14死",
+          "summary": "一艘載有49名非法移民的橡皮艇在意大利蘭佩杜薩島附近海域撞上礁石，造成至少14人死亡，死者大部分是婦女及兒童，32人獲救，仍有三人下落不明。",
+          "time_hkt": "2026-12-18T20:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882085-20261218.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17424722-"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "新疆烏魯木齊確診三宗中東呼吸綜合症個案　其中一名79歲女患者死亡",
+          "summary": "烏魯木齊市疾控中心表示，當地自上月30日起先後發現三名原因不明肺炎患者，其後確診為中東呼吸綜合症，其中一名79歲女患者死亡，當局稱至今未發現新增病例。",
+          "time_hkt": "2026-12-18T20:24:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882084-20261218.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3649623/"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股早段上升　道指晚上11時15分升379點報49353點　美光績後曾挫逾8%",
+          "summary": "美股周五早段向上，截至本港時間晚上11時15分，道指升379點或0.78%報49353點，標普500指數升0.42%，納指升0.25%，美光業績後股價早段曾挫逾8%。",
+          "time_hkt": "2026-12-18T23:18:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4596618/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882091-20261218.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261218/bkn-20261218223627792-1218_00842_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3649631/"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "獨立投票顧問ISS籲新世界股東投票贊成約249億元供股計劃",
+          "summary": "獨立投票顧問ISS建議新世界發展股東投票贊成約249億元供股集資計劃及相關清洗豁免安排，認為供股能為集團提供中期財務支持，並為未來兩至三年爭取喘息空間。",
+          "time_hkt": "2026-12-18T20:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882090-20261218.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4596482/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261218/bkn-20261218211604824-1218_00842_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3649619/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17426426-"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "恒指夜期偏軟　晚上10時32分報21980點　跌67點　低水27點",
+          "summary": "夜市期貨偏軟，截至晚上約10時32分，12月恒指夜期報21980點，跌67點或0.3%，低水27點，暫錄得成交5096張。",
+          "time_hkt": "2026-12-18T22:36:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4596593/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
