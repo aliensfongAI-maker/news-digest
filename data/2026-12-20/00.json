@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-20",
+  "hour": "00",
+  "updatedAt": "2026-12-19T23:57:31+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "海關落馬洲支線管制站檢獲80隻懷疑非法進口活雀鳥　40歲內地男被捕",
+          "summary": "香港海關今日在落馬洲支線管制站入境大堂截查一名40歲抵港內地男旅客，在其個人行李內檢獲80隻裝載於鳥籠的懷疑非法進口活雀鳥，估計市值約1.6萬元，該名男子隨即被捕，案件已轉交漁護署跟進。",
+          "time_hkt": "2026-12-19T20:23:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900624.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882167-20261219.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219202338591-1219_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3649878/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17430895"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "友邦嘉年華預計如期周二開幕　部分機動遊戲組件遲抵港　22至24日門票自動延長至明年2月21日前使用",
+          "summary": "友邦嘉年華主辦單位表示，受全球船期延誤影響，部分機動遊戲設施組件較原定時間遲抵港，按目前進度預計嘉年華如期於下周二開幕，原定本月22日至24日使用的入場門票將自動延長適用日期，持票人可於活動期內至明年2月21日或之前任選一天使用。",
+          "time_hkt": "2026-12-19T20:22:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882160-20261219.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261219/s00001/1797687355861/"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=673894"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3649907/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17430892"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "大嶼山私家車切線相撞　44歲外籍女司機酒測超標近5倍　涉酒駕及不小心駕駛被捕",
+          "summary": "一輛私家車昨日在大嶼山南一條無名路懷疑切線時撞向另一輛私家車，一名44歲外籍女司機未能通過酒精呼氣測試，體內酒精比例超過法定限度近5倍，涉嫌酒後駕駛及不小心駕駛被捕並正被扣查。",
+          "time_hkt": "2026-12-19T20:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882165-20261219.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219201149482-1219_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3649876/"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/19/AP6b267dfee4b028ec0198b952.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17431533"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "吐露港公路往上水方向7車連環追尾相撞　部分行車線一度封閉　堵塞約1小時",
+          "summary": "吐露港公路往上水方向晚上6時許發生7車追尾交通意外，現場部分行車線一度封閉，運輸署顯示晚上7時53分相關行車線已解封。",
+          "time_hkt": "2026-12-19T20:31:00+08:00",
+          "sources": [
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17430922"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "羅馬尼亞總統指無人機來自克里米亞　譴責俄羅斯襲擊其水域三艘商船",
+          "summary": "羅馬尼亞總統Dan表示，根據飛行路徑，上周五在羅馬尼亞附近黑海水域襲擊三艘貨船的無人機無疑是從克里米亞發射，俄羅斯則否認針對商船，據報其中一艘受損最嚴重貨船的土耳其籍船長仍然失蹤。",
+          "time_hkt": "2026-12-19T21:42:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17431732"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "意大利蘭佩杜薩島附近移民船沉沒事故　死亡人數升至19人　包括9名兒童",
+          "summary": "意大利海岸警衛隊表示，救援人員周六再尋獲4具遺體，蘭佩杜薩島附近移民橡皮艇觸礁沉沒事故的死亡人數上升至19人，其中包括9名兒童，事故共有32人生還。",
+          "time_hkt": "2026-12-19T21:25:00+08:00",
+          "sources": [
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17431602"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
