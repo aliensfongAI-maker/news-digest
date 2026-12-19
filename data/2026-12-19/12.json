@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-19",
+  "hour": "12",
+  "updatedAt": "2026-12-19T11:58:33+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "東壩破邊洲段聖誕節起引入預約懲罰機制　爽約者6個月內不得重新預約",
+          "summary": "漁護署署長黎堅明表示，破邊洲預約旅客爽約率約五至六成，由12月25日起於周末、連接周末的公眾假期及內地黃金周推行第二階段預約制，有爽約紀錄者其後6個月內不得重新預約，當局亦會就收費建議諮詢公眾。",
+          "time_hkt": "2026-12-19T08:55:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882118-20261219.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596644/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219095623712-1219_00822_001.html"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/19/AP6b25f5aae4b028ec0198aba8.html"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212712"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "李家超明日赴北京述職至下周二　政務司司長陳國基署理行政長官",
+          "summary": "行政長官李家超將於明日（12月20日）至12月22日到北京述職，向國家領導人匯報香港各方面的最新情況，行政長官辦公室主任葉文娟隨行，離港期間由政務司司長陳國基署理行政長官職務。",
+          "time_hkt": "2026-12-19T11:00:00+08:00",
+          "sources": [
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596648/"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212722"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/19/AP6b25f97ee4b028ec0198ac28.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "李慧琼：某些政策政府無向議員「摸底」　承認修訂巴士安全帶法例時有不足",
+          "summary": "立法會主席李慧琼出席電台節目時表示，政府提交條例草案前一般會先向議員「摸底」，但公共醫療收費改革等政策推出前議員未獲諮詢，冀行政立法有更好良性互動；她亦承認年初修訂強制巴士乘客佩戴安全帶法例時有不足。",
+          "time_hkt": "2026-12-19T09:27:00+08:00",
+          "sources": [
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212713"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882132-20261219.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882122-20261219.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "港鐵今天起加強東鐵綫及港島綫班次　平安夜及除夕大部分鐵路綫通宵行駛",
+          "summary": "港鐵宣布今天起至明年1月3日加強東鐵綫及港島綫班次，並於冬至、平安夜及除夕下午逐步加密八條本地鐵路綫班次，平安夜及除夕當晚大部分鐵路綫及部分輕鐵綫通宵行駛，除夕亦延長東鐵綫來往羅湖站的過境服務。",
+          "time_hkt": "2026-12-19T10:59:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882135-20261219.htm"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212724"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596649/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "天文台上午11時45分發出寒冷天氣警告　料明日及周一早晚寒冷",
+          "summary": "天文台在上午11時45分發出寒冷天氣警告，預料明日及下周一早晚寒冷，市區最低氣溫約攝氏10至11度，新界部分地區嚴寒，高地氣溫更有機會接近冰點；勞工處提醒僱主及僱員在寒冷天氣採取預防措施。",
+          "time_hkt": "2026-12-19T11:49:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219114934367-1219_00822_001.html"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900283.htm"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "陳美寶：洪水橋低空經濟展示區屬「北都速度」最佳示範　爭取明年就物流圈地塊招標",
+          "summary": "運輸及物流局局長陳美寶發表網誌表示，洪水橋現代物流圈的低空經濟展示區只需4個月已建好，形容是「北都速度」的最佳示範，並會爭取明年就洪水橋現代物流圈選定地塊招標。",
+          "time_hkt": "2026-12-19T10:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882127-20261219.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596647/"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212719"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219104555160-1219_00822_001.html"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "headline": "機場抵港兩內地男行李藏18公斤大麻花　市值約370萬元　涉販毒被捕今提堂",
+          "summary": "警方前日凌晨在香港國際機場截查兩名抵港內地男子，在其行李箱檢獲約18公斤懷疑大麻花，市值約370萬元，兩名分別37歲及43歲男子涉販運危險藥物被捕，今日在西九龍裁判法院提堂。",
+          "time_hkt": "2026-12-19T09:23:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219092311212-1219_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60423621/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3649723/"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "headline": "eClass：昨早起分批恢復全港學校系統服務　今日仍持續進行",
+          "summary": "校園網上平台eClass本周一遭受惡意攻擊，約50間學校受影響；平台表示自昨日早上9時起已陸續分批恢復全港學校的eClass系統服務，相關工作今日仍持續進行，各校恢復時間有先後。",
+          "time_hkt": "2026-12-19T10:38:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882129-20261219.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219113034310-1219_00822_001.html"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "headline": "香港仔華貴邨單位疑抽濕機短路起火　一度傳出爆炸聲　居民疏散",
+          "summary": "今日上午10時許，香港仔華貴邨華孝樓一個低層單位發生火警，冒出濃煙並一度傳出爆炸聲，約10名居民自行疏散，消防員到場約10多分鐘將火救熄，初步懷疑單位內抽濕機短路引致起火。",
+          "time_hkt": "2026-12-19T10:54:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219105454858-1219_00822_001.html"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/19/AP6b25fb42e4b028ec0198ac68.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3649745/"
+            }
+          ],
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "法國今日再迎全國示威　當局列為高風險　駐法使館籲中國公民遠離遊行地區",
+          "summary": "法國周六再迎來新一輪全國示威，當局將活動列為高風險，再次部署約7萬名警察和憲兵維持秩序，中國駐法國使領館提醒在法中國公民提高防範意識，遠離遊行示威地區。",
+          "time_hkt": "2026-12-19T08:21:00+08:00",
+          "sources": [
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/international/player?newsId=673855"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219100422207-1219_00822_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "傳特朗普放棄與賴清德通話　因日本介入勸阻",
+          "summary": "日本傳媒引述消息報道，美國總統特朗普今年5月訪問中國大陸後有意與台灣地區領導人賴清德通話，但日方擔心墮入北京的陷阱而介入勸阻，有關通話最終沒有進行。",
+          "time_hkt": "2026-12-19T11:03:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261219/bkn-20261219110358268-1219_00992_001.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "聯合國未能選出新秘書長　據報將任命臨時負責人",
+          "summary": "半島電視台引述外交官報道，聯合國未能選出接替古特雷斯的新秘書長，已提出由凱薩琳·波拉德出任臨時負責人，古特雷斯的任期將於12月31日屆滿。",
+          "time_hkt": "2026-12-19T11:28:00+08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "美國特種部隊士兵涉以馬杜羅下台押注獲利逾40萬美元　被判電訊詐騙罪成立",
+          "summary": "BBC報道，一名美國特種部隊士兵被裁定電訊詐騙罪成立，其他控罪獲判無罪，他被指利用參與行動所得的資料，就委內瑞拉前領導人馬杜羅下台押注並獲利逾40萬美元。",
+          "time_hkt": "2026-12-19T08:12:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "秘魯安第斯山區泥石流死亡人數升至21人　仍有11人失蹤",
+          "summary": "秘魯萬卡韋利卡地區發生泥石流，大量泥石沖入當地，死亡人數升至21人，救援人員仍在搜尋11名失蹤者。",
+          "time_hkt": "2026-12-19T09:08:00+08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "尊界V800煞車踏板斷裂調查結果公布　主因設計存在問題　江淮汽車召回逾2.5萬輛",
+          "summary": "工信部、中央網信辦及市場監管總局聯合調查組公布，尊界V800制動踏板總成支架斷裂主因是結構強度設計存在問題，江淮汽車接受調查結論並啟動召回，涉及尊界S800、V800及V680共逾2.5萬輛。",
+          "time_hkt": "2026-12-19T09:05:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261219/bkn-20261219090559076-1219_00822_001.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/china/article/4596641/"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/兩岸/article/20261219/s00004/1797643277884/"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/19/AP6b25dd47e4b028ec0198a7c4.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股ADR預計恒指下周一低開33點　報21973點",
+          "summary": "根據港股美國預託證券表現，預計恒指下周一低開33點，報21973點。",
+          "time_hkt": "2026-12-19T08:30:00+08:00",
+          "sources": [
+            {
+              "name": "AASTOCKS",
+              "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1560461/popular-news/AAFN"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "證券期貨專業總會反對港交所延長交易時段　指交易成本與美股相差109倍",
+          "summary": "香港證券及期貨專業總會就港交所延長交易時段諮詢提交回應，主張維持現有交易時段，指港股交易成本與美股相差達109倍，在市場需求、成本效益及風險管理未充分論證前一動不如一靜。",
+          "time_hkt": "2026-12-19T10:38:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3649735/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Anthropic調整AI訓練機制　下次大型預訓練推遲6周",
+          "summary": "美國人工智能開發商Anthropic表示，將擴大使用Claude進行AI研究的安全防護措施，並在下一代Opus模型中禁止針對大型語言模型的預訓練研究，出於安全與對齊考慮將下一次大型預訓練推遲6周。",
+          "time_hkt": "2026-12-19T11:05:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4596646/"
+            },
+            {
+              "name": "Now財經",
+              "url": "https://finance.now.com/news/post.php?id=997911"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "小鵬進駐香港科學園設研發中心　主攻機械人及通用智能",
+          "summary": "小鵬集團宣布在香港科學園成立研發中心，並把物理AI實驗室遷入，主力研究機械人及通用智能，目標是發展成中國內地以外最大的國際研發樞紐，並已與港大、理大及科大合作。",
+          "time_hkt": "2026-12-19T09:03:00+08:00",
+          "sources": [
+            {
+              "name": "unwire",
+              "url": "https://unwire.hk/2026/12/19/xpeng-hong-kong-rd-center/life-tech/robotics/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "Anthropic指AI模型Claude提出生物學假說　斥資邀研究人員驗證",
+          "summary": "Anthropic表示，旗下團隊運用AI代理程式分析公開基因組數據，整理出涵蓋多種生物的「Claude猜想」假說目錄，其中4項已獲初步證據支持，並提供資助及Claude使用額度邀請研究人員驗證。",
+          "time_hkt": "2026-12-19T08:24:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3649702/"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
