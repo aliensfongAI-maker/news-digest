@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-19",
+  "hour": "08",
+  "updatedAt": "2026-12-19T08:00:21+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "天文台：今日氣溫顯著下降　晚上市區最低約13度　多處地區寒冷",
+          "summary": "天文台預測冷鋒今日橫過華南沿岸，本港北風增強並有幾陣雨，日間氣溫顯著下降，晚上市區最低約13度，多處地區寒冷，明日及周一高地氣溫有機會接近冰點。",
+          "time_hkt": "2026-12-19T06:53:18+08:00",
+          "sources": [
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/19/AP6b25b95fe4b028ec0198a4a7.html"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1212701"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "Luigi Mangione槍殺美國醫療保險公司行政總裁　被判監禁逾35年",
+          "summary": "美國法院判處Luigi Mangione監禁逾35年，他被裁定殺害一名醫療保險公司行政總裁，BBC、半島電視台及法國24等均有報道。",
+          "time_hkt": "2026-12-19T05:37:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "特朗普威脅撤出駐韓美軍　促南韓分攤更多軍費",
+          "summary": "美國總統特朗普表示，除非南韓為駐韓美軍分攤更多軍費並消除對美國的貿易順差，否則美國將從南韓撤軍，並稱計劃明年某個時間與北韓領導人金正恩會面。",
+          "time_hkt": "2026-12-19T06:41:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596637/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "北海道以東海域地震震級上調至7.4級　氣象廳籲未來一周防範更強地震",
+          "summary": "日本氣象廳將北海道以東海域地震震級上調至7.4級，並發布地震注意情報，呼籲北海道、東北及關東等地未來一星期防範更強地震，暫未有嚴重損毀及傷亡報告。",
+          "time_hkt": "2026-12-19T07:48:00+08:00",
+          "sources": [
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261219074843"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "南韓強烈抗議日本新版「安保三文件」涉獨島主張　促日方撤回",
+          "summary": "南韓外交部強烈抗議日本通過的新版「安保三文件」有關獨島主權的主張，敦促日方立即撤回，並強調日本防衛及安保政策應堅持和平憲法精神。",
+          "time_hkt": "2026-12-19T04:09:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596633/"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股高收　道指升600點報49574點　納指升逾1.9%　美光績後挫逾6%",
+          "summary": "美股連升3個交易日，道瓊斯指數收報49574點升600點或1.23%，標準普爾500指數收報7301點升1.46%，納斯達克指數收報24888點升1.92%，美光收市跌逾6%。",
+          "time_hkt": "2026-12-19T05:24:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4596636/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882111-20261219.htm"
+            },
+            {
+              "name": "Now財經",
+              "url": "https://finance.now.com/news/post.php?id=997903"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "油價全星期升逾5%至6%　布蘭特期油收報90.02美元",
+          "summary": "國際油價個別發展，布蘭特期油2月合約收報每桶90.02美元升0.4%，全星期升逾6%，紐約期油1月合約收報每桶81.25美元跌0.32%，全星期升逾5%。",
+          "time_hkt": "2026-12-19T05:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882108-20261219.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "金價跌逾1%　現貨金跌至3660美元以下",
+          "summary": "金價下跌逾1%，受美元及美國國債收益率上升影響，現貨金較早時報每盎司3652.5美元跌1.15%，紐約期金收報每盎司3677.9美元跌1.52%。",
+          "time_hkt": "2026-12-19T05:54:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882109-20261219.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "日本加息後日圓一度上升　其後偏軟",
+          "summary": "美元指數回升，日本央行一如預期加息0.25厘後日圓兌美元一度升至160.75，其後回落，較早時報161.8日圓，跌近0.2%。",
+          "time_hkt": "2026-12-19T06:51:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882112-20261219.htm"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股ADR個別發展　滙控ADR升逾0.2%　建行ADR跌逾1%",
+          "summary": "港股美國預託證券個別發展，滙控ADR升逾0.2%，阿里巴巴ADR升逾0.5%，友邦ADR跌逾0.5%，建行ADR跌逾1%。",
+          "time_hkt": "2026-12-19T06:58:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882114-20261219.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "微軟加速防範AI輔助黑客攻擊　擬明年底前為關鍵產品部署後量子加密",
+          "summary": "微軟正加速強化系統安全，計劃到明年年底利用後量子加密技術為旗下關鍵產品和服務加密，較原先設定的2029年目標提前，以防範可能破解傳統加密的AI輔助黑客攻擊。",
+          "time_hkt": "2026-12-19T04:30:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4596634/"
+            },
+            {
+              "name": "Now財經",
+              "url": "https://finance.now.com/news/post.php?id=997902"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "輝達聽政會後　特朗普稱貝桑與盧特尼克會面後達成團結",
+          "summary": "美國總統特朗普表示，財政部長貝桑與商務部長盧特尼克周五會面時達成團結一致，此前盧特尼克在參議院聽證會上試圖將輝達高端晶片違規流向中國一事歸咎其他內閣官員。",
+          "time_hkt": "2026-12-19T07:05:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596638/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
