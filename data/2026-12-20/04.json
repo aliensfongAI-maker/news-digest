@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "hour": "04",
+  "updatedAt": "2026-12-20T03:59:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "寒冷天氣警告生效　香港仔華富邨八旬翁搭的士暈倒　昏迷送院不治",
+          "summary": "寒冷天氣警告生效期間，一名的士司機昨晚約10時駛至香港仔華富邨華樂樓對開時，發現車上一名八旬男乘客突然暈倒，遂停車報案，事主昏迷送往瑪麗醫院搶救後不治，警方初步相信事主有病歷紀錄，懷疑行車期間病發。",
+          "time_hkt": "2026-12-20T00:12:24+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60423822/寒冷天氣警告生效-香港仔華富邨八旬翁搭的士暈倒-昏迷送院不治"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3649923/香港仔老翁乘的士突暈倒-昏迷送院不治"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "六旬漢行飛鵝山失聯　救援人員展開陸空搜索",
+          "summary": "一名女子昨日下午2時55分報案，指其61歲丈夫前往飛鵝山行山後失去聯絡，救援人員登山展開搜索，至今晨3時飛行服務隊直升機亦到場協助，暫未發現事主。",
+          "time_hkt": "2026-12-20T02:56:39+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220025639555-1220_00822_001.html"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "《紐約時報》：美國情報評估俄羅斯軍事情報局蓄意破壞　策動塞爾維亞炸藥廠連環爆炸",
+          "summary": "《紐約時報》引述美國官員及一名盟國情報官員報道，華府評估塞爾維亞貝爾格萊德市郊普爾瓦伊斯克拉炸藥廠上周的連環爆炸，是俄羅斯軍事情報局蓄意破壞所致，事故造成至少16人死亡、逾1700人受傷。",
+          "time_hkt": "2026-12-20T01:53:53+08:00",
+          "sources": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+            },
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/world-news/us-intelligence-believes-russias-spy-agency-is-behind-serbia-explosives-factory-blast-report-101797702061176.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
