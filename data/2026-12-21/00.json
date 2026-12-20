@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-21",
+  "hour": "00",
+  "updatedAt": "2026-12-20T23:54:40+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "佘詩曼社交平台宣布母親Lily離世　享年76歲　憶五年抗病並約定億生億世再做母女",
+          "summary": "視后佘詩曼今日晚上在社交平台上載與母親緊握雙手的黑白照，發文證實母親Lily離世，享年76歲，形容長達五年的抗病歷程是母女倆終於畢業的「課程」，並約定來生億生億世再續母女情。",
+          "time_hkt": "2026-12-20T22:42:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60424024/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/film-drama/3650151/"
+            },
+            {
+              "name": "明報",
+              "url": "https://ol.mingpao.com/ldy/showbiz/latest/20261220/1797777577629/%e4%bd%98%e8%a9%a9%e6%9b%bc%e4%b8%81%e6%af%8d%e6%86%82-%e8%b2%bc%e9%bb%91%e7%99%bd%e7%89%bd%e6%89%8b%e7%85%a7%e6%82%bc%e5%aa%bd%e5%92%aa-%e7%9b%bc%e5%84%84%e7%94%9f%e5%84%84%e4%b8%96%e5%86%8d%e7%ba%8c%e6%af%8d%e5%a5%b3%e7%b7%a3"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "大帽山晚上跌至零下0.6度　運輸署因寒冷天氣封閉大帽山道近荃錦公路一段",
+          "summary": "寒冷天氣警告、霜凍警告及強烈季候風信號生效，大帽山晚上10時半錄得零下0.6度，多區氣溫跌至10度以下，運輸署其後宣布因寒冷天氣封閉大帽山道來回方向近荃錦公路的全線。",
+          "time_hkt": "2026-12-20T22:53:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882244-20261220.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882245-20261220.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650155/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60424038/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "長沙灣通州街兩地牌七人車逆線行駛　司機掉頭時橫擋三條行車線",
+          "summary": "網上再流傳片段，顯示一輛掛粵港車牌的七人車在長沙灣通州街近星匯居對開逆線行駛，司機其後扭軚掉頭，期間橫擋三條行車線，後方車輛須停車等候。",
+          "time_hkt": "2026-12-20T22:00:08+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220220008973-1220_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424017/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650154/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "深水埗大埔道警設路障截毒品快餐車　檢依托咪酯煙彈及可卡因等　兩男被捕",
+          "summary": "警方今晚約10時在深水埗大埔道與黃竹街交界設置路障，截查一輛可疑私家車，在車內搜出依托咪酯煙彈、懷疑可卡因等毒品，當場拘捕車上兩名男子。",
+          "time_hkt": "2026-12-20T23:05:55+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424028/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650161/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "寒冷天氣警告生效　屯門內河碼頭49歲男船員用膳後暈倒　送院搶救不治",
+          "summary": "今日下午5時許，一艘停泊屯門龍門路香港內河碼頭的貨船上，一名49歲男船員用膳後休息期間暈倒，昏迷送往屯門醫院後證實死亡，死因有待驗屍。",
+          "time_hkt": "2026-12-20T22:55:50+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220225550930-1220_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424034/"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "伊朗德黑蘭西部汽車爆炸釀兩死　當地媒體稱科技公司專家與司機疑遭暗殺",
+          "summary": "伊朗半官方媒體報道，德黑蘭西部薩法達什特一輛汽車爆炸，造成兩人死亡，並指死者包括一名科技公司高級專家及其司機，事件被形容為針對性暗殺，司法機關已下令調查。",
+          "time_hkt": "2026-12-20T21:14:00+08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+            },
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612200160.aspx"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
