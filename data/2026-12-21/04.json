@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-21",
+  "hour": "04",
+  "updatedAt": "2026-12-21T03:49:02+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "港鐵上水站對開彩園路垃圾桶起火　多人合力倒水撲救　熱心的士司機幫手獲網民大讚",
+          "summary": "上水港鐵站對開彩園路行人路一個垃圾桶前日晚上11時許起火，網民上載片段顯示多名市民連同警員合力遞水、潑水撲救，其間一名相信是的士司機的男子亦落車幫手，獲網民大讚；消防到場將火救熄，警方調查後認為起火原因沒有可疑。",
+          "time_hkt": "2026-12-21T02:38:56+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60424051/港鐵上水站垃圾桶起火-多人合力倒水-的士司機幫手獲讚-有片"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650245/上水港鐵站對開垃圾桶起火-多人合力撲救-的士司機獲網民大讚"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "烏克蘭防長證實烏軍襲擊克里米亞大橋　拱橋、支撐結構及鐵路軌道受損　鐵路運輸中斷",
+          "summary": "烏克蘭國防部長赫馬拉證實，烏軍周日襲擊連接俄羅斯與克里米亞的克里米亞大橋，大橋拱橋、支撐結構及鐵路軌道被破壞，導致鐵路運輸中斷，烏軍總參謀部並稱經該橋通往克里米亞的所有鐵路交通已被阻斷。",
+          "time_hkt": "2026-12-21T00:25:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882251-20261221.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60424044/烏軍-有效打擊克里米亞大橋-支撐結構受損-鐵路運輸中斷"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "黎巴嫩貝魯特數萬名真主黨支持者大型反政府集會　尾聲槍擊據報兩死　領袖卡西姆要求驅逐美國大使",
+          "summary": "數以萬計民眾響應真主黨號召，周日在貝魯特市中心參與反政府集會，抗議黎巴嫩政府近期針對真主黨的措施，集會臨近尾聲發生槍擊事件據報造成兩人死亡；真主黨領袖卡西姆表明抗議沒有上限，並呼籲驅逐美國駐黎巴嫩大使。",
+          "time_hkt": "2026-12-21T01:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882255-20261221.htm"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "世衛總幹事譚德塞到訪剛果民主共和國伊波拉疫情重災區　呼籲停火以推展防疫",
+          "summary": "世衛總幹事譚德塞到訪剛果民主共和國北基伍省馬巴拉科，當地既受伊波拉疫情肆虐，同時遭武裝組織攻擊，他呼籲停火，以便推展防疫工作。",
+          "time_hkt": "2026-12-21T01:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882253-20261221.htm"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美國參議院通過三項加強AI晶片出口管制法案　交眾議院表決　料收緊對華出口",
+          "summary": "美國參議院通過三項旨在加強人工智能晶片及設備出口管制的法案，包括《人工智能監督法案》、《晶片安全法案》及《匹配法案》的相關版本，法案將交眾議院表決，外界關注或進一步限制中國取得先進技術。",
+          "time_hkt": "2026-12-21T00:02:00+08:00",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612210002.aspx"
+            },
+            {
+              "name": "聯合早報",
+              "url": "https://www.zaobao.com.sg/news/world/story20261221-10182857"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "強積金「全自由行」首階段今起實施　合資格僱員每年可轉移一次整份強積金包括僱主供款",
+          "summary": "強積金「全自由行」首階段今日起實施，2025年5月1日或之後入職的合資格僱員，可在每個公曆年內自由轉移一次整份強積金至其他計劃，包括僱員及僱主供款部分，並可透過「積金易」平台提交轉移指示。",
+          "time_hkt": "2026-12-21T03:00:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/daily-finance/3650205/強積金「全自由行」首階段今起實施"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
