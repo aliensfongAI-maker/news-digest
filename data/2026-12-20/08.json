@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "hour": "08",
+  "updatedAt": "2026-12-20T07:59:54+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "寒冷天氣警告生效　天文台總部錄得最低10.3度　打破近兩年最低溫紀錄",
+          "summary": "寒冷天氣警告生效期間，天文台表示截至早上6時半錄得最低氣溫10.4度，是入冬以來最低；香港01報道總部早上6時40分進一步跌至10.3度，打破2025年及2026年的最低氣溫紀錄。",
+          "time_hkt": "2026-12-20T05:18:10+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882190-20261220.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/天氣/60423836/寒冷天氣-天文台總部今早6時40分錄10-3度-破近兩年最低溫紀錄"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1212807"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220051810584-1220_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3649959/冷鋒來襲天文台錄105度創入冬以來最低-紅磡泳客無懼寒風照游早水"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "以色列特拉維夫數千人示威抗議新政府　警民衝突致六名警員受傷",
+          "summary": "以色列特拉維夫有數千人響應前總理內塔尼亞胡號召，示威抗議總理艾森科特領導的新政府，示威者擲石、放煙花並在主要公路縱火，警方表示至少六名警員受傷，並出動水炮車驅散人群。",
+          "time_hkt": "2026-12-20T04:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882189-20261220.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60423839/內塔尼亞胡號召反對以色列新政府-示威者縱火堵路-警水炮車驅散"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3649965/以色列示威再爆衝突-內塔尼亞胡促推翻艾森科特政府"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "土耳其東部凡省發生5.7級地震　當局展開大規模搜救",
+          "summary": "土耳其東部凡省穆拉迪耶縣周日凌晨發生5.7級地震，震源深度約10公里，其後錄得17次餘震，當局已在災區展開大規模搜救。",
+          "time_hkt": "2026-12-20T07:54:01+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3649968/土耳其東部發生57級地震-當局展開大規模搜救"
+            },
+            {
+              "name": "新華社",
+              "url": "https://english.news.cn/20261220/cbb1f036010e48a9b2587978536b01c3/c.html"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
