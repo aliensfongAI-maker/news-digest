@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-20",
+  "hour": "12",
+  "updatedAt": "2026-12-20T11:58:46+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "李家超早上抵達機場　啟程前往北京述職　預計逗留至星期二",
+          "summary": "行政長官李家超今早約8時抵達香港國際機場，啟程前往北京述職，向國家領導人匯報香港各方面最新情況，預計在北京逗留至星期二，離港期間由政務司司長陳國基署理行政長官職務。",
+          "time_hkt": "2026-12-20T08:12:16+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882193-20261220.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3649974/"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1212819"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60423844/%E6%9D%8E%E5%AE%B6%E8%B6%85%E5%87%BA%E7%99%BC%E5%8C%97%E4%BA%AC%E8%BF%B0%E8%81%B7%E4%B8%89%E5%A4%A9-%E6%93%9A%E6%82%89%E6%9C%80%E5%BF%AB%E5%91%A8%E4%B8%80%E8%A6%8B%E5%9C%8B%E5%AE%B6%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%8C%AF%E5%A0%B1%E9%A6%99%E6%B8%AF%E6%83%85%E6%B3%81"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17432717"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596666/"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261220081910&page=0"
+            },
+            {
+              "name": "大公文匯網",
+              "url": "https://www.tkww.hk/a/202612/20/AP6b272b10e4b0a4683cfaaeb9.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "生產力局：本月網絡安全事故數量已超越11月　累計逾750萬人次受資料外洩影響",
+          "summary": "生產力促進局表示，上月本港有25宗網絡安全事故，本月截至中下旬已遠超上月數字，涉及個人資料人次超過750萬，並指政府為合資格中小企業及非政府機構的高風險系統提供的免費人工智能保安掃描，截至昨晚已接獲850宗申請。",
+          "time_hkt": "2026-12-20T09:59:43+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882203-20261220.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3649994/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220095943419-1220_00822_001.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4596671/"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/20/AP6b274a60e4b076e7d5736318.html"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261220112651&page=0"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17433535"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "陳茂波：連接西九文化區及大角咀行人通道本月28日開放　紅磡海濱本月30日擬辦5000架無人機匯演",
+          "summary": "財政司司長陳茂波表示，連接西九文化區和大角咀、長近1公里的行人通道將於本月28日開放，本月30日紅磡海濱預計首次動用5000架無人機舉行匯演，元旦當晚更會加入煙火元素。",
+          "time_hkt": "2026-12-20T10:48:45+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261220/s00001/1797735098139/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882204-20261220.htm"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1212826"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/18%E5%8D%80%E6%96%B0%E8%81%9E/60423874/"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/20/AP6b274837e4b076e7d5736303.html"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261220114711&page=0"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "澳門回歸27周年　岑浩輝：國安放首位　會迎難而上",
+          "summary": "今日是澳門回歸27周年，澳門特區政府舉行升旗儀式，行政長官岑浩輝在慶祝酒會致辭時表示會迎難而上、破局開新，並強調以底線思維將國家安全放在首位。",
+          "time_hkt": "2026-12-20T08:33:23+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882201-20261220.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/20/AP6b2737e7e4b028ec0198c5fc.html"
+            },
+            {
+              "name": "大公文匯網",
+              "url": "https://www.tkww.hk/a/202612/20/AP6b27351ae4b0a4683cfaafc0.html"
+            },
+            {
+              "name": "無綫新聞",
+              "url": "https://news.tvb.com/tc/1212828"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4596675/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17433167"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261220085801&page=0"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "中國經濟年會在京舉行　韓文秀稱明年中國實施更積極有效財政政策",
+          "summary": "中央財辦分管日常工作的副主任韓文秀在第18屆中國經濟年會表示，明年中國將實施更積極有效的財政政策，從量和質兩方面更好發力，維持必要的財政支出強度並提高資金使用效益。",
+          "time_hkt": "2026-12-20T11:17:44+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882205-20261220.htm"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261220111744&page=0"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "國家安全部指178間機構官網遭注入惡意程式碼　涉英國廣播公司、滙豐及Zoom等",
+          "summary": "國家安全部指近日有攻擊者利用網站優化平台漏洞，向英國廣播公司、美國有線電視新聞網、滙豐銀行、Zoom及宜家等178間機構的官網注入惡意程式碼，攻擊者錢包已收到多筆加密貨幣。",
+          "time_hkt": "2026-12-20T10:00:18+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882206-20261220.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3649992/"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
