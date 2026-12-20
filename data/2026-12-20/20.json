@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-20",
+  "hour": "20",
+  "updatedAt": "2026-12-20T19:56:50+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "天文台發出霜凍警告　今晚及明早寒冷市區最低約9度　新界內陸或高地或結霜",
+          "summary": "天文台今日下午4時30分發出霜凍警告，指受強烈冬季季候風影響，今晚及明早天氣寒冷，市區最低氣溫約9度，新界部分地區及高地嚴寒，加上天朗氣清、輻射冷卻顯著，新界內陸地區及高地有機會出現結霜現象。",
+          "time_hkt": "2026-12-20T16:30:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220163021982-1220_00822_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882223-20261220.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3649920/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17434799"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537136/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "海關機場檢獲約160萬元懷疑大麻花及179支私煙　46歲內地男由曼谷抵港被捕",
+          "summary": "海關今日在香港國際機場偵破一宗行李藏毒案，一名46歲內地男旅客從泰國曼谷抵港，人員在其手提行李檢獲約7.4公斤懷疑大麻花，估計市值約160萬港元，以及179支未完稅香煙，男子被捕。",
+          "time_hkt": "2026-12-20T17:41:15+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220174115656-1220_00822_001.html"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/20/P2026122000523.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423968/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17435008"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/20/AP6b27a639e4b028ec0198d393.html"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/20/AP6b27b536e4b076e7d5736be4.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "20分鐘內兩間護老院兩名男院友疑進食鯁喉　何文田七旬翁昏迷送院搶救",
+          "summary": "九龍今日下午4時28分及4時48分，何文田窩打老道及深水埗大埔道各有一間護老院的男院友懷疑在進食時鯁喉，何文田一名70多歲院友昏迷，由救護車送往廣華醫院搶救，深水埗事主送院後其後恢復清醒。",
+          "time_hkt": "2026-12-20T17:02:04+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220170204462-1220_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650083/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423960/"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/20/AP6b27b60de4b028ec0198d47d.html"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1070211/20%E5%88%86%E9%90%98%E5%85%A7%E5%85%A9%E8%AD%B7%E8%80%81%E9%99%A2%E7%88%86%E9%95%B7%E8%80%85%E7%96%91%E9%AF%81%E5%96%89-%E4%BD%95%E6%96%87%E7%94%B0%E4%B8%83%E6%97%AC%E7%BF%81%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "6歲女童感染甲流併發腦病變情況危殆　本流感季累計31宗兒童嚴重個案",
+          "summary": "衞生防護中心表示，一名過往健康良好的6歲女童感染甲型流感併發腦病變，現於瑪嘉烈醫院兒童深切治療部留醫，情況危殆，她尚未接種季節性流感疫苗；連同此個案，本流感季累計31宗兒童感染流感嚴重個案，其中5宗死亡。",
+          "time_hkt": "2026-12-20T19:00:08+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220190008793-1220_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3650099/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423995/"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/20/AP6b27b616e4b028ec0198d47e.html"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537220/"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "跨境白牌車收1500元人民幣直達惠州　警方網上巡查放蛇拘50歲本地男司機",
+          "summary": "東九龍區警員網上巡查發現有白牌車中介在社交平台招攬乘客，喬裝乘客要求前往惠州獲開價1500元人民幣，今日在觀塘登上涉事兩地牌七人車後表露身份，以涉嫌非法出租或載客取酬等拘捕一名50歲本地男司機，涉案車輛被扣查。",
+          "time_hkt": "2026-12-20T18:00:55+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220180055745-1220_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650100/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60423976/"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/537215/"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美國參議院以56比42票否決推進1.15萬億美元國防授權法案　同時通過延長FISA第702條監控授權",
+          "summary": "美國參議院周日以56比42票拒絕推進來年國防政策法案《國防授權法案》，距離所需60票差4票，可能終結國會逾60年來每年通過該法案的紀錄；參議院同時以73比25票通過延長《外國情報監察法》第702條。",
+          "time_hkt": "2026-12-20T16:38:00+08:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "海關數據：中國11月向美國出口505公斤鎵　為2023年實施出口管制以來首次",
+          "summary": "路透報道，中國海關總署周日公布的數據顯示，中國11月向美國出口505公斤未鍛軋及鍛軋鎵，是2023年對這種戰略金屬實施出口管制以來首次對美出貨。",
+          "time_hkt": "2026-12-20T17:25:00+08:00",
+          "sources": [
+            {
+              "name": "Business Recorder（路透）",
+              "url": "https://www.brecorder.com/news/40454493/china-records-first-shipment-of-gallium-to-the-us-since-2023"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "本港券商接連出現網絡安全事故　鴻昇證券指黑客繞過驗證短時間狂掃股　籲監管周一交收前凍結涉事賬戶",
+          "summary": "第一上海證券及鴻昇證券接連披露網絡安全事故，鴻昇證券指未授權第三方繞過授權驗證在短時間內進行未授權交易，涉事創業板股份環球戰略集團上周四成交急增逾2000倍，該行呼籲監管機構在周一相關交易交收前考慮暫緩交收或凍結涉事賬戶。",
+          "time_hkt": "2026-12-20T16:00:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261220/bkn-20261220160000140-1220_00842_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3649891/"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
