@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-22",
+  "hour": "16",
+  "updatedAt": "2026-12-22T15:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "政府料12月27日周日為回港人流高峰　籲市民預留充裕交通時間",
+          "summary": "由政務司司長領導的節慶安排跨部門工作小組預計，聖誕節假期前後各陸路口岸人流及車流將顯著增加，12月27日周日下午至傍晚是回港人流高峰，呼籲市民及早規劃行程並預留充裕交通時間。",
+          "time_hkt": "2026-12-22T13:08:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882448-20261222.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/社會新聞/60424587/聖誕假-周日料回港高峰-金巴最密一分鐘一班-港鐵高鐵齊加密"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4244927/聖誕節2026｜周日下午是陸路口岸回港高峰　政府籲及早規劃行程"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/transport/article/3378954/hong-kong-braces-handle-peak-number-inbound-travellers-sunday"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "本港都市固體廢物處置量連續四年下跌　人均處置量按年跌1.4%",
+          "summary": "環保署公布2025年本港都市固體廢物總量為377萬公噸，較2024年減少1.8%，處置量連續四年下跌，人均處置量為每日1.38公斤，按年下跌1.4%。",
+          "time_hkt": "2026-12-22T14:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882459-20261222.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/22/P2026121700401.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4244948/環保｜都市固體廢物人均處置量連續4年下降　回收率升至35%"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "銅鑼灣福興里鐵板墮下　擊中男子頭部受傷送院",
+          "summary": "今日中午12時09分，銅鑼灣福興里有一塊鐵板從高處墮下，擊中一名年約30歲男子頭部，他清醒由救護車送往律敦治醫院治理，警方正調查事件。",
+          "time_hkt": "2026-12-22T13:18:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60424617/銅鑼灣福興里鐵板墮下-擊中男子頭部受傷送院"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650754/銅鑼灣福興里天降鐵板-「煲煙」男頭傷送院"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "兩人承認串謀詐騙消防處批准註冊消防裝置承辦商申請　下月判刑",
+          "summary": "廉署起訴一間工程公司董事及其「合資格人士」串謀詐騙消防處，以批准該公司申請成為註冊消防裝置承辦商，兩名被告今日在區域法院承認控罪，押後至明年1月6日判刑。",
+          "time_hkt": "2026-12-22T13:46:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882453-20261222.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "人大常委會本月底開會　審議包括十五屆港澳區人大代表辦法草案",
+          "summary": "十四屆全國人大常委會第二十六次會議將於本月28日至31日在北京舉行，將審議第十五屆全國人大代表名額和選舉問題的決定草案、香港特區和澳門特區選舉第十五屆全國人大代表的辦法草案，以及人工智能法草案等。",
+          "time_hkt": "2026-12-22T14:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882462-20261222.htm"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "商務部斥美方泛化國家安全　稱如美一意孤行中方必將堅決反制晶片出口管制法案",
+          "summary": "美國國會眾議院全票通過收緊人工智能晶片出口管制法案後，中國商務部批評美方泛化「國家安全」、強行將美國國內法凌駕國際經貿規則，並表示如美方一意孤行，中方必將堅決採取措施予以反制。",
+          "time_hkt": "2026-12-22T14:55:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882461-20261222.htm"
+            },
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/acn/202612220134.aspx"
+            },
+            {
+              "name": "BBC中文",
+              "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "中共政治局常委會研甘肅抗震救災工作　強調全力救治做好安置",
+          "summary": "新華社報道，中共中央政治局常委會召開會議，由習近平主持研究部署甘肅會寧抗震救災工作，要求全力救治傷員、做好受災群眾安置，並抓緊完成災情核查和損失評估、科學制定恢復重建方案。",
+          "time_hkt": "2026-12-22T15:27:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882465-20261222.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4598062/甘肅地震丨政治局常委會部署救災+促全力救治傷員"
+            },
+            {
+              "name": "聯合早報",
+              "url": "https://www.zaobao.com.sg/news/china/story20261222-10190195"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "澳洲連遭駭客攻擊　情報官員稱境外犯罪分子所為",
+          "summary": "澳洲情報官員在向政府高層簡報後表示，近來襲擊澳洲企業與機構的一連串網絡攻擊，幕後是境外犯罪分子，而非國家級行為者。",
+          "time_hkt": "2026-12-22T13:22:00+08:00",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612220108.aspx"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美晶片出口管制憂慮打擊科技股　韓股、台股收市跌逾2%　內地創業板跌逾3%",
+          "summary": "受美國收緊人工智能晶片出口管制憂慮拖累科技股，韓國首爾綜合指數收市跌2.21%，台灣加權指數跌2.16%，日經指數跌0.69%，內地創業板指數收市跌3.4%。",
+          "time_hkt": "2026-12-22T15:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882458-20261222.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882456-20261222.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882457-20261222.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882464-20261222.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "聯儲局對取消前瞻指引分歧大　分析料不會造成市場衝擊",
+          "summary": "外電報道，一個外部工作小組將在未來數星期就聯儲局經濟預測摘要提出建議，市場關注聯儲局會否調整甚至取消發布點陣圖，有分析認為相關調整不會造成市場衝擊。",
+          "time_hkt": "2026-12-22T13:20:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882444-20261222.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "美國進口無煙煤100%關稅明年1月生效　台灣等國上限15%",
+          "summary": "美國總統特朗普宣布基於國家安全考量，對進口無煙煤課徵100%關稅，新關稅將於美東時間2027年1月11日生效，台灣及日本、韓國等貿易夥伴的合計關稅稅率上限為15%。",
+          "time_hkt": "2026-12-22T13:37:00+08:00",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612220113.aspx"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "再有獨立投票顧問籲新世界發展股東對供股投贊成票",
+          "summary": "繼獨立投票顧問ISS後，另一間獨立投票顧問Glass Lewis亦認為新世界發展股東應贊成「1供11」供股方案及相關清洗豁免議案，認為供股在嚴峻流動性及再融資壓力下屬合理且必要措施。",
+          "time_hkt": "2026-12-22T14:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882455-20261222.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3650707/新世界供股獲獨立投票顧問Glass-Lewis呼籲支持-稱紓緩困境必要措施"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4244834/【17】新世界建議供股　獨立投票顧問Glass%20Lewis籲股東贊成"
+            },
+            {
+              "name": "商業電台",
+              "url": "https://www.881903.com/news/finance/2665503"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "恒指窄幅上落　半日升47點　成交不足900億元",
+          "summary": "港股窄幅上落，恒指半日收報22262點，升47點，成交額約857億元，個別內需、內房及公用股表現較好，但AI、晶片及科網股有沽壓，科技指數半日跌約1.6%。",
+          "time_hkt": "2026-12-22T12:14:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882443-20261222.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17446227-半日收市︱先跌後穩-恒指半日升47點報22262點-物理ai概念輪流異動"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "政府：基建債資金已全數分配或預留　涵蓋20個北都項目",
+          "summary": "政府發布《基礎建設債券報告2026》和《綠色債券報告2026》，指截至今年3月已發行約2293億港元等值基建債，資金已全數分配或預留予基建項目，涵蓋20項北部都會區重要發展項目。",
+          "time_hkt": "2026-12-22T13:31:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882447-20261222.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/macroeconomics/3650747/政府已發行2293億基建債及2780億綠債-助加快推進北都等發展"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200233.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "本港賣地收入創4年新高　分析料加息陰霾不利明年地價表現",
+          "summary": "連同長實日前投得的沙田石門住宅地，政府2026年賣地收入逾156億元，按年升8成，創4年新高，有分析認為加息陰霾不利明年地價表現。",
+          "time_hkt": "2026-12-22T13:13:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882451-20261222.htm"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Meta稱有惡意軟件針對部分iPhone　或影響Facebook及Instagram　促用戶更新iOS",
+          "summary": "Meta表示有惡意軟件針對部分iPhone，可能影響用戶的Facebook及Instagram帳戶，呼籲用戶盡快更新iOS，以免帳戶遭入侵。",
+          "time_hkt": "2026-12-22T13:22:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/熱點/article/20261222/s00024/1797917000993/meta-有惡意軟件針對部分iphone-或影響facebook及instagram-促更新ios"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/lifetips/3650705/iPhone用家注意Meta呼籲盡快更新iOS惡意軟件針對舊版系統漏洞InstagramFacebook隨時被「騎劫」"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4244849/Meta｜籲iPhone用戶更新iOS　免IG、FB帳戶遭到入侵"
+            },
+            {
+              "name": "unwire",
+              "url": "https://unwire.hk/2026/12/22/meta-iphone-ios-update-instagram-facebook/tech-secure/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美國商務部擬敲定新規　堵截中企遠程獲取美國數據中心AI算力",
+          "summary": "美國商務部正敲定一項針對本土雲端設施的新規定，旨在阻止中國企業透過遠程方式獲取美國境內數據中心的人工智能算力，相關草案已提交白宮評估，預計未來數周內公布。",
+          "time_hkt": "2026-12-22T13:15:00+08:00",
+          "sources": [
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4244786/us-commerce-dept-draft-rule-block-china-remote-access-ai-data-centers"
+            },
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612223002.aspx"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "OpenAI向合作夥伴開放新模型GPT-Ada",
+          "summary": "OpenAI向部分合作機構開放前沿模型GPT-Ada，該模型曾參與理論物理研究，並能從零設計處理器核心。",
+          "time_hkt": "2026-12-22T14:22:00+08:00",
+          "sources": [
+            {
+              "name": "澎湃新聞",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34759882"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
