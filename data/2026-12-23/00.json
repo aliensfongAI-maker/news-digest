@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-23",
+  "hour": "00",
+  "updatedAt": "2026-12-23T00:05:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "美亞保險香港網上投保平台遭未經授權存取　部分客戶資料外洩　正通知受影響客戶",
+          "summary": "美亞保險香港表示早前發現資訊安全事件，網上保險申請平台遭未經授權存取，部分客戶資料受影響，或涉及姓名、身份證及護照號碼等，平台已修復並恢復運作，公司正通知受影響客戶。",
+          "time_hkt": "2026-12-22T20:26:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3650894/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882503-20261222.htm"
+            },
+            {
+              "name": "有線新聞",
+              "url": "https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/538117/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17450693"
+            },
+            {
+              "name": "unwire",
+              "url": "https://unwire.hk/2026/12/22/aig-hong-kong-insurance-customer-data-breach/tech-secure/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "屯門公路沙井淤泥驚見懷疑人骨　案件列作發現人骨　交荃灣警區重案組跟進",
+          "summary": "一名路政署外判工人在屯門公路往荃灣方向清理沙井後，於運走的淤泥中發現懷疑人頭骨及人骨並報警，警方將案件列作「發現人骨」，交由荃灣警區重案組第二隊跟進。",
+          "time_hkt": "2026-12-22T22:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424854/%E5%B1%AF%E9%96%80%E5%85%AC%E8%B7%AF%E6%B2%99%E4%BA%95%E6%B7%A4%E6%B3%A5%E9%A9%9A%E8%A6%8B%E4%BA%BA%E9%AA%A8-%E9%87%8D%E6%A1%88%E7%B5%84%E6%8E%A5%E6%89%8B%E8%B7%9F%E9%80%B2"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650916/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "勞力士香港通知客戶系統曾遭未經授權存取　可能涉及個人資料　稱暫無跡象遭不當使用",
+          "summary": "勞力士香港向香港客戶發出通知，指公司於12月上旬得悉系統遭到未經授權存取，當中可能涉及客戶個人資料，已採取應對及補救措施，目前無跡象顯示資料遭不當使用。",
+          "time_hkt": "2026-12-22T21:58:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3650903/"
+            },
+            {
+              "name": "加拿大星島",
+              "url": "https://www.singtao.ca/7719337/2026-12-22/news-%E5%8B%9E%E5%8A%9B%E5%A3%AB%E9%A6%99%E6%B8%AF%E7%A8%B1%E7%B3%BB%E7%B5%B1%E9%81%AD%E6%9C%AA%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96++%E6%81%90%E6%B6%89%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99++%E6%9A%AB%E7%84%A1%E8%B7%A1%E8%B1%A1%E9%81%AD%E4%B8%8D%E7%95%B6%E4%BD%BF%E7%94%A8/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "民政總署招聘回覆電郵不當顯示其他收件人電郵地址　已通報私隱專員公署並致歉",
+          "summary": "民政事務總署向部分非公務員合約職位申請人發出覆函時，電郵不當顯示其他收件人的電郵地址，署方已通知涉及人士、通報個人資料私隱專員公署，並表示會按紀律程序跟進。",
+          "time_hkt": "2026-12-22T22:51:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3650920/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882505-20261222.htm"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "24歲男子獨行飛鵝山落山時疑迷路報警　飛行服務隊派直升機協助搜救",
+          "summary": "一名24歲男子傍晚在飛鵝山行山，落山時疑抄小徑迷路並自行報警，搜救人員其後發現其位置，飛行服務隊晚上派出直升機協助。",
+          "time_hkt": "2026-12-22T23:17:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3650929/"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美股初段個別發展　納指跌逾1%　晶片出口管制憂慮拖累半導體股",
+          "summary": "紐約股市初段個別發展，美國國會通過晶片出口管制法案後科技及半導體股受壓，納斯達克指數初段跌逾1%，道瓊斯指數則大致持平或輕微上升。",
+          "time_hkt": "2026-12-22T22:47:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882502-20261222.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4244231/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3650918/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "Visa：美國假日購物季開支按年增長5%　升幅較去年高一倍",
+          "summary": "Visa數據顯示，美國消費者今年假日購物季開支按年增長5%，升幅較去年高一倍，線上銷售按年增加9.8%，報告認為消費需求仍是明年經濟增長的重要支持。",
+          "time_hkt": "2026-12-22T20:25:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4598646/Visa%E6%95%B8%E6%93%9A%3A%E7%BE%8E%E5%9C%8B%E4%BB%8A%E5%B9%B4%E5%81%87%E6%97%A5%E8%B3%BC%E7%89%A9%E5%AD%A3%E7%AF%80%E6%B6%88%E8%B2%BB%E6%94%AF%E5%87%BA%E5%A2%9E5%25"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882498-20261222.htm"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "北水周二轉為淨流出　單日走資逾14億元　大手沽中芯國際及騰訊",
+          "summary": "港股通北水周二轉為淨流出，單日走資約14.1億元，中芯國際、騰訊及建行錄得較大淨流出，MiniMax、海清智元及智譜則獲資金淨流入。",
+          "time_hkt": "2026-12-22T22:52:00+08:00",
+          "sources": [
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4244736/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "中國金茂以15.63億人民幣出售金茂深投100%股權　涉及深圳JW萬豪酒店",
+          "summary": "中國金茂公布，全資附屬公司出售金茂深投100%股權，總對價15.63億人民幣，金茂深投持有深圳福田JW萬豪酒店，交易完成後該公司將不再為金茂附屬公司。",
+          "time_hkt": "2026-12-22T21:10:00+08:00",
+          "sources": [
+            {
+              "name": "財華社",
+              "url": "https://www.finet.hk/newscenter/news_content/6b2a76dff6257f6dd2c322f9"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "Xbox Live晚上出現登入故障　主機、PC及雲端遊戲受影響　官方未公布修復時間",
+          "summary": "Xbox Live於香港時間下午6時半起出現重大登入故障，主機、PC、流動裝置及雲端遊戲均受影響，官方表示正在調查，未有公布成因或預計修復時間。",
+          "time_hkt": "2026-12-22T20:59:00+08:00",
+          "sources": [
+            {
+              "name": "unwire",
+              "url": "https://unwire.hk/2026/12/22/xbox-live-sign-in-outage-cloud-gaming/game-channel/"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
