@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-22",
+  "hour": "20",
+  "updatedAt": "2026-12-22T20:05:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "3歲女童染甲型流感併發急性壞死性腦病變　情況危殆",
+          "summary": "衞生防護中心公布，一名有自身疾病的3歲女童感染甲型流感後併發急性壞死性腦病變，現於威爾斯親王醫院兒童深切治療部留醫，情況危殆，她未有接種季節性流感疫苗。",
+          "time_hkt": "2026-12-22T16:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882473-20261222.htm"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200291.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3650841/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17448323"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "遊戲直播主持「陳兩儀」遭電騙損失逾150萬元　民間反詐騙大聯盟擬助苦主向私隱公署申請法律協助",
+          "summary": "遊戲直播主持「陳兩儀」購物後被騙徒以客服等身份誘騙輸入銀行資料並轉帳，損失逾150萬元；立法會議員吳傑莊聯同民間反詐騙大聯盟表示，將協助資料外洩苦主向私隱專員公署申請法律協助，循《私隱條例》向涉事機構追討。",
+          "time_hkt": "2026-12-22T16:57:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882475-20261222.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882490-20261222.htm"
+            },
+            {
+              "name": "Now新聞",
+              "url": "https://news.now.com/home/local/player?newsId=674207"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://news.hket.com/article/4245107/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "湖南煙花廠38死調查報告公布　37人被立案偵查　多名公職人員被問責",
+          "summary": "國務院調查組公布湖南長沙瀏陽華盛煙花公司「5·4」特別重大爆炸事故調查報告，定性為嚴重生產安全責任事故，指廠方長期違規並「一路造假」、地方監管失職，公安機關對37名涉案人員立案偵查，多名公職人員被問責。",
+          "time_hkt": "2026-12-22T17:15:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3650865/"
+            },
+            {
+              "name": "新浪香港",
+              "url": "https://portal.sina.com.hk/news-china/sina/2026/12/22/2022916/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "馬來西亞總理安華宣布暫緩改組內閣　待國陣部長正式請辭",
+          "summary": "國民陣線宣布不再支持團結政府後，安華表示部分國陣部長及副部長曾向國家元首表達願意留任，在有關人士正式遞交辭呈前，將暫緩內閣及政府人事安排。",
+          "time_hkt": "2026-12-22T19:10:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882487-20261222.htm"
+            },
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612220251.aspx"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美國會通過晶片出口管制法案　標普及納指期貨下跌　半導體股盤前受壓",
+          "summary": "美國國會通過限制中國取得敏感技術的出口管制法案後，標普500及納斯達克指數期貨下跌，連續四個交易日的升勢恐中斷，輝達、超微等半導體股盤前下跌逾3%至逾4%。",
+          "time_hkt": "2026-12-22T19:02:00+08:00",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/afe/202612220264.aspx"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指收市升15點報22230點　公用股造好　晶片及AI相關股份大跌",
+          "summary": "港股全日窄幅上落，恒生指數收市報22230點，升15點，主板成交額近1699億元；科技指數急挫近3%，中芯及華虹跌近7%至逾8%，地產、金融及公用股則上升。",
+          "time_hkt": "2026-12-22T16:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882470-20261222.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4244736/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "港交所推出先進製造指數　已授權基金管理公司發行相關ETF",
+          "summary": "港交所推出先進製造指數，追蹤40家在香港上市、同時在內地A股上市並符合港股通資格的先進製造領域H股，並與富國基金簽訂授權協議，在內地開發追蹤該指數的交易所買賣基金。",
+          "time_hkt": "2026-12-22T16:03:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882480-20261222.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3650836/"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4245040/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
