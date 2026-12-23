@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-23",
+  "hour": "08",
+  "updatedAt": "2026-12-23T08:05:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "跑馬地空置地舖外牆電箱起火　一度傳出爆炸聲　消防撲熄無人傷",
+          "summary": "跑馬地綿發街一幢唐樓的空置地舖外牆電箱今早凌晨4時40分左右起火，期間一度傳出爆炸聲，消防到場約9分鐘後將火撲熄，事件中無人受傷，少量居民需要疏散，初步相信是電箱短路肇禍。",
+          "time_hkt": "2026-12-23T04:47:37+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223044737299-1223_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424891/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651003/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "朗豪坊聲稱斬人　「單眼男」涉在公眾地方擾亂秩序　今早提堂",
+          "summary": "警方表示，周一在旺角朗豪坊商場大叫斬人、其後在機場被捕的36歲男子，已被暫控一項在公眾地方作出擾亂秩序的行為罪，案件今日上午在西九龍裁判法院提堂。",
+          "time_hkt": "2026-12-23T07:43:49+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424896/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "巴西就1964年軍政府時期迫害9名中國公民正式道歉",
+          "summary": "巴西高等軍事法院和司法與公共安全部就9名中國公民於1964年遭軍政府拘捕、監禁並於翌年被驅逐一事正式道歉，並向中國駐巴西大使遞交道歉文書。",
+          "time_hkt": "2026-12-23T06:03:01+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223060301457-1223_00822_001.html"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/23/AP6b2b035ee4b005bed4caf1b6.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "道指收市偏軟　納指跌逾1%　結束4日升勢",
+          "summary": "美股三大指數結束連續4個交易日升勢，道指收市跌18點報49781點，納指跌271點或近1.1%報24745點，標普500指數跌0.4%，晶片出口管制憂慮及Nvidia被標普下調評級拖累半導體股。",
+          "time_hkt": "2026-12-23T05:18:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4598777/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882525-20261223.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424863/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "油價高收逾3%　中東緊張局勢升級",
+          "summary": "受中東地區襲擊事件升級影響，倫敦布蘭特期油收市升3.6%報每桶93.9美元，紐約期油升近3.3%報每桶84.34美元。",
+          "time_hkt": "2026-12-23T05:22:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882522-20261223.htm"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股ADR普遍較本港收市上升",
+          "summary": "港股美國預託證券普遍較本港收市上升，滙控ADR升約0.2%，友邦和港交所升逾0.5%，阿里巴巴ADR升1.7%。",
+          "time_hkt": "2026-12-23T07:03:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882527-20261223.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "SpaceX星艦首實現助推器與飛船雙重回收　完成第16次試飛",
+          "summary": "SpaceX星艦完成第16次試飛，飛船返回德州基地並被發射塔機械臂捕獲，首次在同一次任務中同時回收助推器與上節飛船。",
+          "time_hkt": "2026-12-23T04:27:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882518-20261223.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424892/"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4598776/"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
