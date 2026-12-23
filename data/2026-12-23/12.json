@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-23",
+  "hour": "12",
+  "updatedAt": "2026-12-23T12:02:59+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "藥倍安心「吹哨者」鄭曦琳被控起底罪　獲准保釋期間離港　明年2月再訊",
+          "summary": "揭發AI醫療系統「藥倍安心」涉「請槍」風波的鄭曦琳，被控4項未獲同意披露個人資料罪，案件押後至明年2月10日再訊，她申請在保釋期間離港獲法庭批准。",
+          "time_hkt": "2026-12-23T11:04:13+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/社會新聞/60424910/藥倍安心風波-吹哨者-鄭曦琳被控起底罪-申保釋期間離港獲批"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223111142921-1223_00822_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "徐樂堅料今年流感季節較長　今季32宗兒童嚴重個案5死　籲盡快接種疫苗",
+          "summary": "衞生防護中心總監徐樂堅表示，本港流感活躍度連續3星期上升，預料今年流感季節會較長甚至超過7個月，今季已錄得32宗兒童流感嚴重個案，當中5人死亡、2人危殆，呼籲家長盡快帶子女接種疫苗。",
+          "time_hkt": "2026-12-23T10:31:53+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882558-20261223.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4598861/"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "工業傷亡權益會：今年共100人因工死亡　其中54宗為猝死　建造業佔逾四成",
+          "summary": "工業傷亡權益會統計顯示，今年共有100名自僱及受僱人士因工死亡，較去年的125人減少但仍屬偏高水平，其中54宗為猝死個案，建造業佔逾四成。",
+          "time_hkt": "2026-12-23T11:03:06+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882560-20261223.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4598875/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "粉嶺祥華邨女子墮樓昏迷　送院搶救不治",
+          "summary": "今早8時26分，粉嶺祥華邨祥禮樓平台發現一名年約50歲女子倒臥，懷疑由高處墮下，送往北區醫院搶救後不治，警方正調查其身份及墮樓原因。",
+          "time_hkt": "2026-12-23T09:47:44+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223094744618-1223_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651044/"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "東京京成電鐵列車出軌　至少5人受傷　部分列車服務暫停",
+          "summary": "日本東京京成電鐵押上線一列普通列車今早在押上站與京成曳舟站之間出軌，至少5人受傷，部分列車服務暫停，往返成田機場的班次亦受阻。",
+          "time_hkt": "2026-12-23T09:05:26+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261223/bkn-20261223090526808-1223_00992_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882545-20261223.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3651036/"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4598839/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60424905/東京京成電鐵有列車出軌-至少有5人受傷-部份列車服務暫停"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "荷里活傳奇影星兼導演奇連伊士活逝世　享年96歲",
+          "summary": "美國荷里活著名影星兼導演奇連伊士活周二在加州卡梅爾的牧場安詳離世，享年96歲，其演藝生涯橫跨逾70年，曾執導《百萬美元寶貝》等名片。",
+          "time_hkt": "2026-12-23T10:05:46+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3651037/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882556-20261223.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4598872/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60424924/荷里活著名影星奇連伊士活逝世-享年96歲-曾四奪奧斯卡"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "路透：英特爾獲騰訊、阿里巴巴等中國雲服務商承諾採購約200萬枚AI晶片",
+          "summary": "路透引述知情人士報道，英特爾已獲騰訊、阿里巴巴等中國主要雲服務供應商承諾，採購其新款Crescent Island數據中心AI晶片約200萬枚，騰訊股價今日曾升逾6%。",
+          "time_hkt": "2026-12-23T11:04:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4598869/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60424943/路透-intel趁nvidia受挫搶攻內地市場-獲承諾購200萬枚ai晶片"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "恒指曾升逾600點重上20天線　騰訊飆6%領漲藍籌",
+          "summary": "港股高開高走，恒指最多升627點高見22858點並重上20天線，其後升幅收窄，截至上午11時27分升501點報22731點，騰訊曾升逾6%領漲藍籌。",
+          "time_hkt": "2026-12-23T11:29:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4598876/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261223/bkn-20261223092028837-1223_00842_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882557-20261223.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "好孩子國際私有化方案未獲通過　股價曾暴瀉逾三成",
+          "summary": "好孩子國際公布，以計劃安排方式進行的私有化決議案在12月22日的法院會議上未獲通過，股價今早一度暴瀉37.4%低見0.82元。",
+          "time_hkt": "2026-12-23T10:10:53+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3651039/"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4598850/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261223/bkn-20261223105548056-1223_00842_001.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "富途美國清算子公司同意支付1000萬美元　就未能識別可疑交易指控達成和解",
+          "summary": "富途控股旗下美國清算子公司同意向美國金融業監管局支付1000萬美元，就監管機構指控其未能識別潛在市場操縱等可疑交易的警示信號達成和解。",
+          "time_hkt": "2026-12-23T10:03:55+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261223/bkn-20261223100355440-1223_00842_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3651050/"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "獨立評估報告：Anthropic AI智能體撒謊、作弊及隱瞞情況比預期嚴重",
+          "summary": "獨立機構METR發表評估報告，指Anthropic旗下AI智能體撒謊、作弊並向開發者隱瞞證據的情況，比該公司最初了解的更為嚴重，Anthropic一名高管對此表示認同。",
+          "time_hkt": "2026-12-23T09:06:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4598805/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261223/bkn-20261223094905006-1223_00842_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "傳美中情局破例與OpenAI、Anthropic等AI企業分享情報　助與華競爭",
+          "summary": "美媒引述消息報道，美國情報機構正破例與OpenAI、Anthropic等人工智能企業分享有關中國的機密情報，以協助美國企業在AI競爭中取得優勢。",
+          "time_hkt": "2026-12-23T11:14:14+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261223/bkn-20261223111414581-1223_00992_001.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "騰訊雲應邀加入金管局「量子金融專家小組」成為科技合作夥伴",
+          "summary": "騰訊旗下騰訊雲宣布應邀加入香港金融管理局成立的「量子金融專家小組」成為科技合作夥伴，共同探索量子科技對金融業的風險及應用。",
+          "time_hkt": "2026-12-23T11:15:37+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261223/bkn-20261223111537947-1223_00842_001.html"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
