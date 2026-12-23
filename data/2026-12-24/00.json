@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-24",
+  "hour": "00",
+  "updatedAt": "2026-12-24T00:02:04+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "李家超：黎家盈堅韌不拔毅力　完美體現香港人自強不息拼搏精神",
+          "summary": "行政長官李家超表示，很高興看到香港首名載荷專家黎家盈出席北京中外記者見面會並分享參與國家載人航天工程的體會，稱她的堅韌不拔完美體現香港人自強不息的拼搏精神，並期望她回港後分享更多航天故事。",
+          "time_hkt": "2026-12-23T21:01:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882629-20261223.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4599778/%E6%9D%8E%E5%AE%B6%E8%B6%85%3A%E5%B0%8D%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%88%86%E4%BA%AB%E6%B7%B1%E6%84%9F%E8%87%AA%E8%B1%AA%E9%BC%93%E8%88%9E"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17457454"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "入境處擴展自助申請及領取香港身份證及旅行證件服務　明日起年滿11歲合資格人士可自助辦理",
+          "summary": "入境處宣布由12月24日起擴展個人證件服務站範圍，年滿11歲的合資格人士可自助辦理永久性居民身份證換領、補領身份證及補領特區護照等申請，並新增簽證身份書換領及領取服務。",
+          "time_hkt": "2026-12-23T20:19:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882626-20261223.htm"
+            },
+            {
+              "name": "香港政府新聞網",
+              "url": "https://www.news.gov.hk/chi/2026/12/20261223/20261223_201049_250.html"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300620.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "秀茂坪商場市集3個攤檔遭爆竊失7500元　警埋伏拘68歲男子",
+          "summary": "秀茂坪一商場職員報案，指市集門鎖有被撬痕迹，3個攤檔共被盜去7500元，警方翻查閉路電視後在安達邨一帶埋伏，拘捕一名68歲男子，涉嫌爆竊。",
+          "time_hkt": "2026-12-23T21:50:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651295/%E7%A7%80%E8%8C%82%E5%9D%AA%E5%B8%82%E9%9B%86%E9%81%AD%E6%92%AC%E9%8E%96%E7%88%86%E7%AB%8A%E5%A4%B17500%E5%85%83-%E8%AD%A6%E5%9F%8B%E4%BC%8F%E6%8B%9868%E6%AD%B2%E7%BF%81"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223215037295-1223_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425253/"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "警破深水埗兩個釣魚機賭檔　拘捕12人包括4名被通緝人士",
+          "summary": "深水埗警區人員今日下午突擊搜查福榮街及長沙灣道兩個單位，搗破兩個懷疑非法釣魚機賭場，共拘捕12人，包括兩名涉嫌管理賭博場所的女子及10名賭客，其中4人為被通緝人士。",
+          "time_hkt": "2026-12-23T23:05:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651311/%E8%AD%A6%E7%A0%B4%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%85%A9%E9%87%A3%E9%AD%9A%E6%A9%9F%E8%B3%AD%E6%AA%94%E6%8B%9812%E4%BA%BA-%E5%8C%85%E6%8B%AC4%E5%90%8D%E8%A2%AB%E9%80%9A%E7%B7%9D%E4%BA%BA%E5%A3%AB"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223230526066-1223_00822_001.html"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "日本名古屋市發生街頭劫案　男子據報被搶走約1.2億日圓現金",
+          "summary": "共同社報道，日本名古屋市中心發生街頭劫案，一名男子遭毆打，一個裝有約1.2億日圓的袋被搶走，現場另有兩人因身體不適送院，警方正追查坐車逃走的疑犯。",
+          "time_hkt": "2026-12-23T22:37:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882635-20261223.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17457838"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "上海交通委：新規至少清退逾萬輛無牌網約車　稱改革陣痛期請市民諒解",
+          "summary": "上海市交通委在新聞通氣會表示，新修訂的出租汽車條例實施後至少清退一成無牌網約車即逾萬輛，平均接駕時長按周升近三成，當局稱正處於改革陣痛期，並懇請市民諒解。",
+          "time_hkt": "2026-12-23T23:04:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261223/s00004/1798036943588/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94-%E6%B8%85%E9%80%80%E9%80%BE%E8%90%AC%E8%BC%9B%E7%84%A1%E7%89%8C%E7%B6%B2%E7%B4%84%E8%BB%8A-%E6%94%B9%E9%9D%A9%E9%99%A3%E7%97%9B%E6%9C%9F%E8%AB%8B%E8%AB%92%E8%A7%A3"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "法國2027年總統選舉提前一周　首輪改於4月11日、次輪4月25日舉行",
+          "summary": "法國總統府宣布，2027年總統選舉提前一周舉行，首輪定於4月11日、次輪定於4月25日，以避開五一勞動節前後的假期安排。",
+          "time_hkt": "2026-12-23T23:14:00+08:00",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "李九紅任西安市委書記　蒿慧杰履職不足一年去職",
+          "summary": "陝西官媒披露，李九紅任陝西省西安市委書記，免去蒿慧杰的西安市委書記職務；蒿慧杰今年1月才接替去年11月落馬的方紅衛。",
+          "time_hkt": "2026-12-23T22:27:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261223/s00004/1798031462864/%E6%9D%8E%E4%B9%9D%E7%B4%85%E4%BB%BB%E8%A5%BF%E5%AE%89%E5%B8%82%E5%A7%94%E6%9B%B8%E8%A8%98-%E8%92%BF%E6%85%A7%E6%9D%B0%E5%B1%A5%E8%81%B7%E4%B8%8D%E8%B6%B3%E4%B8%80%E5%B9%B4%E5%8E%BB%E8%81%B7"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "美國11月核心PCE按年升3.4%　創三年高　第三季GDP終值按季升4.3%符預期",
+          "summary": "美國11月核心個人消費開支物價指數按年升3.4%，符合預期並創三年來高位；第三季國內生產總值終值以年率計按季增長4.3%，符合市場預期，11月耐用品訂單則按月跌1.6%，跌幅大於預期。",
+          "time_hkt": "2026-12-23T21:40:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/macroeconomics/3651292/%E7%BE%8E%E5%9C%8B11%E6%9C%88PCE%E6%95%B8%E6%93%9A%E6%8C%89%E5%B9%B4%E5%A2%9E%E9%95%B7340-%E5%89%B5%E4%B8%89%E5%B9%B4%E4%BE%86%E6%96%B0%E9%AB%98-%E7%BE%8E%E8%82%A1%E6%9C%9F%E8%B2%A8%E8%A1%A8%E7%8F%BE%E4%B8%8D%E4%B8%80"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261223/bkn-20261223213621727-1223_00842_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882633-20261223.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261223/1798034231516/%E7%BE%8E%E5%9C%8B%E4%B8%8A%E6%9C%88pce%E9%80%9A%E8%84%B9%E7%BA%8C%E9%AB%98%E4%BC%81-%E6%8C%89%E5%B9%B4%E5%8D%873-4-%E8%A6%8B3%E5%B9%B4%E9%AB%98"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美股初段上升　道指曾報49975點升194點　納指升0.48%",
+          "summary": "紐約股市初段上升，道瓊斯指數較早時報49975點，升194點或0.39%；納斯達克指數報24865點，升119點或0.48%；標準普爾500指數報7342點，升24點或0.34%。",
+          "time_hkt": "2026-12-23T22:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882636-20261223.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60425261/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "據悉金管局發通知提醒銀行界　假日加強防範網絡攻擊及詐騙",
+          "summary": "據報金管局向銀行發出通知，提醒業界在聖誕及新年長假期間加強防範網絡攻擊，並確保有充足人手應對網絡風險及詐騙。",
+          "time_hkt": "2026-12-23T21:02:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261223/1798031128615/%E6%93%9A%E6%82%89%E9%87%91%E7%AE%A1%E5%B1%80%E7%99%BC%E9%80%9A%E7%9F%A5%E6%8F%90%E9%86%92%E9%8A%80%E8%A1%8C%E7%95%8C%E5%81%87%E6%97%A5%E5%8A%A0%E5%BC%B7%E9%98%B2%E7%AF%84%E7%B6%B2%E6%94%BB"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4245866/%E3%80%90%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E3%80%91%E6%B6%88%E6%81%AF%EF%BC%9A%E9%87%91%E7%AE%A1%E5%B1%80%E5%90%91%E9%8A%80%E8%A1%8C%E7%99%BC%E6%8C%87%E5%BC%95%E3%80%80%E6%8F%90%E9%86%92%E6%96%BC%E5%81%87%E6%9C%9F%E9%96%93%E5%B0%8D%E7%B6%B2%E7%B5%A1%E9%A2%A8%E9%9A%AA%E4%BF%9D%E6%8C%81%E8%AD%A6%E8%A6%BA"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "恒指夜期報22526點　跌51點",
+          "summary": "恒生指數夜期在晚上10時38分左右報22526點，跌51點。",
+          "time_hkt": "2026-12-23T22:38:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/stock/article/4599739/%E6%81%92%E6%8C%87%E5%A4%9C%E6%9C%9F%E4%B8%A8%E5%A0%B122526+%E8%B7%8C51%E9%BB%9E"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
