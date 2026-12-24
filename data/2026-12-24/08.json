@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-24",
+  "hour": "08",
+  "updatedAt": "2026-12-24T08:01:11+08:00",
+  "sections": [
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "俄烏首階段節日停火生效　俄軍停火前空襲烏克蘭多地釀至少19死",
+          "summary": "俄羅斯國防部通報，由莫斯科時間星期四零時至星期六零時，俄軍在整條交火線實施臨時停火，停火生效前俄軍曾大規模空襲烏克蘭，造成至少19人死亡，克宮警告若烏方違反停火將立即大規模回應。",
+          "time_hkt": "2026-12-24T05:24:58+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882666-20261224.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60425288/俄烏節日停火生效前-俄軍攻擊基輔等地釀至少20死"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4599631/俄羅斯節日停火前大規模襲擊烏克蘭"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "聯合國大會任命副秘書長波拉德為代理秘書長　任期由明年1月1日至2月28日",
+          "summary": "聯合國大會通過決議，任命主管管理戰略、政策和合規事務的副秘書長波拉德為代理秘書長，任期由明年1月1日至2月28日，並強調下任秘書長的遴選程序將會繼續。",
+          "time_hkt": "2026-12-24T06:59:14+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882664-20261224.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60425301/聯合國秘書長遴選難產-副秘書長獲任命為看守秘書長-任期2個月"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "貝森特：美中同意延長貿易休戰半年　至明年7月10日",
+          "summary": "美國財長貝森特表示，美國與中國已同意將貿易休戰延長6個月至明年7月10日，並稱美方將繼續與中方合作，推動更多生產活動回流美國。",
+          "time_hkt": "2026-12-24T05:11:22+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時國際/60425295/貝森特-中美同意貿易休戰延長六個月-至2027年7月10日"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882653-20261224.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3651388/美中貿易戰休戰再延半年-貝森特延長至明年7月10日"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4599823/美國財長貝桑:美中兩國同意貿易休戰期延長6個月"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224051315649-1224_00822_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "道指高收325點重上5萬點　納指升逾1%　Nvidia反彈逾4%",
+          "summary": "美股三大指數接近全日高位收市，道瓊斯指數升325點，收報50106點，重上5萬點，納斯達克指數升1.1%，Nvidia反彈逾4%。",
+          "time_hkt": "2026-12-24T05:38:41+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882657-20261224.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/財經快訊/60425261/美股-道指收市升325點-納指漲1-14-nvidia升4-3"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4599822"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/stock-market/3651390/美股日誌中美延長貿易休戰-特朗普質疑晶片禁令-道指重上5萬點"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "油價低收逾3%　特朗普指暫未計劃對伊朗採取軍事行動",
+          "summary": "國際油價收市跌逾3%，布蘭特期油跌近3.5%報每桶90.65美元，紐約期油跌3.6%報每桶81.29美元，因美國總統特朗普表示目前沒有計劃對伊朗採取軍事行動，美國原油庫存亦意外增加。",
+          "time_hkt": "2026-12-24T05:26:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882654-20261224.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股ADR普遍較本港收市下跌　滙控ADR跌約0.5%",
+          "summary": "港股美國預託證券普遍較本港收市下跌，滙控ADR跌約0.5%，友邦則升約0.4%，科技股方面京東ADR跌逾1%。",
+          "time_hkt": "2026-12-24T06:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882660-20261224.htm"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
