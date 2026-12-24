@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-24",
+  "hour": "16",
+  "updatedAt": "2026-12-24T15:55:38+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "IKEA：第三方物流供應商系統遭未經授權存取　約1.6萬名送貨顧客資料或外洩",
+          "summary": "香港宜家家居表示，第三方物流服務供應商的送貨及車隊管理系統曾遭未經授權存取，可能影響約16328名於11月30日至12月15日期間下單並安排送貨的顧客，或涉及姓名、電話、地址及訂單資料，但不涉銀行帳戶或信用卡資料。",
+          "time_hkt": "2026-12-24T12:38:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882720-20261224.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/社會新聞/60425436/陳兩儀受騙-ikea-物流供應商系統遭未經授權存取-涉1-6萬顧客"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/港聞/article/20261224/s00001/1798088138069/ikea-物流服務供應商系統遭入侵-或影響逾1-6萬顧客"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224132532363-1224_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3651501/精準騙案宜家第三方物流系統遭未經授權存取-逾16萬顧客姓名、電話號碼等資料外洩"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "海關在葵涌及天水圍物流倉檢1500萬支私煙　市值6750萬元",
+          "summary": "海關於本月18日突擊搜查葵涌及天水圍兩個物流倉庫，檢獲共約1500萬支懷疑私煙，估計市值約6750萬元、應課稅值約5000萬元，相信不法分子以正當貨物紙箱收藏，準備走私出口往海外。",
+          "time_hkt": "2026-12-24T14:16:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882716-20261224.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425478/海關突擊搜查葵涌及天水圍物流倉-檢1500萬支私煙-值-6750萬"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651527/海關搗葵涌天水圍物流倉-檢值6750萬私煙"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "旅議會：聖誕外遊短線團較多　約1900團本月20至29日出發",
+          "summary": "旅遊業議會總幹事楊淑芬表示，以本月20至29日出發計，今年約有1900個旅行團出發，數字與去年相若，因聖誕連周末僅三日假，目的地以短線高鐵團居多。",
+          "time_hkt": "2026-12-24T13:33:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882710-20261224.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224145043154-1224_00822_001.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "漁護署：高風險地點已捕捉45隻無人看管狗隻　全部扣留觀察",
+          "summary": "漁護署表示，自10月8日展開為期4個月的特別行動，截至昨日在元朗、北區、大嶼山、觀塘、大埔及長洲等高風險地點進行42次捕捉行動，共捕捉45隻無人看管狗隻，當中6隻植有晶片，全部已送往動物管理中心扣留觀察。",
+          "time_hkt": "2026-12-24T15:17:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882719-20261224.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224150226248-1224_00822_001.html"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/港聞/article/20261224/s00001/1798096742627/漁護署特別行動累計捕捉45隻無人看管狗隻-6隻植有晶片"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "日股高收0.7%　台股高收約2.1%　韓股高收逾0.4%",
+          "summary": "亞洲主要股市向上，日經指數收報60615點升418點或0.7%，台股加權指數收報38040點升768點或2.06%，韓國首爾綜合指數收報5246點升22點或0.44%。",
+          "time_hkt": "2026-12-24T14:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882713-20261224.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882712-20261224.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882714-20261224.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "新加坡將於本月28日對Megaspeed提出刑事指控　涉處理犯罪活動得益",
+          "summary": "據報新加坡將於本月28日對捲入輝達晶片走私風波的數據中心公司Megaspeed International提出刑事指控，涉及處理犯罪活動得益。",
+          "time_hkt": "2026-12-24T14:55:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3651542/新加坡月底起訴Megaspeed-涉處理犯罪活動得益"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261224/1798095245193/新加坡將對megaspeed提出兩項刑事指控"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "港股半日市　恒指高收103點報22697點　本周升逾3%",
+          "summary": "港股平安夜半日市低開後倒升，恒生指數收報22697點，升103點或0.46%，主板成交額約934億元；全星期計恒指累計升3.1%，結束三星期跌勢。",
+          "time_hkt": "2026-12-24T12:20:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882701-20261224.htm"
+            },
+            {
+              "name": "AASTOCKS",
+              "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1561028/top-news/AAFN"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261224/bkn-20261224092104375-1224_00842_001.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "孫德基再獲委任為會財局主席　任期兩年",
+          "summary": "政府公布行政長官再度委任孫德基為會計及財務匯報局主席，任期兩年，由明年1月1日至2028年12月31日。",
+          "time_hkt": "2026-12-24T12:25:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882699-20261224.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-finance/3651521/孫德基獲續任會財局主席-為期兩年"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "市建局土瓜灣道項目落選標價　中標價高次標1.6%",
+          "summary": "市建局公布紅磡土瓜灣道／榮光街發展計劃的落選標書金額，項目共接獲3份標書，由信和置業及鷹君中標，中標價26.88億元，較第二高標價26.456億元高出約1.6%。",
+          "time_hkt": "2026-12-24T15:20:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261224/bkn-20261224153728833-1224_00842_001.html"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "騰訊混元發布並開源Hy4.1 flash　提速25%",
+          "summary": "騰訊混元發布並開源Hy4.1 flash，透過擴大後訓練規模提升日常工作、前端及電腦操作表現，公測顯示提速約25%，定價與前代持平。",
+          "time_hkt": "2026-12-24T12:40:00+08:00",
+          "sources": [
+            {
+              "name": "AASTOCKS",
+              "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1561039/top-news/AAFN"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261224/1798095911611/騰訊混元發布並開源hy4-1-flash"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "商湯發布輕量級開源AI模型SenseNova Decision 4B　主打毫秒級判斷",
+          "summary": "商湯發布並開源輕量級決策模型SenseNova Decision 4B，可讀取文字、圖片及影片，主打在毫秒內作出判斷。",
+          "time_hkt": "2026-12-24T12:20:00+08:00",
+          "sources": [
+            {
+              "name": "AASTOCKS",
+              "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1561026/top-news/AAFN"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "德國呼籲TikTok交出歐洲業務控制權",
+          "summary": "德國文化及媒體部長要求TikTok在明年首季前表明，是否願意將其歐洲業務的多數控制權移交予歐洲方面。",
+          "time_hkt": "2026-12-24T13:01:00+08:00",
+          "sources": [
+            {
+              "name": "AASTOCKS",
+              "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1561044/top-news/AAFN"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
