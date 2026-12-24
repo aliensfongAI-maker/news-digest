@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-24",
+  "hour": "20",
+  "updatedAt": "2026-12-24T19:58:22+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "平安夜人潮管制　港鐵尖東站部分出入口暫時關閉",
+          "summary": "港鐵表示，為配合警方平安夜人潮管制措施，尖東站部分出入口暫時關閉，包括J、L1、L3、L4、L5及L6，呼籲乘客使用其他出入口，並指安排會按現場人流不時變動。",
+          "time_hkt": "2026-12-24T18:44:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882748-20261224.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425621/%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%9C%80%E6%96%B0%E4%BA%A4%E9%80%9A%E6%B6%88%E6%81%AF-%E6%B8%AF%E9%90%B5-%E5%B0%96%E6%9D%B1%E7%AB%99j-l1-l3%E8%87%B3l6%E5%87%BA%E5%85%A5%E5%8F%A3%E6%9A%AB%E6%99%82%E9%97%9C%E9%96%89"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651627/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%AF%A6%E6%99%82%E4%BA%A4%E9%80%9A%E5%B0%96%E6%9D%B1%E7%AB%99%E9%83%A8%E4%BB%BD%E5%87%BA%E5%8F%A3%E6%9A%AB%E6%99%82%E9%97%9C%E9%96%89-%E5%A4%9A%E6%A2%9D%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E7%B9%81%E5%BF%99"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17462484-%e8%ad%a6%e6%96%b9%e5%b9%b3%e5%ae%89%e5%a4%9c%e5%af%a6%e6%96%bd%e4%ba%ba%e6%bd%ae%e7%ae%a1%e5%88%b6-%e6%b8%af%e9%90%b5%e5%b0%96%e6%9d%b1%e7%ab%99%e9%83%a8%e5%88%86%e5%87%ba%e5%8f%a3%e6%9a%ab%e6%99%82"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "入境處與旅監局「放蛇」打擊非法導遊　拘捕一名21歲內地女子",
+          "summary": "入境處聯同旅遊業監管局前日展開反非法勞工行動，以「放蛇」方式經社交平台查詢及預訂服務，其後拘捕一名聲稱可來港提供導遊服務的21歲內地女子，並將考慮以違反逗留條件罪起訴。",
+          "time_hkt": "2026-12-24T17:02:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882737-20261224.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261224/s00001/1798108874778/21%e6%ad%b2%e5%85%a7%e5%9c%b0%e6%97%85%e5%ae%a2%e8%81%b2%e7%a8%b1%e5%8f%af%e4%be%86%e6%b8%af%e6%8f%90%e4%be%9b%e5%b0%8e%e9%81%8a%e6%9c%8d%e5%8b%99-%e6%b6%89%e9%81%95%e5%8f%8d%e9%80%97%e7%95%99%e6%a2%9d%e4%bb%b6%e8%a2%ab%e6%8d%95"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651590/%E5%85%A5%E5%A2%83%E8%99%95%E5%A4%A5%E6%97%85%E7%9B%A3%E5%B1%80%E8%B5%B4%E6%9D%B1%E5%A3%A9%E5%AE%A3%E5%82%B3%E5%90%88%E6%B3%95%E5%B0%8E%E9%81%8A-%E5%8F%A6%E6%96%BC%E7%A4%BE%E4%BA%A4%E5%B9%B3%E5%8F%B0%E6%94%BE%E8%9B%87%E6%8B%9821%E6%AD%B2%E5%A5%B3%E9%BB%91%E5%B7%A5"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "34歲男子感染猴痘　情況穩定　衞生防護中心正調查",
+          "summary": "衞生防護中心表示，一名34歲獨居男子本月16日起發燒及出現皮疹，其後留院，臨床樣本證實對猴痘病毒呈陽性，目前情況穩定；他在潛伏期內曾於本港與兩名陌生人士有高風險性接觸。",
+          "time_hkt": "2026-12-24T17:00:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882734-20261224.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224170247092-1224_00822_001.html"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400258.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "北都條例首批附屬法例刊憲　涵蓋城規、收地補償等",
+          "summary": "政府今日根據《北部都會區發展條例》將首批附屬法例刊憲，涵蓋城市規劃、收地補償、建築工程審批、噪音管制及便利河套人員跨境流動；明報報道指除跨境人員流動相關附例外，其餘於明年3月22日生效。",
+          "time_hkt": "2026-12-24T16:24:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261224/s00001/1798100369441/%e5%8c%97%e9%83%bd%e6%a2%9d%e4%be%8b%e4%ba%94%e9%99%84%e4%be%8b%e5%88%8a%e6%86%b2-%e6%b6%89%e5%9f%8e%e8%a6%8f-%e6%94%b6%e5%9c%b0%e8%a3%9c%e5%84%9f%e7%ad%89"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4600337/%E5%8C%97%E9%83%BD%E6%A2%9D%E4%BE%8B%E4%B8%A8%E9%A6%96%E6%89%B9%E9%99%84%E4%BE%8B%E5%88%8A%E6%86%B2%E6%B6%B5%E8%93%8B%E5%9F%8E%E8%A6%8F%E6%94%B6%E5%9C%B0+%E6%96%99%E6%98%8E%E5%B9%B43%E6%9C%88%E8%B5%B7%E7%94%9F%E6%95%88"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "東華三院黃大仙醫院多一名病人感染甲型流感　正隔離治療情況穩定",
+          "summary": "東華三院黃大仙醫院早前公布一個甲型流感病毒個案組群，院方經接觸追蹤在同一療養病房發現多一名54歲女病人對甲型流感呈陽性，病人正接受隔離治療，情況穩定。",
+          "time_hkt": "2026-12-24T17:17:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882745-20261224.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224171745351-1224_00822_001.html"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "解放軍駐港部隊展覽中心元旦起接受個人預約",
+          "summary": "解放軍駐港部隊展覽中心將於明年1月1日起開放接待個人預約，並計劃在1月1日至3日安排輕武器展示及於部分時間舉辦文藝演出。",
+          "time_hkt": "2026-12-24T19:18:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261224/s00001/1798110973514/%e8%a7%a3%e6%94%be%e8%bb%8d%e9%a7%90%e6%b8%af%e9%83%a8%e9%9a%8a%e5%b1%95%e8%a6%bd%e4%b8%ad%e5%bf%83%e5%85%83%e6%97%a6%e8%b5%b7%e6%8e%a5%e5%8f%97%e5%80%8b%e4%ba%ba%e9%a0%90%e7%b4%84"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3651639/%E5%9B%9E%E6%AD%B830%E5%91%A8%E5%B9%B4%E8%A7%A3%E6%94%BE%E8%BB%8D%E9%A7%90%E6%B8%AF%E9%83%A8%E9%9A%8A%E5%B1%95%E8%A6%BD%E4%B8%AD%E5%BF%83%E6%98%8E%E5%B9%B411%E8%B5%B7%E6%8E%A5%E5%8F%97%E5%80%8B%E4%BA%BA%E9%A0%90%E7%B4%84"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "巴基斯坦西北部葬禮遭自殺式炸彈襲擊　死亡人數其後增至27人",
+          "summary": "巴基斯坦西北部開伯爾－普赫圖赫瓦省一場葬禮發生懷疑自殺式炸彈襲擊，地方當局其後表示死亡人數增至27人，另有37人受傷，暫未有組織承認責任。",
+          "time_hkt": "2026-12-24T16:32:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4600356/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%A5%BF%E5%8C%97%E9%83%A8%E7%99%BC%E7%94%9F%E8%87%AA%E6%AE%BA%E5%BC%8F%E7%82%B8%E5%BD%88%E8%A5%B2%E6%93%8A+%E6%9A%AB%E9%80%A0%E6%88%9018%E4%BA%BA%E6%AD%BB%E4%BA%A1"
+            },
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612240325.aspx"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17461969-%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e5%96%aa%e7%a6%ae%e9%81%87%e7%82%b8%e5%bd%88%e8%a5%b2%e6%93%8a%e6%9c%80%e5%b0%9110%e6%ad%bb"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "潘功勝與吳清會談完善資本市場穩市機制　亦會見余偉文談離岸人民幣",
+          "summary": "人民銀行行長潘功勝與中國證監會主席吳清會談，討論用好支持資本市場工具、完善穩市機制及債券市場互聯互通等議題；潘功勝亦會見香港金管局總裁余偉文，就促進香港離岸人民幣市場發展交換意見。",
+          "time_hkt": "2026-12-24T18:07:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882743-20261224.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/china/article/4600327/%E4%BA%BA%E8%A1%8C%E6%BD%98%E5%8A%9F%E5%8B%9D%E6%9C%83%E8%A6%8B%E4%BD%99%E5%81%89%E6%96%87+%E8%AB%87%E9%9B%A2%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B9%A3%E5%B8%82%E5%A0%B4%E7%99%BC%E5%B1%95"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "在岸人民幣高收約238點子　分析關注明年首季或出現調整",
+          "summary": "在岸人民幣收報6.6814兌1美元，較上日收市升約238點子，創近兩星期高位；市場人士指中美延長貿易休戰提升風險偏好，並有分析預期人民幣明年首季或回落至6.8水平。",
+          "time_hkt": "2026-12-24T16:32:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882739-20261224.htm"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "人行明日開展2000億元人民幣MLF操作　連續3個月淨減少",
+          "summary": "人民銀行公布，明日將開展2000億元人民幣一年期中期借貸便利操作，以保持銀行體系流動性充裕；今次操作量較本月到期量少2000億元，連續3個月淨減少。",
+          "time_hkt": "2026-12-24T18:23:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882744-20261224.htm"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "本港二手樓價升逾0.2%　CCL連升兩星期",
+          "summary": "中原城市領先指數最新報158.07點，按周升0.21%，連升兩星期；中原地產表示加息後買家轉趨審慎，加上節日成交稀疏，短期樓價下調方向未變。",
+          "time_hkt": "2026-12-24T16:20:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882730-20261224.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261224/bkn-20261224170009480-1224_00842_001.html"
+            },
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantp/20261224/1798100987728/ccl%e6%a8%93%e6%8c%87%e4%bb%8a%e5%b9%b4%e5%8d%87%e8%bf%919-7-%e6%83%9f%e7%9f%ad%e6%9c%9f%e4%b8%8b%e8%aa%bf%e6%96%b9%e5%90%91%e6%9c%aa%e8%ae%8a"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "北水平安夜淨流入約6.6億元　恒指夜期升160點報22737點",
+          "summary": "北水在平安夜錄得約6.6億元淨流入，主要買入騰訊及滙豐；恒指夜期升160點，報22737點。",
+          "time_hkt": "2026-12-24T17:34:00+08:00",
+          "sources": [
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4246015/%E3%80%90%E6%81%92%E6%8C%87%E5%A4%9C%E6%9C%9F-%E5%8C%97%E6%B0%B4%E3%80%91%E5%8C%97%E6%B0%B4%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%90%B87%E5%84%84%E3%80%80%E8%B2%B7%E9%A8%B0%E8%A8%8A%E6%BB%99%E8%B1%90%E3%80%81%E6%B2%BD%E4%B8%AD%E8%8A%AF%E5%B0%8F%E7%B1%B3%E3%80%80%E6%81%92%E6%8C%87%E5%A4%9C%E6%9C%9F%E5%8D%87160%E9%BB%9E%EF%BC%88%E4%B8%8D%E6%96%B7%E6%9B%B4%E6%96%B0%EF%BC%89"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "金管局就節日推出新一輪防騙宣傳　提醒市民慎防「精準詐騙」",
+          "summary": "金管局宣布就節日推出新一輪防騙宣傳，包括社交平台資訊、即時通訊軟件節日貼圖及由Do姐演繹的電台聲帶，提醒市民慎防騙徒利用外洩個人資料進行「精準詐騙」。",
+          "time_hkt": "2026-12-24T18:48:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882750-20261224.htm"
+            },
+            {
+              "name": "香港經濟日報",
+              "url": "https://inews.hket.com/article/4246416/%E3%80%90%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E3%80%91%E9%87%91%E7%AE%A1%E5%B1%80%E8%81%96%E8%AA%95%E7%AF%80%E6%97%A5%E6%8E%A8%E5%87%BA%E6%96%B0%E4%B8%80%E8%BC%AA%E9%98%B2%E9%A8%99%E5%AE%A3%E5%82%B3%E3%80%80%E5%A4%9A%E7%AE%A1%E9%BD%8A%E4%B8%8B%E6%8F%90%E9%86%92%E5%B8%82%E6%B0%91%E6%85%8E%E9%98%B2%E3%80%8C%E7%B2%BE%E6%BA%96%E8%A9%90%E9%A8%99%E3%80%8D"
+            },
+            {
+              "name": "香港金融管理局",
+              "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261224-3/"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
