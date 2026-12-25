@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-25",
+  "hour": "12",
+  "updatedAt": "2026-12-25T12:00:36+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "李家超禮賓府辦聖誕派對邀家長幼兒　稱構建更完善育兒和青少年支援網絡",
+          "summary": "行政長官李家超表示，早前邀請一間幼兒中心的受惠家庭和共創明「Teen」校友會成員到禮賓府參加聖誕派對，並稱特區政府會繼續與社會各界同心攜手，構建更完善的育兒和青少年支援網絡。",
+          "time_hkt": "2026-12-25T09:18:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3651759/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882803-20261225.htm"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261225/s00001/1798167546009/%e6%9d%8e%e5%ae%b6%e8%b6%85%e7%a6%ae%e8%b3%93%e5%ba%9c%e8%be%a6%e8%81%96%e8%aa%95%e6%b4%be%e5%b0%8d%e9%82%80%e5%ae%b6%e9%95%b7%e5%b9%bc%e5%85%92-%e7%a8%b1%e6%a7%8b%e5%bb%ba%e6%9b%b4%e5%ae%8c%e5%96%84%e8%82%b2%e5%85%92%e5%92%8c%e9%9d%92%e5%b0%91%e5%b9%b4%e6%94%af%e6%8f%b4%e7%b6%b2%e7%b5%a1"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60425705/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "連續3宗兒童流感併發腦炎　病情急轉差　關日華指屬不尋常",
+          "summary": "亞洲兒童傳染病學會前會長關日華表示，近期3宗兒童嚴重流感個案都併發腦炎，情況不尋常，病情在一至兩天內急轉直下，並形容公立醫院病床「迫爆」，呼籲家長盡快安排子女接種流感疫苗。",
+          "time_hkt": "2026-12-25T10:42:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3651774/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882814-20261225.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225111950056-1225_00822_001.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "平安夜餐飲生意額料達3.5億元　黃家和指較去年升一成",
+          "summary": "香港餐飲聯業協會會長黃家和表示，平安夜訂座火爆，生意額較去年上升一成，估計單日約3.5億元，聖誕節正日預計約3.2億元，雖未及疫前高峰，但已屬疫後較高數字。",
+          "time_hkt": "2026-12-25T08:33:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3651761/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225095209203-1225_00822_001.html"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261225/s00001/1798166025026/%e9%bb%83%e5%ae%b6%e5%92%8c-%e5%b9%b3%e5%ae%89%e5%a4%9c%e7%94%9f%e6%84%8f%e6%8c%89%e5%b9%b4%e5%a2%9e%e4%b8%80%e6%88%90-%e6%a2%81%e7%86%99%e6%8c%87%e9%85%92%e5%ba%97%e6%88%bf%e5%83%b9%e5%8d%8710-%e8%87%b315"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "天文台發出強烈季候風信號　北風增強天氣轉冷　周日市區最低約9度",
+          "summary": "天文台在早上10時發出強烈季候風信號，預料本港吹偏北強風；受冷鋒後的強烈冬季季候風影響，天氣轉冷，星期日市區最低氣溫約9度，新界及高地嚴寒。",
+          "time_hkt": "2026-12-25T10:03:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882809-20261225.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4600578/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17465971"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "深圳灣口岸北上人潮湧現　警方實施「潮水式」人流管制",
+          "summary": "聖誕節長假期北上人潮湧現，深圳灣管制站早上人頭湧湧、大排長龍，警方實施「潮水式」人流管制；入境處早前預計聖誕及元旦假期約有1,038萬人次經各管制站出入境。",
+          "time_hkt": "2026-12-25T10:40:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651777/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425726/"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "headline": "東壩破邊洲段今日起實施第二階段預約制　爽約者半年內不得再預約",
+          "summary": "西貢東壩破邊洲段由聖誕節起實施第二階段預約制，並引入爽約處理機制，6個月內不接受曾爽約人士再次預約，訪客可於預約時段開始前24小時取消預約。",
+          "time_hkt": "2026-12-25T10:20:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882815-20261225.htm"
+            }
+          ],
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "特朗普：塞爾維亞炸藥廠爆炸事故原因即將公開",
+          "summary": "塞爾維亞本月中旬發生炸藥廠爆炸，俄羅斯被指涉及策劃；美國總統特朗普首次回應，稱目前沒有人知道爆炸是否意外，並形容24小時內就會得知全部真相。",
+          "time_hkt": "2026-12-25T08:43:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882806-20261225.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4600588/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17466130"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "日本12月東京地區核心CPI按年升3.1%　創1年半最快增速",
+          "summary": "日本政府數據顯示，12月東京地區撇除生鮮食品的核心CPI按年上升3.1%，創1年半以來最大升幅，連續4個月高於日本央行2%目標，但略低於市場預期的3.2%。",
+          "time_hkt": "2026-12-25T08:51:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4600582/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日本敲定下年度預算案　防衞費增逾48%　總支出創新高",
+          "summary": "日本政府召開內閣會議，敲定2027年度預算案，總支出約151.66萬億日圓，規模創歷史新高，防衞費按年增加逾48%。",
+          "time_hkt": "2026-12-25T09:27:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4600586/"
+            },
+            {
+              "name": "共同網",
+              "url": "https://tchina.kyodonews.net/articles/-/18131"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "人民幣中間價報6.7004　再創近4年半新高",
+          "summary": "人民幣兌美元中間價報6.7004，較上日中間價升36點子，再創近4年半新高。",
+          "time_hkt": "2026-12-25T09:15:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882801-20261225.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261225/bkn-20261225091524359-1225_00842_001.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "滬指半日跌0.4%　深證成指跌逾1%",
+          "summary": "滬深股市半日反覆低收，上證綜合指數報3568點，跌15點或0.42%；深證成份指數報10358點，跌119點或1.14%；創業板指數跌1.52%。",
+          "time_hkt": "2026-12-25T11:48:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882817-20261225.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261225/bkn-20261225093010995-1225_00842_001.html"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "日股半日跌約0.5%　韓台股市休市",
+          "summary": "日本股市半日下跌，日經平均指數上午收市報60316點，跌299點或0.49%；韓國及台灣股市假期休市。",
+          "time_hkt": "2026-12-25T10:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882812-20261225.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261225/bkn-20261225100014777-1225_00842_001.html"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}
