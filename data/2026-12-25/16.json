@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-25",
+  "hour": "16",
+  "updatedAt": "2026-12-25T15:58:53+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "海關在美國進口報稱兒童玩具包裹檢獲6隻懷疑瀕危活龜　估計市值共約3000元",
+          "summary": "海關昨日在機場透過風險評估，檢查一個由美國進口、報稱載有兒童玩具的包裹，發現6隻懷疑受管制屬瀕危物種的活龜，估計市值共約3000元，案件已轉交漁護署跟進。",
+          "time_hkt": "2026-12-25T12:53:03+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882820-20261225.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225125959836-1225_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651841/海關查聖誕美國寄港玩具包裹-揭內藏6隻瀕危活龜"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/25/AP6b2dfb32e4b0ab208cdd8c2a.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "黃大仙七旬翁失蹤8日　遺體在獅子山郊野公園尋回",
+          "summary": "76歲院友林銳唐本月17日離開黃大仙竹園北邨院舍後失蹤，今日在獅子山郊野公園八仙廟附近山坡被尋回，證實不治，遺體由救援人員移送下山。",
+          "time_hkt": "2026-12-25T13:12:15+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225131215019-1225_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425755/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651824/黃大仙七旬翁失蹤8日-遺體在獅子山郊野公園尋回"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/25/AP6b2e161de4b0769bc1d19bfd.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "黃偉綸探訪啟德簡約公屋居民　有住戶分享女兒有更多空間學習",
+          "summary": "財政司副司長兼署理房屋局局長黃偉綸探訪啟德世運道簡約公屋居民，有由劏房遷入的住戶表示租金較便宜、環境改善，女兒有更多空間成長和學習。",
+          "time_hkt": "2026-12-25T13:31:14+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882824-20261225.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60425761/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17466290"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "機場南停機坪交通意外　載維修工小巴疑與拖頭相撞致9人傷",
+          "summary": "今日下午1時許，一輛載有維修工人的接駁小巴在機場南停機坪懷疑撞向掛接車輛，車上1男8女受傷，送往北大嶼山醫院治理。",
+          "time_hkt": "2026-12-25T13:54:01+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225135401020-1225_00822_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425775/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17466998"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "11歲男童染甲型流感併發腦病變　留醫兒童深切治療部情況嚴重",
+          "summary": "衞生防護中心公布，一名已接種本年度流感疫苗、以往健康良好的11歲男童感染甲型H1流感後併發腦病變，目前情況嚴重，在兒童深切治療部留醫。",
+          "time_hkt": "2026-12-25T15:36:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882832-20261225.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3651859/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225153648635-1225_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425815/"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "韓國海關旅客網上申報系統疑遭攻擊　或致86萬名旅客資料外洩",
+          "summary": "韓國關稅廳表示，旅客網上申報系統懷疑遭黑客利用人工智能技術攻擊，可能導致約86萬名旅客的姓名、出生日期及護照號碼前三位數字等個人資料外洩。",
+          "time_hkt": "2026-12-25T14:39:32+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17467026"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "韓國凌晨有兩艘船相撞導致重油洩漏　李在明指示全力防止污染擴散",
+          "summary": "韓國全羅南道珍島郡海域凌晨有化學品運輸船與成品油運輸船相撞，成品油船油艙破損導致重油洩漏，事故無人傷亡，總統李在明指示全力防止污染擴散。",
+          "time_hkt": "2026-12-25T13:52:13+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882826-20261225.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17466899"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/25/AP6b2dfb4ee4b0ab208cdd8c2b.html"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "滬指收跌25點報3557點　深成指跌1.6%　本周累吐1.7%",
+          "summary": "內地股市受壓，上證指數收跌25點或0.73%，報3557點，3600點關口得而復失；深證成指跌168點或1.6%，報10310點，滬指本周累計跌1.71%。",
+          "time_hkt": "2026-12-25T15:47:36+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://finance.now.com/news/post.php?id=998497"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日股低收370點報60245點　全周累跌0.4%",
+          "summary": "聖誕節多個市場休市，日經平均指數全日收市報60245點，跌370點或0.61%，扭轉上日升勢，本周累跌237點或0.39%。",
+          "time_hkt": "2026-12-25T14:56:46+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://finance.now.com/news/post.php?id=998496"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "網傳客戶資料暗網有售　友邦保險澄清沒發現任何證據　已報警",
+          "summary": "網上消息指有人在暗網以800美元出售約300萬項友邦保險客戶資料，友邦澄清根據目前調查未發現任何證據顯示有客戶資料於暗網出售，已就事件報警並會繼續密切監察。",
+          "time_hkt": "2026-12-25T14:56:11+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425786/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17467526"
+            },
+            {
+              "name": "TVB",
+              "url": "https://news.tvb.com/tc/1213801"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
