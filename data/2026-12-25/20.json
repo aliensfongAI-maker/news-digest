@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "hour": "20",
+  "updatedAt": "2026-12-25T19:58:50+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "天文台下午4時20分發出寒冷天氣警告　周日市區最低氣溫約9度",
+          "summary": "天文台在下午4時20分發出寒冷天氣警告，指強烈冬季季候風影響廣東沿岸，本港大部分地區氣溫較昨日低8至10度，預料明日早晚市區最低約11度，星期日早上市區最低在9度左右，新界及高地嚴寒。",
+          "time_hkt": "2026-12-25T16:24:56+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882837-20261225.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/天氣/60425743/天文台發寒冷天氣警告-周日市區最低9度新界嚴寒-高地或近冰點"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225162437839-1225_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3651743/"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/25/AP6b2e2a0fe4b0ab208cdd9106.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17467827-天氣｜寒冷天氣警告生效-周六市區最低約11度"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "海關一連兩日在機場偵破3宗販毒案　檢逾18公斤大麻花市值約390萬　拘3名內地男女",
+          "summary": "海關一連兩日在機場偵破3宗涉及航空入境旅客的販毒案件，檢獲約18.4公斤懷疑大麻花，市值約390萬元，拘捕兩男一女；3名被捕人均為內地旅客，分別由泰國曼谷抵港，首宗案件被捕男子已被控販運危險藥物罪。",
+          "time_hkt": "2026-12-25T17:25:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882852-20261225.htm"
+            },
+            {
+              "name": "政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500465.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425878/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651891/"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225173843104-1225_00822_001.html"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/25/AP6b2e388ae4b0ab208cdd92bb.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "聖誕長周末首日截至下午4時　近82萬人次出入境　出境超過60萬",
+          "summary": "聖誕節假期長周末首日，截至下午4時本港出入境總數近82萬人次，當中出境超過60萬人次、入境有21萬7000多人次；出境以羅湖最多，超過10萬人次，深圳灣及落馬洲支線均超過8萬人次。",
+          "time_hkt": "2026-12-25T18:02:50+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882846-20261225.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3651811/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17468126-截至下午4時-聖誕長假首日近82萬人次出入境"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "屯門龍鼓灘對開海面發現浮屍　18歲內地青年證實不治　死因待查",
+          "summary": "今日下午約3時，屯門龍鼓灘對開約3公里海面有人形物體漂浮，消防其後救起一名18歲內地青年，惟他已明顯死亡；現場沒有檢獲遺書，案件列作屍體發現處理，死因待查。",
+          "time_hkt": "2026-12-25T18:10:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225183108098-1225_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651899/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425873/屯門龍鼓洲對開18歲內地男墮海-消防滅火輪救起惟證實不治"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/25/AP6b2e4f52e4b0769bc1d19f54.html"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/本地/1071099/18歲內地青年漂浮龍鼓灘對開海面-消防救起證不治"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "青衣青敬路混能私家車行駛途中起火　消防救熄　無人受傷",
+          "summary": "今日下午5時05分，一輛混能私家車駛至青衣青敬路近保良局世德小學對開時車頭突然起火冒煙，司機停車報案；消防開喉灌救並迅速撲熄，事件中無人受傷，起火原因有待調查。",
+          "time_hkt": "2026-12-25T17:38:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225173832362-1225_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425876/"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651900/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17468277-青衣青敬路私家車起火冒煙-消防到場「啤水」救熄"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "朱楊柱連續在軌215天　刷新中國航天員連續在軌時長紀錄",
+          "summary": "截至12月25日，航天員朱楊柱在太空連續駐留已達215天，打破此前由神舟二十一號乘組保持的210天紀錄，並繼續參與一年期在軌駐留試驗。",
+          "time_hkt": "2026-12-25T16:11:31+08:00",
+          "sources": [
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/25/AP6b2e2535e4b0ab208cdd90ae.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17468345-朱楊柱刷新中國航天員連續在軌時長紀錄"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "中共中央政治局召開民主生活會　習近平稱明年二十一大是黨和國家大事",
+          "summary": "中共中央政治局昨日至今日召開民主生活會，習近平主持會議並發表重要講話，強調要持之以恆推進全面從嚴治黨，並指明年召開黨的二十一大是黨和國家政治生活中的一件大事。",
+          "time_hkt": "2026-12-25T19:18:00+08:00",
+          "sources": [
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/25/AP6b2e510fe4b0769bc1d19f7b.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882855-20261225.htm"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
