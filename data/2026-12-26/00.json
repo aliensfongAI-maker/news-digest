@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-26",
+  "hour": "00",
+  "updatedAt": "2026-12-25T23:55:58+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "聖誕長周末首日截至晚上9時　逾114萬人次出入境　出境港人逾62萬",
+          "summary": "聖誕節假期長周末首日，截至晚上9時本港有超過114萬5000人次出入境，出境近74萬6000人次、入境39萬9000多人次，出境香港居民逾62萬6800人次，羅湖為最繁忙管制站，有超過20萬人次出入境。",
+          "time_hkt": "2026-12-25T22:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882864-20261225.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225224626892-1225_00822_001.html"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/25/AP6b2e845de4b0769bc1d1a3a7.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17469490-聖誕長周末首日-截至晚上9時錄逾114萬人次出入境"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "天水圍天恒邨36歲男單位內暈倒　父親發現報案　救護到場證實不治",
+          "summary": "今晚7時41分，天水圍天恒邨恒貴樓一單位內一名36歲姓江男子暈倒，其父親發現後報警，救援人員到場證實他當場死亡，警方列作屍體發現處理，死因有待驗屍確定。",
+          "time_hkt": "2026-12-25T22:10:35+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225221035966-1225_00822_001.html"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/本地/1071110/天水圍天恒邨36歲男暈倒單位-父發現報案惜當場不治"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425907/天水圍天恒邨36歲男暈倒單位內-父發現報案惜當場不治-死因待查"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651934/"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/25/AP6b2e8011e4b0769bc1d1a311.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17469547-36歲男天水圍天恒邨單位內暈倒-救護到場當場證實"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "聖誕夜油麻地果欄對開爆鹹水管　黃泥水浸至小腿　水果貨物被浸毀",
+          "summary": "聖誕夜窩打老道匯入麗翔道、近油麻地果欄對開一條直徑450毫米鹹水供水管懷疑爆裂，大量黃泥水淹浸多條行車線，水深一度及小腿，有水果檔貨物被浸毀，檔主估計損失約2萬元，水務署已關掣並向受影響商戶提供支援。",
+          "time_hkt": "2026-12-25T22:41:13+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425904/油麻地果欄聖誕夜爆鹹水管-黃泥水浸小腿淹貨-檔主料損失約-2萬"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225225406829-1225_00822_001.html"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/25/AP6b2e8842e4b0769bc1d1a3ce.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17469608-聖誕夜多地水管緊急維修封路-油麻地果欄爆鹹水管"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651943/"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "中緬泰警方聯合清剿緬甸妙瓦底電詐園區　抓獲478名涉詐犯罪嫌疑人",
+          "summary": "公安部表示，在國際打擊電信網絡詐騙聯盟框架下，中國與緬甸、泰國警方近日密切合作，持續清剿緬甸妙瓦底地區電詐園區，成功抓獲478名涉詐犯罪嫌疑人，並解救多名失聯人員。",
+          "time_hkt": "2026-12-25T20:44:21+08:00",
+          "sources": [
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/25/AP6b2e6526e4b0ab208cdd96c3.html"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/25/AP6b2e6b27e4b0769bc1d1a166.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17469189-中緬泰警方妙瓦底聯合掃蕩-拘478名電詐疑犯"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/即時中國/60425901/打擊緬甸妙瓦底電騙-中緬泰警方合作抓獲478名涉詐犯罪嫌疑人"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日自衛隊員「私訓」疑受虐死亡　防相承認通報機制失靈　下令非病故死亡須直報",
+          "summary": "日本陸上自衛隊一名25歲三等陸尉今年9月參加私下訓練疑受虐死亡，防衛大臣小泉進次郎公布特別防衛監察初期報告，承認通報機制失靈，並下令今後除病故外，所有自衛隊員死亡個案均須直接上報。",
+          "time_hkt": "2026-12-25T22:48:53+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3651935/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
