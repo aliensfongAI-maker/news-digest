@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-26",
+  "hour": "04",
+  "updatedAt": "2026-12-26T03:58:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "珍惜生命｜啟德德朗邨68歲翁墮樓　兒子發現報案　當場證實死亡",
+          "summary": "昨晚10時23分，警方接獲一名男子報案，指其68歲姓劉父親懷疑從啟德德朗邨德瑩樓一單位墮下；救援人員到場發現他倒臥大廈對開，證實當場死亡，現場沒有檢獲遺書，死者生前有病患紀錄，死因有待驗屍確定。",
+          "time_hkt": "2026-12-26T00:08:11+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425914/珍惜生命-啟德德朗邨68歲翁墮樓-兒子發現惜太遲"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226001243399-1226_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651982/"
+            },
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/news/article/352346/Elderly-man-dies-after-falling-from-Kai-Tak-flat"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "元朗59歲女子住所內暈倒　胞弟報案　消防破門證實死亡",
+          "summary": "昨晚8時43分，一名59歲姓林女子在元朗壽富街60號單位懷疑暈倒，其胞弟因未能聯絡她而報警；消防員破門後發現她倒臥屋內並證實當場死亡，據了解她生前有病患紀錄，案件列作屍體發現處理，死因有待驗屍確定。",
+          "time_hkt": "2026-12-26T00:14:44+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226001444700-1226_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60425916/元朗59歲女子住所內暈倒-胞弟報案破門惜太遲"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651981/"
+            },
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/news/article/352347/Woman-found-dead-in-Yuen-Long-flat-after-losing-contact-with-family"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
