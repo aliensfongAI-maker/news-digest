@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "hour": "08",
+  "updatedAt": "2026-12-26T08:03:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "秀茂坪7旬翁捱的士撞　撼飛7米昏迷送院搶救　62歲的哥被捕",
+          "summary": "今日清晨6時05分，一名72歲男子在秀茂坪道寶達邨對開橫過馬路時遭的士撞倒，被彈飛約7米並昏迷，送伊利沙伯醫院搶救，62歲的士司機被捕。",
+          "time_hkt": "2026-12-26T06:35:27+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226063527931-1226_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651997/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "元朗村屋聖誕夜遭撬門爆竊　失逾13萬元珠寶首飾及現金",
+          "summary": "昨日晚上10時許，元朗大樹下東路一村屋遭撬門爆竊，失去共值約4.5萬元的珠寶首飾及約8.5萬元外幣和現金，案件列作爆竊，暫未有人被捕。",
+          "time_hkt": "2026-12-26T04:52:17+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226045217943-1226_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3651993/"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "俄烏聖誕停火結束後　俄羅斯向基輔發動彈道導彈襲擊",
+          "summary": "烏克蘭當局表示，為期兩日的聖誕停火於周五晚上結束約一小時後，俄羅斯向烏克蘭發動彈道導彈襲擊，基輔市長表示有基礎設施被擊中，暫未有傷亡報告。",
+          "time_hkt": "2026-12-26T05:14:34+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
