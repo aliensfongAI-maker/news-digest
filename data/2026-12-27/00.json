@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-27",
+  "hour": "00",
+  "updatedAt": "2026-12-26T23:50:29+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "香港仔城巴65號線座椅疑藏大頭針　57歲男乘客臀部被刺傷送院",
+          "summary": "晚上7時許，一輛由北角碼頭開往赤柱的城巴65號線駛至香港仔黃竹坑道時，一名57歲男乘客報稱座位上的大頭針刺傷臀部，警方在車上檢獲一根長約一厘米的大頭針，案件列求警調查，暫未有人被捕。",
+          "time_hkt": "2026-12-26T20:15:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226201500422-1226_00822_001.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882940-20261226.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652171/南區城巴座位驚現撳釘-男乘客被刺中臀部送院"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60426104/香港仔黃竹坑道城巴座椅疑藏針-中年男乘客臀部受傷送院"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/港聞/article/20261226/s00001/1798290283283/城巴65號車廂疑被放大頭針-男乘客臀部受傷送院"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/本地/1071161/城巴65號線座椅疑被放大頭針-57歲男乘客報稱被刺傷臀部送院"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17473343"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "聖誕長周末第二日截至晚上9時　本港逾110萬人次出入境　羅湖口岸最繁忙",
+          "summary": "聖誕節假期長周末第二日，截至晚上9時本港有超過110萬人次出入境，包括逾54萬人次來港及約56.2萬人次離境，當中約73.9萬人次為本港居民，羅湖口岸最為繁忙。",
+          "time_hkt": "2026-12-26T22:34:34+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226181120432-1226_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3651811/拆禮物日1226出入境人數持續更新截止下午9時-各口岸錄得超過110萬人次出入境-出境港人逾39萬人次"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/26/AP6b2fda57e4b0769bc1d1b5ec.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "珍惜生命｜尖沙咀梳士巴利道酒店男子墮樓　倒臥泳池邊送院不治",
+          "summary": "晚上7時03分，尖沙咀梳士巴利道18號一酒店泳池邊發現一名男子懷疑從高處墮下，事主滿面鮮血重傷昏迷，送院搶救後不治，身份及墮樓原因有待調查。",
+          "time_hkt": "2026-12-26T20:00:50+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226200050021-1226_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/突發/60426110/珍惜生命-尖沙咀梳士巴利道酒店男子墮樓-送院不治"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652169/尖沙咀男子酒店墮樓-重創送院不治"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "尖沙咀麼地道男子捱雙層巴士撞　一度捲入車底　輕傷拒絕送院",
+          "summary": "晚上10時許，一輛雙層巴士沿尖沙咀麼地道行駛至摩地里交界準備左轉時撞到一名男途人，事主一度捲入車底，其後自行爬出，輕傷並拒絕送院。",
+          "time_hkt": "2026-12-26T23:04:05+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652185/尖沙咀麼地道男子捱雙層巴士撞-一度捲車底-輕傷拒絕送院"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226231011051-1226_00822_001.html"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/26/AP6b2fe14ee4b0769bc1d1b619.html"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "沙特稱攔截也門胡塞武裝導彈　碎片墜落利雅得導致兩死24傷",
+          "summary": "沙特民防部門表示，一枚也門胡塞武裝射向利雅得的巡航導彈被攔截後，碎片墜落首都地區，造成兩名女子死亡、24人受傷；胡塞武裝稱襲擊是回應沙特空襲，並揚言會繼續升級軍事行動。",
+          "time_hkt": "2026-12-26T22:43:11+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3652187/胡塞武裝導彈轟利雅得-攔截碎片致2死24傷"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "伊拉克真主旅警告民眾遠離美國駐巴格達大使館　當局加強首都安保",
+          "summary": "伊拉克什葉派民兵組織真主旅證實有成員被安全部隊拘捕，並要求美國駐巴格達大使館附近民眾撤離；內政部其後表示已指示安全單位在巴格達全境部署，加強保安。",
+          "time_hkt": "2026-12-26T21:37:17+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882939-20261226.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/26/AP6b2fdb40e4b0ab208cddb9d6.html"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/26/AP6b2fdbbce4b0769bc1d1b5ef.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "俄媒稱約20架美國軍機向佛羅里達州集結　當地距古巴最近約150公里",
+          "summary": "今日俄羅斯通訊社引述公開飛行數據報道，約20架美國空軍飛機包括加油機及運輸機從多座基地抵達佛羅里達州，當地與古巴最近距離約150公里，正值美國被指評估是否對古巴採取軍事行動。",
+          "time_hkt": "2026-12-26T22:30:54+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/26/AP6b2fdcb3e4b0ab208cddb9fd.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17473568"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "Livi Bank流動應用程式有異常活動　個人客戶轉數快功能暫停服務",
+          "summary": "數字銀行Livi Bank表示，12月25日發現流動應用程式出現有限度異常活動，目前無證據顯示有未經授權交易，基於網絡安全考慮已暫停個人客戶流動程式的轉數快功能，其他銀行服務不受影響。",
+          "time_hkt": "2026-12-26T21:55:04+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17473574-livi-bank%e6%b5%81%e5%8b%95%e6%87%89%e7%94%a8%e7%a8%8b%e5%bc%8f%e7%8f%be%e7%95%b0%e5%b8%b8%e6%b4%bb%e5%8b%95-%e8%bd%89%e6%95%b8%e5%bf%ab%e5%8a%9f%e8%83%bd%e6%9a%ab%e5%81%9c"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/財經/1071160/虛擬銀行livi-bank流動應用程式有異常活動-轉數快功能暫停服務"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
