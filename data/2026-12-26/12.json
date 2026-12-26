@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "hour": "12",
+  "updatedAt": "2026-12-26T11:55:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "政府擬修例強制48小時內通報資料外洩　議員稱時限屬「中間落墨」　關注罰則及中小企應付能力",
+          "summary": "政府提出修訂《私隱條例》，建議機構在個人資料外洩後48小時內必須通報並通知受影響市民，違者最高可罰800萬元或本地全年營業額一成；議員邱達根認為48小時屬合適的中間落墨，邵家輝則關注中小企能否在限期內完成通報。",
+          "time_hkt": "2026-12-26T08:33:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882886-20261226.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226095735784-1226_00822_001.html"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261226/s00001/1798255145217/%e6%94%bf%e5%ba%9c%e6%93%ac%e4%bf%ae%e4%be%8b%e5%bc%b7%e5%88%b6%e9%80%9a%e5%a0%b1%e8%b3%87%e6%96%99%e5%a4%96%e6%b3%84-%e8%ad%b0%e5%93%a1%e9%97%9c%e6%b3%a8%e7%bd%b0%e5%89%87%e6%af%94%e4%be%8b%e5%8f%8a%e4%b8%ad%e5%b0%8f%e4%bc%81%e9%9b%a3%e6%87%89%e4%bb%98"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/politics/3652011/網絡安全事故與精準詐騙湧現-議員促修例規管第三方數據安全並支援中小企"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425943/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E6%93%AC%E5%BC%B7%E5%88%B648%E5%B0%8F%E6%99%82%E9%80%9A%E5%A0%B1-%E9%82%B1%E9%81%94%E6%A0%B9%E7%A8%B1%E5%90%88%E9%81%A9-%E9%82%B5%E5%AE%B6%E8%BC%9D%E9%97%9C%E6%B3%A8%E4%B8%AD%E5%B0%8F%E4%BC%81%E8%83%BD%E5%8A%9B"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17470711-%e6%94%bf%e5%ba%9c%e6%93%ac%e4%bf%ae%e4%be%8b%e4%bf%8348%e5%b0%8f%e6%99%82%e5%85%a7%e9%80%9a%e5%a0%b1%e6%b4%a9%e6%bc%8f%e5%80%8b%e4%ba%ba%e8%b3%87%e6%96%99-%e8%ad%b0%e5%93%a1%e6%8c%87%e5%b1%ac"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "青朗公路私家車疑失控撞壆　52歲司機送院不治",
+          "summary": "昨日晚上8時許，一名52歲男子駕駛私家車沿青朗公路往元朗方向行駛，至荃灣近深井對開懷疑失控撞壆，昏迷送仁濟醫院，延至晚上9時33分證實死亡，死因有待驗屍。",
+          "time_hkt": "2026-12-26T08:28:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652000/青朗公路5旬男子駕車撞壆-昏迷送院亡"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226081820048-1226_00822_001.html"
+            },
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261226/s00001/1798251139805/%e9%9d%92%e6%9c%97%e5%85%ac%e8%b7%af%e7%a7%81%e5%ae%b6%e8%bb%8a%e5%a4%b1%e6%8e%a7%e6%92%9e%e7%9f%b3%e5%a3%86-%e4%ba%94%e6%97%ac%e7%94%b7%e5%8f%b8%e6%a9%9f%e9%99%b7%e6%98%8f%e8%bf%b7%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882885-20261226.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17470640-%e9%9d%92%e6%9c%97%e5%85%ac%e8%b7%af%e7%a7%81%e5%ae%b6%e8%bb%8a%e7%96%91%e5%a4%b1%e6%8e%a7%e6%92%9e%e5%a3%86-52%e6%ad%b2%e5%8f%b8%e6%a9%9f%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "京冀首條跨省地鐵今開通試運營　燕郊站37分鐘可達北京紅廟站",
+          "summary": "北京地鐵22號線今日首班車起開通試運營，全長約78公里，是京冀首條跨省域城市軌道交通線，由河北燕郊站到北京CBD的紅廟站約需37分鐘。",
+          "time_hkt": "2026-12-26T08:11:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261226/s00004/1798250287461/%e4%ba%ac%e5%86%80%e9%a6%96%e6%a2%9d%e8%b7%a8%e7%9c%81%e5%9c%b0%e9%90%b5%e4%bb%8a%e9%96%8b%e9%80%9a-%e6%b2%b3%e5%8c%97%e7%87%95%e9%83%8a%e7%ab%9937%e5%88%86%e9%90%98%e9%81%94%e5%8c%97%e4%ba%ac%e7%b4%85%e5%bb%9f%e7%ab%99"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/26/AP6b2f0cdfe4b0ab208cdda140.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3652034/京冀首條跨省地鐵今通車河北燕郊37分鐘直達北京CBD"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "美軍艦現身古巴外海　路透指近距離掠過郵輪　引軍事打擊憂慮",
+          "summary": "美古關係緊張之際，路透社核實一段12月24日拍攝的影片，顯示美國海軍遠征移動基地艦「赫歇爾·伍迪·威廉士號」出現在古巴科瓦魯比亞斯海灘外約12公里，並從郵輪旁掠過。",
+          "time_hkt": "2026-12-26T09:20:00+08:00",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60425961/%E7%BE%8E%E8%BB%8D%E8%89%A6%E7%8F%BE%E8%BA%AB%E5%8F%A4%E5%B7%B4%E5%A4%96%E6%B5%B7-%E8%B7%AF%E9%80%8F-%E8%BF%91%E8%B7%9D%E9%9B%A2%E6%8E%A0%E9%81%8E%E9%83%B5%E8%BC%AA%E5%BC%95%E8%BB%8D%E4%BA%8B%E6%89%93%E6%93%8A%E6%86%82%E6%85%AE-%E6%9C%89%E7%89%87"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "巴西一養老院發生火災　已致13人死亡",
+          "summary": "當地時間12月25日晚，巴西南部聖卡塔琳娜州貝盧港市一家養老院發生火災，消防部門表示已造成13人死亡，另有7人送院。",
+          "time_hkt": "2026-12-26T10:09:00+08:00",
+          "sources": [
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/26/AP6b2f223ae4b0ab208cdda453.html"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
