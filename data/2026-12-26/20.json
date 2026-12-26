@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-26",
+  "hour": "20",
+  "updatedAt": "2026-12-26T19:52:49+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "天文台下午4時30分發出霜凍警告　明早高地或新界內陸可能出現地面霜",
+          "summary": "天文台今日下午4時30分發出霜凍警告，提醒明早在高地或新界內陸可能出現地面霜，並預料明日市區最低氣溫約9度，新界及高地嚴寒。",
+          "time_hkt": "2026-12-26T16:32:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882913-20261226.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226163916188-1226_00822_001.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17472094-%e5%a4%a9%e6%b0%a3%ef%bd%9c%e9%9c%9c%e5%87%8d%e8%ad%a6%e5%91%8a%e7%94%9f%e6%95%88-%e5%91%a8%e6%97%a5%e6%97%a9%e4%b8%8a%e9%ab%98%e5%9c%b0%e6%96%b0%e7%95%8c%e5%85%a7%e9%99%b8%e6%88%96%e7%8f%be%e5%9c%b0"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "泰國總理阿努廷據報近日私人訪港　到沙田車公廟參拜",
+          "summary": "泰國總理阿努廷據報近日以私人身份訪港並到沙田車公廟參拜，他在社交平台上載的木雕祈福牌刻有中文名「陳錫堯」，其後轉往廣西桂林出席瀾湄合作領導人會議。",
+          "time_hkt": "2026-12-26T16:49:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882918-20261226.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17472111-%e6%b3%b0%e5%9c%8b%e7%b8%bd%e7%90%86%e9%98%bf%e5%8a%aa%e5%bb%b7%e6%93%9a%e5%a0%b1%e8%bf%91%e6%97%a5%e7%a7%81%e4%ba%ba%e8%a8%aa%e6%b8%af-%e5%88%b0%e6%b2%99%e7%94%b0%e8%bb%8a%e5%85%ac%e5%bb%9f%e5%8f%83"
+            },
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E5%9C%8B%E9%9A%9B/1071147/%E6%B3%B0%E5%9C%8B%E7%B8%BD%E7%90%86%E9%98%BF%E5%8A%AA%E5%BB%B7%E8%A8%AA%E6%B8%AF%E5%8F%83%E6%8B%9C%E8%BB%8A%E5%85%AC%E5%BB%9F-%E7%A5%88%E7%A6%8F%E7%89%8C%E5%88%BB%E4%B8%AD%E6%96%87%E5%90%8D-%E9%99%B3%E9%8C%AB%E5%A0%AF-%E6%9C%89%E7%89%87-"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "土瓜灣唯一大廈頂層單位垃圾桶起火　消防升雲梯灌救　無人受傷",
+          "summary": "今日下午5時58分，土瓜灣道66號唯一大廈頂層懷疑有垃圾桶起火，烈燄噴出窗外並冒出黑煙，消防架起雲梯灌救，約傍晚6時半救熄，事件中無人受傷。",
+          "time_hkt": "2026-12-26T18:25:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652137/%E5%9C%9F%E7%93%9C%E7%81%A3%E4%B8%8B%E9%84%89%E9%81%93%E5%A4%A7%E5%BB%88%E9%A0%82%E5%B1%A4%E9%99%B7%E7%81%AB%E6%B5%B7-%E7%83%88%E7%84%B0%E6%BF%83%E7%85%99%E8%A1%9D%E5%A4%A9-%E6%B6%88%E9%98%B2%E5%8D%87%E9%9B%B2%E6%A2%AF%E6%95%91%E7%86%84"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226183318567-1226_00822_001.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17472445-%e5%9c%9f%e7%93%9c%e7%81%a3%e5%94%af%e4%b8%80%e5%a4%a7%e5%bb%88%e9%a0%82%e5%b1%a4%e5%96%ae%e4%bd%8d%e8%b5%b7%e7%81%ab-%e6%b6%88%e9%98%b2%e7%81%8c%e6%95%91%e5%8d%8a%e5%b0%8f%e6%99%82%e6%95%91%e7%86%84"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882929-20261226.htm"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "聖誕長周末第二日截至下午4時　本港逾70萬人次出入境",
+          "summary": "聖誕節假期長周末第二日，截至今日下午4時本港共有逾70萬人次出入境，其中超過45.6萬人次為本港居民，出境方面港人約32.6萬人次，羅湖口岸人流最多。",
+          "time_hkt": "2026-12-26T18:08:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882926-20261226.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226181120432-1226_00822_001.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17472386-%e5%91%a8%e5%85%ad%e6%88%aa%e8%87%b3%e4%b8%8b%e5%8d%884%e6%99%82-%e6%9c%ac%e6%b8%af%e9%80%be70%e8%90%ac%e4%ba%ba%e6%ac%a1%e5%87%ba%e5%85%a5%e5%a2%83"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "北海道暴雪致航班取消　國泰往札幌航班轉降東京　約50名縱橫遊團友受影響",
+          "summary": "北海道暴風雪導致札幌逾60個航班取消、多條高速公路封閉，國泰CX584未能降落新千歲機場改飛東京羽田，約50名縱橫遊團友受影響，當地旅行團行程暫未受阻。",
+          "time_hkt": "2026-12-26T17:02:00+08:00",
+          "sources": [
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17472131-%e6%97%a5%e6%9c%ac%e6%9a%b4%e9%9b%aa%e5%9c%8b%e6%b3%b0%e5%be%80%e6%9c%ad%e5%b9%8c%e8%88%aa%e7%8f%ad%e9%9c%80%e8%bd%89%e9%99%8d%e6%9d%b1%e4%ba%ac-%e7%b4%8450%e7%b8%b1%e6%a9%ab%e9%81%8a%e5%9c%98"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/26/AP6b2fa53fe4b0769bc1d1b1c8.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882928-20261226.htm"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "剛果民主共和國本輪伊波拉疫情死亡人數超過7000人",
+          "summary": "剛果民主共和國本輪伊波拉疫情確診個案累計近14000宗，死亡人數超過7000人，個案死亡率超過五成，持續的暴力衝突亦阻礙防疫救援。",
+          "time_hkt": "2026-12-26T18:58:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882930-20261226.htm"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17472314-%e5%89%9b%e6%9e%9c%e4%bc%8a%e6%b3%a2%e6%8b%89%e7%96%ab%e6%83%85%e6%ad%bb%e4%ba%a1%e4%ba%ba%e6%95%b8%e8%b6%85%e4%b8%83%e5%8d%83%e4%ba%ba-%e7%a2%ba%e8%a8%ba%e7%97%85%e4%be%8b%e7%a0%b4%e8%90%ac%e5%ae%97"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "倉頡輸入法發明人朱邦復辭世　享年89歲",
+          "summary": "有「中文電腦之父」之稱的倉頡輸入法發明人朱邦復於12月25日凌晨安詳辭世，享年89歲；他在1976年完成倉頡輸入法，並於1982年放棄專利，公開供各界免費使用。",
+          "time_hkt": "2026-12-26T16:38:00+08:00",
+          "sources": [
+            {
+              "name": "am730",
+              "url": "https://www.am730.com.hk/%E4%B8%AD%E5%9C%8B/1071141/%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95%E7%99%BC%E6%98%8E%E4%BA%BA%E6%9C%B1%E9%82%A6%E5%BE%A9%E9%80%9D%E4%B8%96-%E4%BA%AB%E5%B9%B489%E6%AD%B2"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-china/3652122/%E5%80%89%E9%A0%A1%E4%B9%8B%E7%88%B6%E8%BC%B8%E5%85%A5%E6%B3%95%E7%99%BC%E6%98%8E%E8%80%85%E6%9C%B1%E9%82%A6%E5%BE%A989%E6%AD%B2%E8%BE%AD%E4%B8%96-%E8%A2%AB%E7%A8%B1%E7%82%BA%E3%80%8C%E4%B8%AD%E6%96%87%E9%9B%BB%E8%85%A6%E4%B9%8B%E7%88%B6%E3%80%8D"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226193202650-1226_00822_001.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
