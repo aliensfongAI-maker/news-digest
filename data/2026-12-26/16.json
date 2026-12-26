@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-26",
+  "hour": "16",
+  "updatedAt": "2026-12-26T16:00:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "海關羅湖管制站截查32歲本地男子　檢獲4隻懷疑受管制瀕危活龜",
+          "summary": "香港海關昨日在羅湖管制站出境大堂截查一名32歲本地男旅客，在其身上檢獲4隻懷疑受管制屬瀕危物種的活龜，估計市值約1.2萬元，案件已轉交漁護署跟進。",
+          "time_hkt": "2026-12-26T12:30:00+08:00",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600297.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882901-20261226.htm"
+            },
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226125126644-1226_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652083/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425977/"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/26/AP6b2f631fe4b0769bc1d1acb6.html"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17471427-%e7%be%85%e6%b9%96%e7%ae%a1%e5%88%b6%e7%ab%99%e6%88%aa%e6%9f%a5%e7%94%b7%e6%97%85%e5%ae%a2-%e6%b5%b7%e9%97%9c%e6%aa%a2%e7%8d%b24%e9%9a%bb%e7%96%91%e7%80%95%e5%8d%b1%e6%b4%bb%e9%be%9c"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "中半山馬己仙峽道的士疑失控撞壆　73歲司機一度被困　輕傷送院",
+          "summary": "今日下午1時18分，一輛的士沿馬己仙峽道往中環方向落斜，至近梅道時懷疑失控越過對面行車線撞向路旁石壆，73歲姓馮司機一度被困，手部輕傷送瑪麗醫院，並通過酒精測試。",
+          "time_hkt": "2026-12-26T13:23:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226132358130-1226_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652070/"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425994/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17471537-%e6%b8%af%e5%b3%b6%e5%8d%8a%e5%b1%b1%e9%a6%ac%e5%b7%b1%e4%bb%99%e5%b3%bd%e9%81%93%e7%9a%84%e5%a3%ab%e9%80%86%e7%b7%9a%e6%92%9e%e7%9f%b3%e5%a3%86-%e5%8f%b8%e6%a9%9f%e7%84%a1%e6%b3%95%e9%96%8b%e9%96%80"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "聖誕長假第二日截至上午10時　逾21.1萬人次出入境　港人出境逾10.3萬",
+          "summary": "踏入聖誕節假期第二日，截至今日上午10時本港出入境人次逾21.1萬，出境逾12.7萬人次，其中港人出境逾10.3萬人次，入境約8.4萬人次。",
+          "time_hkt": "2026-12-26T12:14:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226121458013-1226_00822_001.html"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425967/"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17471356-%e5%91%a8%e5%85%ad%e6%88%aa%e8%87%b3%e4%b8%8a%e5%8d%8810%e6%99%82-%e9%80%be21-1%e8%90%ac%e4%ba%ba%e6%ac%a1%e5%87%ba%e5%85%a5%e5%a2%83"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "元朗錦河路單位遭撬門爆竊　失50萬現金及勞力士錶、頸鏈等共值約百萬元財物",
+          "summary": "今日下午近2時，一名女子報案指其胞弟位於元朗錦田錦河路29號柏瓏的住所門鎖被撬毀，夾萬內約50萬港元現金、約值15萬元手錶、約值30萬元頸鏈及折合約5萬元外幣被盜，警方列作爆竊跟進。",
+          "time_hkt": "2026-12-26T14:59:00+08:00",
+          "sources": [
+            {
+              "name": "on.cc東網",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226145924890-1226_00822_001.html"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/breaking-news/3652089/"
+            }
+          ],
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "李在明宣布韓國啟動核動力潛艇建造程序　與美國協商引進潛艇燃料用濃縮鈾",
+          "summary": "韓國總統李在明今日在社交媒體宣布，韓國已啟動核動力潛艇建造程序，將落實相關預算並展開詳細設計；韓美正就從美國引進潛艇燃料用濃縮鈾的程序進行協商。",
+          "time_hkt": "2026-12-26T14:40:00+08:00",
+          "sources": [
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/26/AP6b2f614be4b0ab208cddad95.html"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/26/AP6b2f69e0e4b0769bc1d1ad69.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "博科聖地襲擊乍得巡邏部隊　軍方指56名官兵死亡、145人受傷",
+          "summary": "乍得軍方表示，博科聖地武裝分子於24日在靠近尼日利亞邊界的乍得湖地區發動攻擊，造成56名乍得官兵喪生、145人受傷，軍方並稱擊斃200名叛亂分子。",
+          "time_hkt": "2026-12-26T13:51:00+08:00",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aopl/202612260081.aspx"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "新西蘭南島山火最少19間房屋焚毀　600居民疏散　基督城進入緊急狀態",
+          "summary": "新西蘭緊急救援部門表示，南島基督城以西約12公里西梅爾頓附近一宗山火於聖誕節焚毀最少19間房屋，超過600人疏散，基督城市長宣布當地進入緊急狀態，暫未有傷亡報告。",
+          "time_hkt": "2026-12-26T13:59:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261226/s00005/1798263320575/%e6%96%b0%e8%a5%bf%e8%98%ad%e5%8d%97%e5%b3%b6%e5%b1%b1%e7%81%ab%e6%9c%80%e5%b0%9119%e6%88%bf%e5%b1%8b%e7%84%9a%e6%af%80-600%e5%b1%85%e6%b0%91%e7%96%8f%e6%95%a3-%e5%9f%ba%e7%9d%a3%e5%9f%8e%e9%80%b2%e5%85%a5%e7%b7%8a%e6%80%a5%e7%8b%80%e6%85%8b"
+            }
+          ],
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "美聯：年內二手註冊量百大私人屋苑中　49個已超越去年全年　港島南岸升約5.3倍",
+          "summary": "美聯物業指出，截至12月23日，今年二手註冊量最多的100個私人屋苑中，已有49個的註冊宗數超越去年全年，其中港島南岸年內錄得82宗，較去年全年增加約5.3倍。",
+          "time_hkt": "2026-12-26T12:35:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-property/3652047/"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "整體物業註冊約8.5萬宗超去年全年　創5年新高",
+          "summary": "樓市表現向好，整體物業註冊量上升，整體物業註冊約8.5萬宗，已超過去年全年，創5年新高。",
+          "time_hkt": "2026-12-26T14:51:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantp/20261226/1798270976158/%e6%95%b4%e9%ab%94%e7%89%a9%e6%a5%ad%e8%a8%bb%e5%86%8a%e7%b4%848-5%e8%90%ac%e5%ae%97%e8%b6%85%e5%8e%bb%e5%b9%b4%e5%85%a8%e5%b9%b4-%e5%89%b55%e5%b9%b4%e6%96%b0%e9%ab%98"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "螞蟻百靈推新AI開源模型Ling-3.3-flash",
+          "summary": "內媒報道，螞蟻集團研發的開源人工智能模型螞蟻百靈今日正式發布，並開源新一代Ling-3.3-flash。",
+          "time_hkt": "2026-12-26T15:19:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://finance.mingpao.com/fin/instantf/20261226/1798269695701/%e8%9e%9e%e8%9f%bb%e7%99%be%e9%9d%88%e6%8e%a8%e6%96%b0ai%e9%96%8b%e6%ba%90%e6%a8%a1%e5%9e%8bling-3-3-flash"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ]
+}
