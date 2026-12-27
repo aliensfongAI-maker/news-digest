@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "hour": "08",
+  "updatedAt": "2026-12-27T08:00:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "天文台截至上午7時錄得最低氣溫8.8度　入冬以來最低紀錄　7時15分發出強烈季候風信號",
+          "summary": "強烈冬季季候風影響廣東沿岸，天文台表示截至今日上午7時本港錄得最低氣溫8.8度，刷新入冬以來最低紀錄，並於早上7時15分發出強烈季候風信號，預料吹偏北強風，寒冷天氣警告及霜凍警告同時生效。",
+          "time_hkt": "2026-12-27T07:40:00+08:00",
+          "sources": [
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227074010"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3652243/天氣截至上午7時-天文台錄得最低氣溫88度-是入冬以來最低紀錄"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882959-20261227.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882960-20261227.htm"
+            },
+            {
+              "name": "Yahoo新聞",
+              "url": "https://hk.news.yahoo.com/天氣報告-今早錄得入冬以來最低氣溫-注意保暖-231425148.html"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "美國佛羅里達州聖彼得斯堡住宅懷疑兇殺案　3名兒童及1名女子死亡",
+          "summary": "美國佛羅里達州聖彼得斯堡一座住宅發生懷疑兇殺案，警方接獲一名男子報案聲稱殺害家人，到場發現3名兒童及1名成年女子因刀傷死亡，另有2名兒童受傷，涉案男子其後情況穩定。",
+          "time_hkt": "2026-12-27T04:28:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882954-20261227.htm"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227045001"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/realtime-world/3652250/美國佛州公寓女子及3兒童遭刺死-男子報警稱殺害家人後自殺重傷"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "哈馬斯證實約旦河西岸領導層成員阿維維死於以軍空襲",
+          "summary": "哈馬斯證實組織在約旦河西岸的領導層成員沙基卜·阿維維，在以軍對加沙城的空襲中身亡；以軍與以色列國家安全總局早前亦稱打擊了一名哈馬斯高級成員。",
+          "time_hkt": "2026-12-27T04:37:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm"
+            },
+            {
+              "name": "新城財經",
+              "url": "https://metrohk.com.hk/國際/哈馬斯證實約旦河西岸領導死於以軍空襲-4b212f"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/27/AP6b3046ece4b0ab208cddbe4f.html"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227072453"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "headline": "以軍稱真主黨參謀長比拉爾·阿布伊薩在黎巴嫩空襲中很可能已身亡",
+          "summary": "以色列國防軍表示，黎巴嫩真主黨參謀長比拉爾·阿布伊薩在以軍空襲黎巴嫩山區的行動中很可能已身亡，但仍待最終確認。",
+          "time_hkt": "2026-12-27T04:43:00+08:00",
+          "sources": [
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227044319"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "headline": "特拉維夫支持內塔尼亞胡的示威者與警方衝突　多名警員受傷",
+          "summary": "以色列特拉維夫有支持內塔尼亞胡的示威者與警方發生衝突，防暴警察使用震撼彈，數以百計示威者衝破路障走上主要公路，多名警員受傷。",
+          "time_hkt": "2026-12-27T07:19:00+08:00",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "headline": "波蘭稱一架懷疑俄羅斯無人機闖入領空後在東南部墜毀",
+          "summary": "波蘭副總理兼國防部長表示，一架懷疑俄羅斯無人機闖入波蘭領空後在東南部墜毀，暫無人員傷亡，初步調查顯示可能受烏克蘭電子戰干擾影響。",
+          "time_hkt": "2026-12-27T05:48:00+08:00",
+          "sources": [
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227054839"
+            }
+          ],
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}
