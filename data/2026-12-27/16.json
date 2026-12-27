@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-27",
+ "hour": "16",
+ "updatedAt": "2026-12-27T15:55:36+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "數字辦：AI效能提升組促成首批涉13部門30個效能提升項目　近20個已推出",
+     "summary": "數字政策辦公室表示，由政務司副司長帶領、去年10月成立的AI效能提升組，至今已促成首批涉及13個部門的30個效能提升項目，涵蓋運輸牌照、康體設施、食物業牌照等範疇，當中接近20個已經推出，餘下項目將於明年陸續落地。",
+     "time_hkt": "2026-12-27T12:00:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122600248.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882979-20261227.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600650/%E2%80%8BAI%E6%95%88%E8%83%BD%E6%8F%90%E5%8D%87%E7%B5%84%E4%B8%A8%E4%BF%83%E6%88%90%E9%A6%96%E6%89%B930%E9%A0%85%E7%9B%AE+%E5%85%B6%E4%B8%AD20%E9%A0%85%E7%9B%AE%E5%B7%B2%E7%B6%93%E6%8E%A8%E5%87%BA"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17475142-%e6%95%b8%e5%ad%97%e8%be%a6%ef%bc%9aai%e6%95%88%e8%83%bd%e6%8f%90%e5%8d%87%e7%b5%84%e4%bf%83%e6%88%9013%e9%83%a8%e9%96%8030%e9%a0%85%e7%9b%ae-%e8%bf%9120%e5%80%8b%e5%b7%b2%e6%8e%a8%e5%87%ba"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "羅湖懲教所一名37歲女還押在囚人士　於公立醫院因病不治",
+     "summary": "羅湖懲教所一名37歲女還押在囚人士本月16日因身體不適送往公立醫院，留院期間情況惡化，延至今日早上9時03分證實不治；她今年因販運危險藥物罪被還押，懲教署已通知警方，死因裁判法庭將進行死因研訊。",
+     "time_hkt": "2026-12-27T12:58:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700317.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227131432424-1227_00822_001.html"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882983-20261227.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "聖誕假期結束現返港潮　港珠澳大橋珠海口岸往香港方向車龍逾500米　候檢逾40分鐘",
+     "summary": "聖誕節假期今日結束，港珠澳大橋珠海口岸往香港方向下午出現返港車龍，出境港澳方向車龍超過500米、屬極度高峰，候檢時間超過40分鐘；運輸署呼籲駕駛私家車經大橋返港的市民預留充裕交通時間。",
+     "time_hkt": "2026-12-27T15:04:00+08:00",
+     "sources": [
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3652326/%E8%81%96%E8%AA%95%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B%E5%A1%9E%E7%88%86-%E5%9B%9E%E6%B8%AF%E8%BB%8A%E9%BE%8D%E9%95%B7500%E7%B1%B3-%E9%9C%80%E7%AD%89%E9%80%BE40%E5%88%86%E9%90%98%E9%81%8E%E9%97%9C%E5%B1%AC%E6%A5%B5%E5%BA%A6%E9%AB%98%E5%B3%B0"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426198/%E8%81%96%E8%AA%95%E8%BF%94%E6%B8%AF%E9%AB%98%E5%B3%B0-%E6%8C%81%E7%BA%8C%E6%9B%B4%E6%96%B0-18%E8%90%AC%E4%BA%BA%E6%AC%A1%E6%97%A9%E4%B8%8A%E9%81%8E%E9%97%9C-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E6%A9%8B%E8%BC%AA%E5%80%9940%E5%88%86%E9%90%98"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882987-20261227.htm"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "北都辦：今年北都迎來飛躍發展　明年將加快推動土地建設",
+     "summary": "北部都會區統籌辦事處總結今年發展，指9個新發展區全面開動、多間企業陸續進駐，《北部都會區發展條例》年內通過並刊憲；展望明年，北都辦會加快推動土地建設，並加強對外聯繫。",
+     "time_hkt": "2026-12-27T12:44:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/local/2666188"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600654/%E5%8C%97%E9%83%A8%E9%83%BD%E6%9C%83%E5%8D%80%E4%B8%A8%E5%8C%97%E9%83%BD%E8%BE%A6%3A%E6%98%8E%E5%B9%B4%E5%8A%A0%E5%BF%AB%E6%8E%A8%E5%8B%95%E5%9C%9F%E5%9C%B0%E5%BB%BA%E8%A8%AD+%E5%8A%A0%E5%BC%B7%E5%B0%8D%E5%A4%96%E8%81%AF%E7%B9%AB"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882985-20261227.htm"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "日本神戶一巴士撞上公寓樓　致約15人受傷",
+     "summary": "當地時間今日上午，日本兵庫縣神戶市垂水區一輛巴士衝上路肩並撞上附近公寓樓入口，造成約15人受傷，其中2人送院，相關部門正調查事故原因。",
+     "time_hkt": "2026-12-27T12:05:00+08:00",
+     "sources": [
+      {
+       "name": "香港文匯報",
+       "url": "https://www.wenweipo.com/a/202612/27/AP6b308e70e4b0ab208cddc690.html"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
