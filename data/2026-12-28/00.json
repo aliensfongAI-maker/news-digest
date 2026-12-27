@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-28",
+ "hour": "00",
+ "updatedAt": "2026-12-27T23:57:05+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "慈雲山慈康邨單位疑電暖水袋充電短路起火　七旬夫婦吸入濃煙不適送院　約100人疏散",
+     "summary": "慈雲山慈康邨康健樓一個單位晚上近8時發生火警，單位內74歲及72歲夫婦吸入濃煙不適，清醒送伊利沙伯醫院治理；初步調查相信電暖水袋在充電期間懷疑短路過熱起火，約100人自行疏散，暫無證據顯示涉及刑事成分。",
+     "time_hkt": "2026-12-27T20:24:32+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227202432825-1227_00822_001.html"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426293/%E6%85%88%E9%9B%B2%E5%B1%B1%E6%85%88%E5%BA%B7%E9%82%A8%E7%96%91%E9%9B%BB%E6%9A%96%E6%B0%B4%E8%A2%8B%E8%B5%B7%E7%81%AB-%E5%A4%AB%E5%A9%A6%E5%90%B8%E6%BF%83%E7%85%99%E4%B8%8D%E9%81%A9%E9%80%81%E9%99%A2-%E9%80%BE%E7%99%BE%E4%BA%BA%E7%96%8F%E6%95%A3"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3652419/%E6%85%88%E9%9B%B2%E5%B1%B1%E6%85%88%E5%BA%B7%E9%82%A8%E5%96%AE%E4%BD%8D%E7%81%AB%E8%AD%A6-%E5%A4%AB%E5%A9%A6%E5%90%B8%E5%85%A5%E6%BF%83%E7%85%99%E4%B8%8D%E9%81%A9%E9%80%81%E9%99%A2-%E7%96%91%E9%9B%BB%E6%9A%96%E6%B0%B4%E8%A2%8B%E5%85%85%E9%9B%BB%E6%9C%9F%E9%96%93%E7%9F%AD%E8%B7%AF%E8%B5%B7%E7%81%AB"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883018-20261227.htm"
+      },
+      {
+       "name": "香港文匯報",
+       "url": "https://www.wenweipo.com/a/202612/27/AP6b311904e4b0ab208cddd242.html"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17477420-%e6%85%88%e9%9b%b2%e5%b1%b1%e6%85%88%e5%ba%b7%e9%82%a8%e5%96%ae%e4%bd%8d%e8%b5%b7%e7%81%ab-%e5%a4%ab%e5%a9%a6%e7%96%91%e5%90%b8%e5%85%a5%e6%bf%83%e7%85%99%e4%b8%8d%e9%81%a9%e9%80%81%e4%bc%8a%e9%99%a2"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/local/2666231"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "聖誕長周末最後一日　截至晚上9時本港逾109萬人次出入境",
+     "summary": "聖誕節假期長周末最後一日，截至晚上9時本港有超過109萬人次出入境，其中入境66萬4千多人次、港人佔51萬2千多人次，出境42萬9千多人次；入境港人最多經羅湖口岸，其次是深圳灣口岸。",
+     "time_hkt": "2026-12-27T22:36:21+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883019-20261227.htm"
+      },
+      {
+       "name": "香港文匯報",
+       "url": "https://www.wenweipo.com/a/202612/27/AP6b31299ee4b0ab208cddd36b.html"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17477435-%e8%81%96%e8%aa%95%e9%95%b7%e5%91%a8%e6%9c%ab%e6%9c%80%e5%be%8c%e4%b8%80%e6%97%a5-%e8%87%b3%e6%99%9a%e4%b8%8a9%e6%99%82%e6%9c%ac%e6%b8%af%e5%87%ba%e5%85%a5%e5%a2%83%e9%80%be109%e8%90%ac%e4%ba%ba"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600788/"
+      },
+      {
+       "name": "無綫新聞",
+       "url": "https://news.tvb.com/tc/1214030-%E8%81%96%E8%AA%95%E7%AF%80%E6%88%AA%E8%87%B3%E6%99%9A%E4%B8%8A9%E6%99%82%E9%80%BE66%E8%90%AC%E4%BA%BA%E6%AC%A1%E5%85%A5%E5%A2%83%E9%AB%98%E9%90%B5%E8%A5%BF%E4%B9%9D%E9%BE%8D%E7%AB%99%E6%8A%B5%E6%B8%AF%E5%B1%A4%E4%BA%BA%E6%B5%81%E7%B5%A1%E7%B9%B9%E4%B8%8D%E7%B5%95"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "喀麥隆首都雅溫得演唱會發生人踩人　死亡人數增至至少21人",
+     "summary": "非洲喀麥隆首都雅溫得一個體育場周六晚上舉行法國饒舌歌手演唱會，估計約1.5萬人在場，群眾互相踐踏，當地報道指死亡人數增至至少21人。",
+     "time_hkt": "2026-12-27T21:19:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666222"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600764/"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "伊朗總統：雖面臨敵人多重施壓　但仍堅定前行確保物資供應",
+     "summary": "伊朗總統佩澤希齊揚在議會表示，敵人封鎖海上航線並限制陸路交通，導致石油出口陷入癱瘓，但伊朗仍堅定前行，確保各項物資供應。",
+     "time_hkt": "2026-12-27T20:34:05+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883004-20261227.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600762/"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17476932-%e4%bc%8a%e6%9c%97%e7%b8%bd%e7%b5%b1%e4%bd%a9%e6%be%a4%e5%b8%8c%e9%bd%8a%e6%8f%9a%ef%b9%95%e6%95%b5%e4%ba%ba%e5%b0%81%e9%8e%96%e8%b2%bf%e6%98%93%e9%80%9a%e9%81%93-%e4%bc%8a%e6%9c%97%e4%bb%8d%e7%a2%ba"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
