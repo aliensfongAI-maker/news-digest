@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-27",
+  "hour": "12",
+  "updatedAt": "2026-12-27T12:00:00+08:00",
+  "sections": [
+    {
+      "id": "local",
+      "title": "本地／香港",
+      "items": [
+        {
+          "headline": "政府社區藥房計劃逾600人完成配對　料明年首季可到場覆配藥物",
+          "summary": "醫務衞生局表示，社區藥房計劃啟動近兩個月，截至本月中已有逾600名病人完成配對，預計明年首季會有首批病人到社區藥房覆配藥物，並會陸續將計劃擴展至全港18區。",
+          "time_hkt": "2026-12-27T10:45:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261227/s00001/1798339202770/%e9%86%ab%e8%a1%9b%e5%b1%80-%e9%80%be600%e4%ba%ba%e5%b7%b2%e9%85%8d%e5%b0%8d%e7%a4%be%e5%8d%80%e8%97%a5%e6%88%bf-%e6%96%99%e6%98%8e%e5%b9%b4%e9%a6%96%e5%ad%a3%e6%9c%89%e7%97%85%e4%ba%ba%e8%a6%86%e9%85%8d%e8%97%a5%e7%89%a9"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882973-20261227.htm"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3652282/社區藥房政府指啟動近兩月-逾600病人已完成配對-"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/27/AP6b30870ae4b0769bc1d1bad1.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4600646/社區藥房丨逾600病人完成配對+料下季首批病人覆配藥物"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227112657"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "國際",
+      "items": [
+        {
+          "headline": "古巴國家主席稱不會投降　美國多名國會議員警告華府勿對古巴發動軍事打擊",
+          "summary": "古巴國家主席迪亞斯卡內爾表示古巴清楚面臨的挑戰和可能遭受侵略的危險，強調不會投降；美國多名國會議員則警告政府不要對古巴發動軍事打擊，指國會沒有授權相關軍事行動。",
+          "time_hkt": "2026-12-27T09:11:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882970-20261227.htm"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/27/AP6b307259e4b0ab208cddc3a4.html"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/current/article/4600645/美擬向古巴動武+古巴:不會投降+也不會措手不及"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227091148"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227114711"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "日本北海道岩內町火災　多棟建築物起火　5人失蹤",
+          "summary": "日本北海道岩內町當地時間今日凌晨約1時發生火災，由一棟住宅蔓延至附近多棟建築，共有5棟建築物起火，火勢其後受控，但仍有5人失聯，消防及相關部門繼續搜尋。",
+          "time_hkt": "2026-12-27T10:07:00+08:00",
+          "sources": [
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227100747"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-global",
+      "title": "財經（全球）",
+      "items": [
+        {
+          "headline": "內地首11月規模以上工業企業利潤增14.8%　11月按年增長放緩至4.9%",
+          "summary": "國家統計局公布，今年首11個月全國規模以上工業企業利潤按年增長14.8%，增速較首10個月的16%回落；其中11月份按年增長4.9%，較10月份的20.1%明顯放緩，電子行業利潤則受人工智能需求帶動按年增長1倍。",
+          "time_hkt": "2026-12-27T09:57:00+08:00",
+          "sources": [
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/macroeconomics/3652279/中國首11月規模以上工業企業利潤增148-AI帶動電子行業倍賺"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/china/article/4600640/中國經濟丨首11月工業企業利潤增14.8%"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227095739"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "高盛料今年存儲晶片價格暴漲約3倍　預計2028年轉跌",
+          "summary": "高盛發表報告表示，今年全球存儲晶片價格受人工智能數據中心需求帶動急升約300%，但預計2028年隨新增產能釋放轉為周期性下跌，對通脹的推升作用亦會減弱。",
+          "time_hkt": "2026-12-27T08:11:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4600637/大行報告丨高盛:今年存儲晶片價格飊3倍+2028年料下跌"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227081124"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-hk",
+      "title": "財經（香港）",
+      "items": [
+        {
+          "headline": "陳茂波：今年經濟表現勝預期　明年外圍環境仍充滿變數　會以底線思維管理風險",
+          "summary": "財政司司長陳茂波在網誌表示，在中央支持及各界努力下，今年經濟表現勝於預期，首三季實質本地生產總值按年增長5.1%，全年增長預測上調至4.8%；明年是回歸三十周年，外圍環境仍充滿變數，當局會以底線思維做好準備、管理好風險。",
+          "time_hkt": "2026-12-27T10:29:00+08:00",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/政情/60426174/陳茂波-2027年外圍環境充滿變數-以底線思維管理好風險"
+            },
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/hongkong/article/4600644/陳茂波:新一年夥各界把握機遇拓市場+為港發展開啟新篇章"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/27/AP6b307ea0e4b0769bc1d1b9fe.html"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227105406"
+            },
+            {
+              "name": "巴士的報",
+              "url": "https://www.bastillepost.com/hongkong/article/17474661-陳茂波：全年經濟增長預測上調至4-8-展望新一年再"
+            }
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技",
+      "items": [
+        {
+          "headline": "SK海力士完成HBM4E開發並啟動量產",
+          "summary": "南韓晶片商SK海力士宣布已完成下一代人工智能超高性能DRAM產品HBM4E的開發，並啟動量產8層堆疊、32GB規格，以配合客戶對容量和堆疊層數的需求轉變。",
+          "time_hkt": "2026-12-27T09:19:00+08:00",
+          "sources": [
+            {
+              "name": "信報",
+              "url": "https://www.hkej.com/instantnews/international/article/4600642/AI晶片丨SK海力士完成超高性能DRAM新品開發+啟動量產"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227091943"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "headline": "吉利星座07組衛星成功發射　一期72顆衛星部署完成",
+          "summary": "中國在山東海陽附近海域用捷龍三號運載火箭成功發射吉利星座07組衛星，衛星進入預定軌道；至此吉利星座一期規劃的72顆衛星全部部署完成，可實現除南北極外的全球地表通信覆蓋。",
+          "time_hkt": "2026-12-27T09:48:00+08:00",
+          "sources": [
+            {
+              "name": "明報",
+              "url": "https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261227/s00004/1798336935040/%e5%90%89%e5%88%a9%e6%98%9f%e5%ba%a707%e7%b5%84%e8%a1%9b%e6%98%9f%e6%88%90%e5%8a%9f%e7%99%bc%e5%b0%84"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/27/AP6b306a6de4b0ab208cddc2bf.html"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227094841"
+            },
+            {
+              "name": "新城廣播",
+              "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261227113252"
+            }
+          ],
+          "rank": 2
+        }
+      ]
+    }
+  ]
+}
