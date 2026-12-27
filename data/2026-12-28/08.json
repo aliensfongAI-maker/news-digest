@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-28",
+ "hour": "08",
+ "updatedAt": "2026-12-28T07:53:56+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "昂船洲奇力碇泊處41歲內地男船員貨船上暈倒　送院後證實死亡",
+     "summary": "今日凌晨1時許，警方接報指昂船洲以南奇力碇泊處一艘貨船上有男船員暈倒；救援人員到場後將昏迷的41歲姓黃內地船員送往律敦治醫院，其後證實死亡，案件列作送院時死亡跟進，死因有待驗屍確定。",
+     "time_hkt": "2026-12-28T06:18:03+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228061803518-1228_00822_001.html"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/突發/60426335/奇力碇泊處41歲內地男船員貨船上暈倒-昏迷送院惜不治"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "特朗普稱不會簽署收緊晶片出口管制法案　斥嚴重損害美中關係　惟未否決或於元旦自動生效",
+     "summary": "美國總統特朗普表示不會簽署收緊晶片出口管制的《出口管制現代化法案》，指法案沒有必要並會嚴重損害美中關係；他沒有表明會否決，這項獲國會參眾兩院一致通過的法案預計於明年元旦自動成為法律。",
+     "time_hkt": "2026-12-28T06:00:14+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228060014686-1228_00822_001.html"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600902/"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/realtime-world/3652513/特朗普突拒簽晶片出口管制法案-斥嚴重損害美中關係-惟無否決或元旦自動生效"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60426334/特朗普拒簽署ai晶片管制法案-但未行使否決權-法案元旦生效"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666246"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "塞爾維亞總統選舉　「學生名單」宣布化學教授薩伊契奇勝出　官方結果未公布",
+     "summary": "塞爾維亞總統選舉投票結束後，兩個月前勝出國會選舉的公民團體「學生名單」宣布，其推舉的65歲貝爾格萊德大學化學教授薩伊契奇勝出，並稱得票約86.6%；官方結果尚未公布，前總統武契奇領導的進步黨抵制今次選舉，投票率偏低。",
+     "time_hkt": "2026-12-28T04:50:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666241"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261228/bkn-20261228050905096-1228_00992_001.html"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883032-20261228.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600897/"
+      },
+      {
+       "name": "TVB",
+       "url": "https://news.tvb.com/tc/1214079-獲學生名單推舉化學教授薩伊契奇勝出塞爾維亞總統選舉"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "古巴國家主席稱不希望但亦不懼怕戰爭　特朗普指有機會「解放」古巴",
+     "summary": "古巴國家主席迪亞斯卡內爾表示，古巴不希望但亦不懼怕發生戰爭，將不惜一切代價捍衛主權；美國總統特朗普則指對古巴製造無人機與導彈感到不滿，認為美國有機會解放古巴，但拒絕談論是否動武。",
+     "time_hkt": "2026-12-28T05:22:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666243"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666245"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "據報美國副總統萬斯與財長貝森特致函伊朗倡直接談判　德黑蘭尚未回應",
+     "summary": "據報美國副總統萬斯與財長貝森特本月初致函伊朗，提議舉行直接談判以避免局勢升級，並要求德黑蘭在數日內建立直接聯繫；伊朗方面表示尚未回應。",
+     "time_hkt": "2026-12-28T07:14:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666248"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4600896/"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  }
+ ]
+}
