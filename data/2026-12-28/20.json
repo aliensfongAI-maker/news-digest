@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-28",
+ "hour": "20",
+ "updatedAt": "2026-12-28T20:00:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "飛鵝山道芙蓉泌村護土牆倒塌　一名40多歲工人被泥石壓倒死亡",
+     "summary": "沙田飛鵝山道芙蓉泌村下午約5時有護土牆在工程期間倒塌，5名工人中一名40多歲工人被泥石壓倒，救出後昏迷並在現場證實死亡，勞工處正調查意外原因。",
+     "time_hkt": "2026-12-28T17:52:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426631/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E8%AD%B7%E5%9C%9F%E7%89%86%E5%B7%A5%E7%A8%8B%E6%9C%9F%E9%96%93%E7%96%91%E6%9C%89%E6%B3%A5%E7%9F%B3%E5%A1%8C%E4%B8%8B-%E4%B8%80%E7%94%B7%E5%B7%A5%E9%81%AD%E5%A3%93%E4%BD%8F%E7%95%B6%E5%A0%B4%E6%AD%BB%E4%BA%A1"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883141-20261228.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17481975"
+      },
+      {
+       "name": "南華早報",
+       "url": "https://www.scmp.com/news/hong-kong/society/article/3379568/worker-killed-mud-and-rocks-bury-him-during-hong-kong-retaining-wall-works"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "荃葵青下午電壓驟降　消防接21宗困升降機及4宗火警鐘鳴響報告",
+     "summary": "中電表示，下午約4時15分葵涌一組132千伏輸電線路懷疑受第三方工程干擾，引致短暫電壓驟降但供電沒有中斷；消防處指荃灣、葵涌、青衣及梨木樹一帶共接獲21宗有人被困升降機及4宗火警鐘鳴響報告。",
+     "time_hkt": "2026-12-28T16:52:00+08:00",
+     "sources": [
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3652719/"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426589/"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883143-20261228.htm"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/local/2666349"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "食環署元旦起展開「方圓行動」打擊網購包裹阻街　違規不再另作警告",
+     "summary": "食環署宣布明年1月1日起在全港各區展開「方圓行動」，打擊網購包裹阻街，對違規阻街行為不再另作警告並依法執法；九龍城先導試點截至本月23日已發出8張定額罰款通知書。",
+     "time_hkt": "2026-12-28T18:20:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800512.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883148-20261228.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60426671/"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "上周增5宗社區感染退伍軍人病　衞防中心稱屬散發個案",
+     "summary": "衞生防護中心公布上星期錄得5宗社區感染退伍軍人病，涉及4男1女、年齡介乎54至92歲，全部有長期病患，初步調查屬散發個案；今年截至前日累計204宗，多於去年的167宗。",
+     "time_hkt": "2026-12-28T17:49:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883139-20261228.htm"
+      },
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800470.htm"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "孟加拉流亡前總理哈西娜試圖回國被拒入境　稱會再嘗試",
+     "summary": "流亡印度的孟加拉前總理哈西娜周一抵達印孟邊境，但被拒進入孟加拉，她表示邊境閘門被鐵鏈鎖上並有貨櫃阻擋，並揚言會再嘗試回國。",
+     "time_hkt": "2026-12-28T17:16:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426632/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+      },
+      {
+       "name": "中央社",
+       "url": "https://www.cna.com.tw/news/aopl/202612280193.aspx"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "美軍打擊古巴後美股期貨下跌　道指期貨跌129點、納指期貨跌1.2%",
+     "summary": "美國宣布對古巴發動精準打擊後，美股期貨下跌，香港經濟日報報道道指期貨跌129點、納指期貨跌1.2%，市場同時關注即將生效的晶片出口管制法案。",
+     "time_hkt": "2026-12-28T16:58:00+08:00",
+     "sources": [
+      {
+       "name": "香港經濟日報",
+       "url": "https://inews.hket.com/article/4247146/"
+      },
+      {
+       "name": "Yahoo財經",
+       "url": "https://hk.finance.yahoo.com/news/%E5%8F%A4%E5%B7%B4%E9%81%87%E8%A5%B2%E5%85%BC%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8D%B3%E5%B0%87%E7%94%9F%E6%95%88-%E7%B4%8D%E6%8C%87%E6%9C%9F%E8%B2%A8%E8%B7%8C%E9%80%BE350%E9%BB%9E-%E9%9F%93%E8%82%A1%E8%B7%8C2-%E8%B6%8A%E5%8D%97%E8%82%A1%E5%B8%82%E6%95%B4%E5%90%88vni%E8%B7%8C1-3-084248234.html"
+      },
+      {
+       "name": "中央社",
+       "url": "https://www.cna.com.tw/news/afe/202612280216.aspx"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "港股低收313點結束5連升　恒指報22383點　科指跌逾3%",
+     "summary": "港股結束5個交易日升勢，恒生指數收市報22383點，跌313點，跌幅1.38%，主板成交額近1577億元；科技指數跌穿3500點，收報3495點，跌幅3.48%，晶片及人工智能相關股份大跌。",
+     "time_hkt": "2026-12-28T16:33:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883127-20261228.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17481314"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/stock-market/3652541/"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "本港11月出口按年升43.3%　連續22個月錄得雙位數增長",
+     "summary": "政府統計處公布，本港11月出口按年升43.3%，升幅較10月收窄但仍連續22個月錄得雙位數增長，進口按年升36.9%；政府指增長受人工智能相關電子產品出口帶動，惟增速或受高基數影響放緩。",
+     "time_hkt": "2026-12-28T16:48:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883128-20261228.htm"
+      },
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800305.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17481341"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "渣打個別市場網上及手機銀行服務曾短暫受阻　稱屬技術問題與保安無關",
+     "summary": "渣打表示，由於技術問題，個別市場部分網上及手機銀行服務今日較早時曾短暫受阻，大部分服務已陸續恢復，初步調查顯示事件與保安無關。",
+     "time_hkt": "2026-12-28T18:03:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883151-20261228.htm"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/society/3652748/"
+      },
+      {
+       "name": "經濟通",
+       "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=push&newsid=20261228606"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  }
+ ]
+}
