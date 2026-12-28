@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-29",
+ "hour": "08",
+ "updatedAt": "2026-12-29T07:58:13+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "大埔廣安大廈停電逾20小時　3層老人院過百長者捱夜　供電仍無期",
+     "summary": "大埔運頭街廣安大廈昨日上午8時許發生嚴重停電，全座大廈電力中斷超過20小時，工程人員仍在搶修且未能確定復電時間；大廈內橫跨三層的安老院舍逾百名長者在寒冷天氣下摸黑捱夜，暖氣、熱水及照明無法正常運作。",
+     "time_hkt": "2026-12-29T05:04:54+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "聯合國安理會應中俄要求　今日召開緊急會議討論美國對古巴動武",
+     "summary": "針對美國對古巴發動軍事攻擊，聯合國安理會應中國和俄羅斯要求，將於當地時間12月29日上午10時召開緊急會議，討論美國對古巴動武問題。",
+     "time_hkt": "2026-12-29T05:56:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666406"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60426726/美軍襲古巴-聯合國安理會應中俄要求-29日召開緊急會議"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "美國聯邦航空局延長古巴相關空域飛行限制　多家航空公司取消或繞飛",
+     "summary": "美國聯邦航空局因應美軍在哈瓦那的持續軍事活動帶來飛行安全風險，將相關空域飛行限制延長至美東時間周二上午9時；除獲豁免或緊急情況外，美國航空公司及營運商不得在哈瓦那飛行情報區內飛行，多家航空公司已取消航班或調整航線。",
+     "time_hkt": "2026-12-29T05:27:29+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60426721/美軍襲古巴-faa延長對哈瓦那禁飛令-美多家航空公司取消班機"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883194-20261229.htm"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2666410"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "美股三大指數收市下跌　道指跌57點　納指跌近0.4%　地緣政局不穩",
+     "summary": "美股三大指數收市下跌，美國對古巴發動軍事打擊加劇地緣政治不確定性；道指收報50481點，跌57點，跌幅0.1%，納指報25090點，跌96點，跌幅近0.4%，標普500指數報7418點，跌11點，跌幅近0.2%。",
+     "time_hkt": "2026-12-29T05:23:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/finance/2666405"
+      },
+      {
+       "name": "新城廣播",
+       "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261229055310"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4601988/"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883196-20261229.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "美元上升拖累金價跌逾1%　現貨金失守3600美元",
+     "summary": "金價跌逾1%，受美元上升及市場預期聯儲局未來一年將加息拖累；現貨金失守每盎司3600美元，一度跌至3581美元水平，紐約2月期金收市報每盎司3603.1美元，跌幅約1.2%。",
+     "time_hkt": "2026-12-29T04:40:26+08:00",
+     "sources": [
+      {
+       "name": "新城廣播",
+       "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261229044026"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883192-20261229.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "油價曾受美國襲擊古巴消息刺激升逾1%　最終收市下跌",
+     "summary": "美國襲擊古巴軍事設施後，國際油價一度升逾1%，其後回落收市；紐約期油收報每桶79.89美元，跌1.04美元，跌幅近1.3%，倫敦布蘭特期油收報90.15美元，跌65美仙，跌幅0.7%。",
+     "time_hkt": "2026-12-29T04:20:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/finance/2666402"
+      },
+      {
+       "name": "新城廣播",
+       "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261229051210"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883191-20261229.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "港股ADR與本港收市比較個別發展　滙控ADR跌0.3%　友邦升逾0.7%",
+     "summary": "港股美國預託證券與本港收市比較個別發展，滙控ADR較本港收市跌0.3%，友邦升逾0.7%，阿里巴巴ADR升約0.5%，京東則跌約0.5%。",
+     "time_hkt": "2026-12-29T06:17:53+08:00",
+     "sources": [
+      {
+       "name": "新城廣播",
+       "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261229061753"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883198-20261229.htm"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "美國國防部把中國晶片商長鑫存儲從中國軍方企業黑名單移除",
+     "summary": "美國國防部在《聯邦公報》公布，把中國動態隨機存取記憶體晶片製造商長鑫存儲從認定協助中國軍方的企業清單中移除，並援引聯邦上訴法院8月一項裁決；國防部表示此決定不影響未來以額外或補充理由再次將該公司列入名單。",
+     "time_hkt": "2026-12-29T06:54:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/china/2666409"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229070821510-1229_00822_001.html"
+      },
+      {
+       "name": "新城廣播",
+       "url": "https://www.metroradio.com.hk/news/details.aspx?NewsId=20261229072726"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
