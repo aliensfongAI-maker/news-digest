@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-28",
+ "hour": "16",
+ "updatedAt": "2026-12-28T16:00:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "緬甸總統敏昂萊明日起訪港兩日　李家超周三在禮賓府會面",
+     "summary": "緬甸聯邦共和國總統敏昂萊將於明日抵港，進行為期兩日的正式訪問，行政長官李家超將於星期三在禮賓府與他會面。",
+     "time_hkt": "2026-12-28T12:08:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883080-20261228.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4601057/"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17479585"
+      },
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800225.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "運輸署成立一站式協調辦公室　加快短期租約停車場應用自動泊車系統",
+     "summary": "運輸署今日成立一站式協調辦公室，協調跨部門加快審批短期租約停車場應用自動泊車系統；馬鞍山保泰街及慈雲山樂華街兩個停車場預計2027年投入服務，提供約440個泊車位。",
+     "time_hkt": "2026-12-28T14:00:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883104-20261228.htm"
+      },
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122700384.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4601091/"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "入境處「智通行」明年1月4日起於港珠澳大橋推行　私家車司機乘客過關毋須下車",
+     "summary": "入境處於港珠澳大橋香港口岸推出「智通行」先導計劃，已登記的跨境私家車明年1月4日起，司機和乘客過關時毋須下車或出示證件，透過人面識別系統約20秒完成通關。",
+     "time_hkt": "2026-12-28T15:05:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883112-20261228.htm"
+      },
+      {
+       "name": "TVB",
+       "url": "https://news.tvb.com/tc/1214141-%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B%E6%99%BA%E9%80%9A%E8%A1%8C%E5%85%88%E5%B0%8E%E8%A8%88%E5%8A%83%E6%98%8E%E5%B9%B41%E6%9C%884%E6%97%A5%E5%95%9F%E7%94%A8%E5%90%88%E8%B3%87%E6%A0%BC%E6%97%85%E5%AE%A2%E5%85%8D%E4%B8%8B%E8%BB%8A%E9%80%9A%E9%97%9C"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4601105/"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "的士今日起強制安裝行車記錄系統　車廂錄影錄音保留30日後自動刪除",
+     "summary": "強制的士安裝行車記錄系統的法例今日起生效，的士續牌年檢或新車首次登記前須裝妥運輸署認可系統，記錄車廂內外情況、錄音及行車位置，車上錄影保留30天後自動刪除。",
+     "time_hkt": "2026-12-28T13:20:00+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228132017502-1228_00822_001.html"
+      }
+     ],
+     "rank": 4
+    },
+    {
+     "headline": "連接西九文化區和大角咀沿海行人通道今日開放　步行約15分鐘",
+     "summary": "連接西九文化區和大角咀的沿海行人通道今日開放，全長約950米，市民沿海旁往來兩地步行約需15分鐘，毋須再繞道並橫過多條馬路。",
+     "time_hkt": "2026-12-28T15:51:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800306.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228151104742-1228_00822_001.html"
+      },
+      {
+       "name": "TVB",
+       "url": "https://news.tvb.com/tc/1214120-%E9%80%A3%E6%8E%A5%E8%A5%BF%E4%B9%9D%E6%96%87%E5%8C%96%E5%8D%80%E8%88%87%E5%A4%A7%E8%A7%92%E5%92%80%E5%85%A8%E6%96%B0%E8%A1%8C%E4%BA%BA%E9%80%9A%E9%81%93%E4%BB%8A%E6%97%A5%E8%B5%B7%E9%96%8B%E6%94%BE"
+      }
+     ],
+     "rank": 5
+    },
+    {
+     "headline": "陳國基稱聖誕3日假期約54萬人次旅客訪港　料除夕口岸非常繁忙",
+     "summary": "政務司司長陳國基表示，過去3日聖誕節假期訪港旅客共約54萬人次，按年增加20%；入境處預計除夕夜大量旅客來港，深圳灣口岸改為通宵運作，羅湖口岸延長至元旦日凌晨3時。",
+     "time_hkt": "2026-12-28T15:34:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883116-20261228.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17480760"
+      }
+     ],
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "特朗普稱美軍已對古巴發動精確打擊　指摧毀哈瓦那港軍事設施及無人機導彈項目",
+     "summary": "美國總統特朗普表示，美軍已對古巴發動精確打擊，摧毀哈瓦那港的軍事設施和海軍造船廠，以及古巴的進攻性無人機和導彈項目，並稱行動完全成功，若古巴反擊將遭遇更嚴厲打擊。",
+     "time_hkt": "2026-12-28T15:25:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883115-20261228.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4601106/"
+      },
+      {
+       "name": "TVB",
+       "url": "https://news.tvb.com/tc/1214147-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E8%BB%8D%E8%A5%B2%E5%8F%A4%E5%B7%B4%E7%A0%B4%E5%A3%9E%E5%93%88%E7%93%A6%E9%82%A3%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD%E8%AD%A6%E5%91%8A%E5%8F%8D%E6%93%8A%E5%B0%87%E6%9B%B4%E7%8C%9B%E7%83%88%E5%9B%9E%E6%87%89"
+      },
+      {
+       "name": "BBC中文",
+       "url": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "杭州上城區私家車疑失控撞向行人　多人被撞飛倒地受傷",
+     "summary": "浙江省杭州市上城區學士路與延安路交界，一輛私家車周一下午懷疑失控撞向過路行人，多人受傷倒地；杭州警方指已到場處置，有傷者送院。",
+     "time_hkt": "2026-12-28T14:23:00+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228142342654-1228_00822_001.html"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "外交部：美晶片出口管制法案損人害己　促停止將經貿問題政治化否則必反制",
+     "summary": "外交部發言人毛寧表示，美國加強管制先進人工智能晶片出口的法案損人害己、不得人心，中方再次敦促美方停止將經貿和科技問題政治化、武器化，否則必將堅決反制。",
+     "time_hkt": "2026-12-28T15:43:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883117-20261228.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "日股低收約0.5%　日經跌297點失守6萬點",
+     "summary": "東京股市下跌，日經指數收市報59947點，跌297點，跌幅0.49%，失守6萬點關口。",
+     "time_hkt": "2026-12-28T14:43:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883108-20261228.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4601099/"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17480363"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "港燈元旦起平均淨電費每度電176.2仙　3人住戶月減約11元",
+     "summary": "港燈公布2027年供電價目表，1月平均淨電費為每度電176.2仙，較本月下調2.2%；以每月用電275度的3人住宅客戶為例，淨電費將為388元，較本月減少11元。",
+     "time_hkt": "2026-12-28T14:31:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883105-20261228.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228142720395-1228_00822_001.html"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17480318"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "新世界發展：尖沙咀兩大K11項目今年銷售額合共按年增長32%",
+     "summary": "新世界發展表示，尖沙咀K11 MUSEA及K11 Art Mall今年人流及銷售雙雙創開業以來新高，銷售額合共按年增長32%，K11 Art Mall過去兩年出租率保持100%。",
+     "time_hkt": "2026-12-28T12:33:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883087-20261228.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261228/bkn-20261228121328045-1228_00842_001.html"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17479945"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "精實測控延遲全球發售及上市計劃　認購款項周三退還",
+     "summary": "珠海精實測控技術宣布，經考慮現行市況等因素，決定延遲進行全球發售及在聯交所主板上市，認購款項將於本周三退還；公司原定本周三上市，最高集資約4.2億元。",
+     "time_hkt": "2026-12-28T14:41:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883106-20261228.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/announcement/article/4601048/"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "啟德零售館今年租戶銷售額增長約45%　受惠盛事經濟與社區消費",
+     "summary": "啟德體育園表示，受惠全年國際級體育賽事、大型演唱會及啟德發展區住宅陸續入伙，今年啟德零售館租戶零售銷售額按年增長約45%，過去3個月平日客流亦錄得雙位數增長。",
+     "time_hkt": "2026-12-28T13:35:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883098-20261228.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/hongkong/article/4601090/"
+      }
+     ],
+     "rank": 4
+    },
+    {
+     "headline": "許正宇：香港要由國際資金「必經之路」成為「必選之地」　黃金中央清算系統明年首季啟用",
+     "summary": "財庫局局長許正宇表示，黃金中央清算及結算系統將於明年首季啟用，以人民幣計價、實物交割的黃金期貨計劃下半年推出，並指香港要由國際資金的「必經之路」成為「必選之地」。",
+     "time_hkt": "2026-12-28T13:21:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883096-20261228.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17480030"
+      }
+     ],
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "新加坡率先刑事起訴Megaspeed　涉違反打擊洗錢法律並捲入輝達晶片醜聞",
+     "summary": "新加坡對科技公司超速國際（Megaspeed）提出刑事起訴，該公司被控兩項違反打擊洗錢法律的罪名，成為全球首個起訴該公司的國家；美國正調查其涉嫌協助將輝達晶片運往中國。",
+     "time_hkt": "2026-12-28T12:43:00+08:00",
+     "sources": [
+      {
+       "name": "BBC中文",
+       "url": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "Anthropic被揭購買書籍掃描後銷毀　爭議引發內地企業抵制",
+     "summary": "Anthropic被揭購買絕版書掃描後銷毀，引起爭議；報道指內地官媒抨擊，並陸續有內地企業作出反制，至少7家中企抵制。",
+     "time_hkt": "2026-12-28T13:12:00+08:00",
+     "sources": [
+      {
+       "name": "TVB",
+       "url": "https://news.tvb.com/tc/1214136-Anthropic%E6%8D%B2%E5%85%A5%E9%8A%B7%E6%AF%80%E6%9B%B8%E7%B1%8D%E7%88%AD%E8%AD%B0%E8%A7%B8%E7%99%BC%E5%85%A7%E5%9C%B0%E5%AE%98%E5%AA%92%E6%8A%A8%E6%93%8A%E9%99%B8%E7%BA%8C%E6%9C%89%E5%85%A7%E5%9C%B0%E4%BC%81%E6%A5%AD%E5%8F%8D%E5%88%B6"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
