@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-30",
+ "hour": "00",
+ "updatedAt": "2026-12-30T00:01:54+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "葵涌邨映葵樓單位起火　疑尿袋短路焚床　約200人疏散無人傷",
+     "summary": "葵涌邨映葵樓一個單位晚上起火，消防處晚上7時45分接報，約200名居民自行疏散；消防初步相信單位內一個俗稱「尿袋」的行動電源先起火，再燒著床褥，事件中無人受傷。",
+     "time_hkt": "2026-12-29T20:38:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427083/%E8%91%B5%E6%B6%8C%E9%82%A8%E6%98%A0%E8%91%B5%E6%A8%93%E5%96%AE%E4%BD%8D%E8%B5%B7%E7%81%AB-%E7%96%91-%E5%B0%BF%E8%A2%8B-%E7%9F%AD%E8%B7%AF%E7%84%9A%E5%BA%8A-%E7%B4%84200%E4%BA%BA%E7%96%8F%E6%95%A3"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "警聯入境處東九龍打擊黑工　12名內地男女涉違反逗留條件被捕",
+     "summary": "警方聯同入境處在東九龍展開代號「冠軍」的反非法勞工聯合行動，突擊搜查多個罪案黑點，拘捕9男3女共12名內地人，涉嫌違反逗留條件，全部被扣留調查。",
+     "time_hkt": "2026-12-29T22:52:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427108/%E8%AD%A6%E8%81%AF%E5%85%A5%E5%A2%83%E8%99%95%E6%9D%B1%E4%B9%9D%E9%BE%8D%E6%89%93%E6%93%8A%E9%BB%91%E5%B7%A5-12%E5%85%A7%E5%9C%B0%E7%94%B7%E5%A5%B3%E6%B6%89%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6%E8%A2%AB%E6%8D%95"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "聯合國安理會就古巴局勢召開緊急會議　古特雷斯譴責美國軍事打擊違反國際法",
+     "summary": "聯合國秘書長古特雷斯在安理會就美國打擊古巴召開的緊急會議上，譴責有關軍事打擊違反國際法，並指聯合國憲章禁止威脅或使用武力危害他國領土完整或政治獨立。",
+     "time_hkt": "2026-12-29T23:08:00+08:00",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "孟加拉前總理哈西娜回國受阻後動亂　死亡人數升至至少17人",
+     "summary": "孟加拉當局表示，被罷黜前總理哈西娜周一試圖從印度回國失敗後引發的暴力衝突，死亡人數已升至至少17人，當局大規模拘捕，包括一名曾任國會議員的前國家板球隊長。",
+     "time_hkt": "2026-12-29T22:51:00+08:00",
+     "sources": [
+      {
+       "name": "南華早報",
+       "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+      },
+      {
+       "name": "民視新聞網",
+       "url": "https://www.ftvnews.com.tw/news/detail/2026C29W0678"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "尼日利亞中部貨車翻側　造成41死71傷",
+     "summary": "尼日利亞中部尼日爾州一輛載有112人的貨車周一清晨失控翻側，造成41人死亡、71人受傷，當局正調查事故原因，有消息指涉事車輛剎車系統故障。",
+     "time_hkt": "2026-12-29T20:28:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883287-20261229.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "美股初段變動不大　道指早段靠穩　納指偏軟",
+     "summary": "美股周二早段個別發展但變動不大，道指靠穩微升，納指及標普500指數偏軟；香港01指市場對古巴局勢反應溫和，並因美國針對中國的晶片出口限制措施即將生效，納指早段偏軟。",
+     "time_hkt": "2026-12-29T23:23:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427110/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%97%A9%E6%AE%B5%E9%9D%A0%E7%A9%A9-%E7%B4%8D%E6%8C%87%E5%81%8F%E8%BB%9F"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883306-20261229.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "國資委：將指導央企開展常態化穩市工作　包括加大回購增持力度",
+     "summary": "國務院國資委表示，將指導中央企業開展常態化穩市工作，包括加大回購增持力度，並指導中國誠通、中國國新和具備條件的央企用好股票回購增持貸款。",
+     "time_hkt": "2026-12-29T20:30:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883294-20261229.htm"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "谷歌證實測試環境遭入侵　兩款現役Gemini模型程式碼被複製",
+     "summary": "Google表示，攻擊者在12月24日及25日闖入一個存放Gemini模型的獨立雲端測試環境，複製了兩款已對外開放的Gemini模型程式碼，暫未見客戶、用戶或訓練資料被存取。",
+     "time_hkt": "2026-12-29T22:17:00+08:00",
+     "sources": [
+      {
+       "name": "鏈新聞 ABMedia",
+       "url": "https://abmedia.io/google-gemini-model-code-stolen-breach"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "馬斯克、奧爾特曼等五名AI企業負責人　同意2月9日出席美國國會AI安全聽證會",
+     "summary": "據《紐約時報》報道，SpaceX的馬斯克、OpenAI的奧爾特曼、Meta的朱克伯格、Google的皮查伊及Anthropic的阿莫代伊，已同意2月9日出席美國眾議院能源和商業委員會，就人工智能安全等問題接受質詢。",
+     "time_hkt": "2026-12-29T23:25:00+08:00",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
