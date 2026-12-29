@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-29",
+ "hour": "16",
+ "updatedAt": "2026-12-29T15:58:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "政府成立大學城建設及發展委員會　陳國基任主席　標誌北都大學城進入新里程",
+     "summary": "政府宣布成立由政務司司長陳國基擔任主席的「大學城建設及發展委員會」，並在轄下設立專家小組，統籌協調各方資源，確保北都大學城按計劃高質高效推進。",
+     "time_hkt": "2026-12-29T12:23:41+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.news.gov.hk/chi/2026/12/20261229/20261229_122341_295.html"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883241-20261229.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/政情/60426828/北都大學城籌建組升格為委員會-陳國基任主席-確保高效推進"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229151603581-1229_00822_001.html"
+      },
+      {
+       "name": "點新聞",
+       "url": "https://www.dotdotnews.com/a/202612/29/AP6b3341b0e4b0769bc1d1e7ce.html"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "大埔廣安大廈停電逾一日　今午回復電力　升降機仍暫停運作",
+     "summary": "大埔運頭街廣安大廈昨日上午8時許停電超過一日，經工程人員搶修後，今日午間約12時住戶及商戶回復電力，惟升降機仍暫停運作；部分需使用醫療儀器的安老院長者已轉送其他院舍。",
+     "time_hkt": "2026-12-29T12:00:00+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229050454547-1229_00822_001.html"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "李強晤緬甸總統敏昂萊　指願加強在地區和國際事務中溝通協調",
+     "summary": "國務院總理李強在廣西桂林會見來華出席瀾湄合作領導人會議的緬甸總統敏昂萊，表示中方願與緬方高質量共建「一帶一路」，並希望緬方加大力度打擊網賭電詐。",
+     "time_hkt": "2026-12-29T13:19:03+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883243-20261229.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60426932/敏昂萊訪華-中緬加深一帶一路合作-李強冀加大力度打擊網賭電詐"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "馬克龍批美國襲擊古巴　特朗普反嘲對方快下台：先管好法國大革命",
+     "summary": "法國總統馬克龍批評美國襲擊古巴，美國總統特朗普反唇相譏，稱對方快將下台，應先處理法國自身問題。",
+     "time_hkt": "2026-12-29T13:19:15+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60426836/馬克龍批美國襲擊古巴-特朗普反嘲對方快下台-先管好法國大革命"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "李強晤柬埔寨首相洪瑪奈　指願與柬方更緊密團結協作",
+     "summary": "國務院總理李強與來華出席瀾湄合作領導人會議的柬埔寨首相洪瑪奈會面，表示中方願與柬方加強戰略溝通，推進基礎設施、經貿及打擊電信網絡犯罪等合作。",
+     "time_hkt": "2026-12-29T14:11:09+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883246-20261229.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "沙特王子旗下王國控股減持12隻股份　涉阿里、騰訊、Meta等　套現約20億美元",
+     "summary": "沙特王子阿爾瓦利德旗下王國控股出售包括阿里巴巴、騰訊、Meta、花旗及Uber等12家國際公司的部分股權，套現約20億美元。",
+     "time_hkt": "2026-12-29T15:37:33+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/財經快訊/60426927/沙特王子投資旗艦減持12個股-涉阿里-騰訊-meta-等-套現160億"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/stock-market/3653013/「中東股神」兼沙特王子沽股套20億美元-包括阿里、騰訊、Meta及Uber等股份"
+      },
+      {
+       "name": "香港經濟日報",
+       "url": "https://inews.hket.com/article/4247799/沙特王子旗下王國控股減持花旗、Meta、阿里京東等12家國際巨頭　套現逾150億元"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "日股升逾1%　日經以全日高位收市報60755點",
+     "summary": "東京股市上升，日經指數以全日高位收市，報60755點，升808點，升幅1.35%。",
+     "time_hkt": "2026-12-29T14:45:17+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883248-20261229.htm"
+      },
+      {
+       "name": "經濟通",
+       "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=2026122945"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "滬深股市收市上升　上證升0.25%　網絡安全股受捧",
+     "summary": "滬深股市收市上升但升幅有限，上證綜合指數收報3562點，升8點，升幅0.25%；深證成份指數報10317點，升42點，升幅0.42%，網絡安全等股份上升。",
+     "time_hkt": "2026-12-29T15:40:07+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm"
+      },
+      {
+       "name": "經濟通",
+       "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261229796"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "恒指半日升218點　重上22600點　聯想及智譜升逾8%",
+     "summary": "港股反彈，恒生指數中午收市報22602點，升218點，升幅近1%，半日主板成交額逾744億元；聯想集團升逾8%，智譜升近9%，金融及地產股亦造好。",
+     "time_hkt": "2026-12-29T12:17:04+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883234-20261229.htm"
+      },
+      {
+       "name": "am730",
+       "url": "https://www.am730.com.hk/article/1071522"
+      },
+      {
+       "name": "香港經濟日報",
+       "url": "https://inews.hket.com/article/4247555/【港股市況】恒指半日升218點　聯想造好升8%　智譜反彈近9%、MINIMAX升3%（不斷更新）"
+      },
+      {
+       "name": "AASTOCKS",
+       "url": "https://www.aastocks.com/tc/stocks/analysis/stock-aafn-con/00981/AAFN/NOW.1561358/hk-stock-news"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "銀娛恒隆等擬明年上半年實行證券無紙化",
+     "summary": "多家上市公司接獲通知，確認成為無紙證券市場制度下參與證券的法定期限；銀河娛樂計劃明年4月9日實行無紙化，恒隆地產和恒隆集團則分別擬於5月31日及6月1日實行。",
+     "time_hkt": "2026-12-29T13:08:49+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883240-20261229.htm"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/stock-market/3652997/銀娛、恒隆及中電等接通知-明年4月至6月需實施證券無紙化"
+      },
+      {
+       "name": "香港經濟日報",
+       "url": "https://inews.hket.com/article/4247711/【證券無紙化】銀娛及恒隆系等5間公司　明年上半年實施證券無紙化"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "理大建成150公里高速量子加密網絡　連接紅磡至屯門數據中心",
+     "summary": "香港理工大學量子技術研究院宣布，與中國移動香港及香港寬頻合作，建成橫跨香港東西、全長150公里的高速量子晶片加密網絡，並稱可在真實網絡環境抵禦人工智能帶來的加密威脅。",
+     "time_hkt": "2026-12-29T11:53:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4602117/理大建成150公里高速量子加密網絡"
+      },
+      {
+       "name": "unwire",
+       "url": "https://unwire.hk/2026/12/29/polyu-hong-kong-150-km-quantum-network/tech-secure/"
+      },
+      {
+       "name": "香港經濟日報",
+       "url": "https://news.hket.com/article/4247764/網絡安全｜理大研發高速量子加密晶片　真實網絡使用可抵禦AI威脅"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "數碼港招聘博覽下月舉行　提供逾三千職位　四分一與AI相關",
+     "summary": "數碼港互動招聘博覽將於下月舉行，Meta、京東等逾60間機構提供逾3000個職位空缺，當中約四分一與人工智能相關。",
+     "time_hkt": "2026-12-29T12:07:44+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883233-20261229.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17486288-數碼港互動招聘博覽下月舉行-meta京東等逾60間機構提供逾3000職位"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
