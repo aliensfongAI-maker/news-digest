@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-29",
+ "hour": "20",
+ "updatedAt": "2026-12-29T19:59:10+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "飛鵝山斜坡倒塌事故　警方拘17人　公司董事涉誤殺　另通緝兩名股東",
+     "summary": "飛鵝山芙蓉泌村私人斜坡倒塌致死案中，警方至今拘捕17人，包括一名49歲公司董事涉嫌誤殺及僱用不可合法受僱的人，並正通緝另外兩名股東；屋宇署指涉事斜坡屬違例工程，暫認為事故涉及人為倒塌。",
+     "time_hkt": "2026-12-29T16:22:57+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60426914/%E9%A3%9B%E9%B5%9D%E5%B1%B1%E5%B7%A5%E5%82%B7-%E8%AD%A6%E6%8B%9817%E4%BA%BA%E5%8C%85%E6%8B%AC%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E6%B6%89%E8%AA%A4%E6%AE%BA%E7%AD%89-%E6%AD%A3%E9%80%9A%E7%B7%9D%E5%8F%A6%E5%85%A9%E8%82%A1%E6%9D%B1"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883272-20261229.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229170005190-1229_00822_001.html"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4602506"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17488189"
+      },
+      {
+       "name": "點新聞",
+       "url": "https://www.dotdotnews.com/a/202612/29/AP6b337742e4b0769bc1d1ebf8.html"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "保安局推出「口岸通」2.0　引入實時影像及AI評估過關情況",
+     "summary": "保安局推出一站式過關資訊平台「口岸通」2.0，加入各陸路管制站實時影像，並利用人工智能評估過關情況，協助市民及旅客掌握人流車流、選擇管制站及錯峰出行。",
+     "time_hkt": "2026-12-29T16:00:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900211.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883263-20261229.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4602210"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17487654"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "無業漢冒認宏福苑災民騙取援助金　官斥乘亂謀財　判囚10周",
+     "summary": "一名無業漢冒認宏福苑災民騙取約1萬元援助金，案件中被告認罪，官斥其乘亂謀財、添煩添亂，判囚10周。",
+     "time_hkt": "2026-12-29T16:56:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427075/%E6%9B%BE%E9%80%8F%E9%81%8E%E9%BB%83%E7%A2%A7%E5%AC%8C%E8%81%AF%E7%B5%A1%E9%97%9C%E6%84%9B%E9%9A%8A-%E7%84%A1%E6%A5%AD%E6%BC%A2%E6%89%AE%E5%AE%8F%E7%A6%8F%E8%8B%91%E7%81%BD%E6%B0%91%E9%A8%99%E6%8F%B4%E5%8A%A9%E9%87%91-%E5%9B%9A10%E5%91%A8"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17488422"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "公營醫療收費改革推行一年成效顯著　醫療費用減免受惠人數大增",
+     "summary": "醫管局表示，公營醫療收費改革首階段實施接近一年，成效顯著，醫療費用減免潛在受惠人數由約90萬人增至約200萬人，並加強對貧、急、重、危病人的保障。",
+     "time_hkt": "2026-12-29T19:00:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900535.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883289-20261229.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4602821"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "英外相指未見美國打擊古巴符合國際法的證據　稱英國無法支持行動",
+     "summary": "英國外相表示，未見美國對古巴軍事打擊符合國際法的證據，英國政府無法支持有關行動。",
+     "time_hkt": "2026-12-29T17:17:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4602527"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "斯洛伐克總理晤普京　稱反對歐俄之間豎起新鐵幕",
+     "summary": "俄羅斯總統普京在克里姆林宮會見斯洛伐克總理菲佐，菲佐表示願與俄方對話，並反對在歐洲與俄羅斯之間豎起新的鐵幕。",
+     "time_hkt": "2026-12-29T18:55:08+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883282-20261229.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "王毅稱2027年將做大國關係穩定維護者及國家利益捍衛者",
+     "summary": "外交部長王毅在北京出席國際形勢與中國外交研討會，盤點全年外交工作，並表示2027年將做大國關係穩定的維護者及國家利益的捍衛者。",
+     "time_hkt": "2026-12-29T19:39:08+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883285-20261229.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "在岸人民幣收市升120點子　創近3周新高",
+     "summary": "在岸人民幣收市報6.6722元兌1美元，上升120點子，創近3周新高；市場人士認為中間價偏強，預料短期人民幣保持穩中偏強。",
+     "time_hkt": "2026-12-29T16:53:31+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883280-20261229.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17487790"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "恒指收市升112點報22496點　聯想及金融股撐市",
+     "summary": "港股反彈但尾段升幅收窄，恒生指數收市報22496點，升112點或0.5%，聯想集團升逾7%，重磅金融股亦造好。",
+     "time_hkt": "2026-12-29T16:12:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883264-20261229.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/stock/article/4602215"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261229/bkn-20261229092009485-1229_00842_001.html"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17487632"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "金管局罰圓幣錢包140萬元　指未達打擊洗錢及恐怖分子集資最低準則",
+     "summary": "金融管理專員對圓幣錢包科技有限公司違反《支付系統及儲值支付工具條例》作出紀律處分，因其未符合打擊洗錢及恐怖分子資金籌集措施的最低準則，罰款140萬元。",
+     "time_hkt": "2026-12-29T17:10:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900470.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883279-20261229.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/hongkong/article/4602370"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261229/bkn-20261229175236810-1229_00842_001.html"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "K11 MUSEA聖誕客流按年升16%創新高　旅客消費按年增逾1.2倍",
+     "summary": "新世界旗下K11 MUSEA表示，聖誕期間客流量按年上升16%，創開業以來新高，旅客消費按年增加約1.2倍。",
+     "time_hkt": "2026-12-29T18:24:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427040/k11-musea%E8%81%96%E8%AA%95%E5%AE%A2%E6%B5%81%E6%8C%89%E5%B9%B4%E5%8D%8716-%E5%89%B5%E6%96%B0%E9%AB%98-%E6%97%85%E5%AE%A2%E6%B6%88%E8%B2%BB%E5%A2%9E1-2%E5%80%8D"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261229/bkn-20261229180118020-1229_00842_001.html"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17488475"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "中電以約2.8億港元出售內地最後一項燃煤資產組合",
+     "summary": "中電控股公布以接近2.42億元人民幣、約2.8億港元，向北京國電出售所持國華合營企業全部30%權益，交易完成後集團在內地不再持有燃煤發電業務權益。",
+     "time_hkt": "2026-12-29T17:36:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883283-20261229.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261229/bkn-20261229172956836-1229_00842_001.html"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/announcement/article/4602507"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17488017"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "明德醫院網站部分病人資料遭未經授權存取　衞生署要求四周內交報告",
+     "summary": "衞生署表示，明德醫院網站內部分病人個人資料曾於12月27日遭未經授權存取，涉及姓名、身份證及電話號碼等，署方已展開調查並要求院方四周內提交詳細報告。",
+     "time_hkt": "2026-12-29T17:10:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883271-20261229.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427015/%E6%98%8E%E5%BE%B7%E9%86%AB%E9%99%A2%E7%B6%B2%E7%AB%99%E7%97%85%E4%BA%BA%E8%B3%87%E6%96%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E8%A1%9E%E7%94%9F%E7%BD%B2%E8%A6%81%E6%B1%82%E5%9B%9B%E5%91%A8%E5%85%A7%E4%BA%A4%E5%A0%B1%E5%91%8A"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229171728848-1229_00822_001.html"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4602432"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17487973"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "「監管沙盒X」兩款無人機首亮相　最高載重400公斤",
+     "summary": "低空經濟「監管沙盒X」在大嶼山梅窩示範兩款首次亮相的無人機，包括最高載重量達400公斤的重型垂直起降貨運航空器，以及可將淤泥由坪洲吊運至梅窩的高載荷無人機。",
+     "time_hkt": "2026-12-29T16:33:54+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883265-20261229.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17487717"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "政府公布簡化申請營辦低軌衞星牌照審批安排　明年初實施",
+     "summary": "政府公布簡化申請營辦低軌衞星牌照審批安排，發牌模式由「一對牌對一衞星」改為「一對牌對一星座」，相關簡化流程將於明年初實施。",
+     "time_hkt": "2026-12-29T17:00:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900394.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883275-20261229.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4602408"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "數字辦推出「智企理」數碼企業身份平台　具企業身分認證及數碼簽署功能",
+     "summary": "數字政策辦公室正式推出企業版「智方便」——「智企理」數碼企業身份平台，提供企業身分認證、數碼簽署、預填表格等功能，初期透過商會及機構以邀請碼安排合資格企業註冊。",
+     "time_hkt": "2026-12-29T16:25:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900214.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883266-20261229.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/hongkong/article/4602267"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  }
+ ]
+}
