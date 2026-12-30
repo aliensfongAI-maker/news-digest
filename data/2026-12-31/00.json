@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-31",
+ "hour": "00",
+ "updatedAt": "2026-12-31T00:01:49+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "地政總署確認飛鵝山芙蓉泌村構築物為違規寮屋　已取消登記　不排除收回地段",
+     "summary": "發展局表示，飛鵝山芙蓉泌村斜坡倒塌致命意外後，地政總署確認土地上的構築物為違規已登記寮屋，已向業權人發出警告信並取消登記編號，不排除重收有關地段；規劃署若確認有違例發展，會勒令業權人中止。",
+     "time_hkt": "2026-12-30T21:34:35+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883435-20261230.htm"
+      },
+      {
+       "name": "有線新聞",
+       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/540857/"
+      },
+      {
+       "name": "香港文匯報",
+       "url": "https://www.wenweipo.com/a/202612/30/AP6b351e54e4b0ab208cde301d.html"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "香港歷來最大型無人機匯演紅磡新海濱上演　5000架無人機點亮維港",
+     "summary": "紅磡新海濱晚上舉行香港歷來最大型無人機光影匯演，首次動用5000架無人機，以中華文化瑰寶為主題展示千里江山圖等圖案，元旦日表演更會加入煙火元素。",
+     "time_hkt": "2026-12-30T20:53:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883442-20261230.htm"
+      },
+      {
+       "name": "Now新聞",
+       "url": "https://news.now.com/home/local/player?newsId=675090"
+      },
+      {
+       "name": "有線新聞",
+       "url": "https://www.i-cable.com/%e6%96%b0%e8%81%9e%e8%b3%87%e8%a8%8a/540854/"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "粉嶺和泰街住宅單位淪地下竹館　警檢3張電動麻雀枱　16人被捕",
+     "summary": "大埔警區人員今日下午突擊搜查粉嶺和泰街一個住宅單位，搗破一個懷疑非法賭檔，檢獲3張電動麻雀枱、一批賭具及約3000元賭款，拘捕16名年齡介乎44歲至73歲的本地男女。",
+     "time_hkt": "2026-12-30T23:36:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427530/%E7%B2%89%E5%B6%BA%E4%BD%8F%E5%AE%85%E5%96%AE%E4%BD%8D%E6%B7%AA%E5%9C%B0%E4%B8%8B%E7%AB%B9%E9%A4%A8-%E8%AD%A6%E6%AA%A23%E5%BC%B5%E9%9B%BB%E5%8B%95%E9%BA%BB%E9%9B%80%E6%9E%B6-16%E4%BA%BA%E8%A2%AB%E6%8D%95"
+      },
+      {
+       "name": "東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261230/bkn-20261230233643025-1230_00822_001.html"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "特朗普稱與普京通話談俄烏戰爭　強烈感覺對方有意結束戰爭　雙方新年前互換戰俘",
+     "summary": "美國總統特朗普表示剛與俄羅斯總統普京就俄烏戰爭通話，強烈感受到普京有意結束戰爭；俄烏其間展開新一輪交換戰俘，據報新年前將互換合共約1400名戰俘。",
+     "time_hkt": "2026-12-30T22:17:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427513/%E7%89%B9%E6%9C%97%E6%99%AE%E8%88%87%E6%99%AE%E4%BA%AC%E9%80%9A%E8%A9%B1%E8%AB%87%E4%BF%84%E7%83%8F%E6%8F%9B%E4%BF%98-%E7%A8%B1%E5%BC%B7%E7%83%88%E6%84%9F%E5%8F%97%E5%88%B0%E4%BF%84%E6%96%B9%E6%9C%89%E6%84%8F%E7%B5%90%E6%9D%9F%E6%88%B0%E7%88%AD"
+      },
+      {
+       "name": "Now新聞",
+       "url": "https://news.now.com/home/international/player?newsId=675094&home=1"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "內地發布外賣平台補貼行為規範　不得長期大額補貼限制競爭",
+     "summary": "國家市場監督管理總局發布外賣平台補貼行為規範十條，要求平台不得通過長期、大額補貼排除或限制市場競爭，亦不得強制經營者參加補貼活動，或要求經營者及外賣騎手承擔補貼成本。",
+     "time_hkt": "2026-12-30T20:31:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883440-20261230.htm"
+      },
+      {
+       "name": "東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261230/bkn-20261230224123709-1230_00842_001.html"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "美股初段變動不大　道指偏軟　納指靠穩",
+     "summary": "美股初段變動不大，道瓊斯指數較早時報50388點、跌67點，納斯達克指數報24968點、升32點，標準普爾500指數報7393點、跌不足1點，市場觀望聯儲局會議紀錄。",
+     "time_hkt": "2026-12-30T23:00:32+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm"
+      },
+      {
+       "name": "東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261230/bkn-20261230224423999-1230_00842_001.html"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "恒指夜期偏軟　晚上約10時28分報22739點　跌28點",
+     "summary": "夜市期貨偏軟，截至晚上約10時28分，1月恒指期貨夜市報22739點，跌28點或0.12%，高水15點，暫錄得成交3031張。",
+     "time_hkt": "2026-12-30T22:33:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://finance.now.com/news/post.php?id=998972"
+      },
+      {
+       "name": "香港經濟日報",
+       "url": "https://inews.hket.com/article/4248199/"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
