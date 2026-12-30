@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-31",
+ "hour": "04",
+ "updatedAt": "2026-12-31T04:12:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "飛鵝山工傷｜吳傑莊與被捕者王丁本任同公司董事　據悉曾組飯局",
+     "summary": "《香港01》追查發現，立法會議員吳傑莊與飛鵝山芙蓉泌村致命工傷案中被捕的「芙蓉泌村集團」董事王丁本，曾擔任同一公司董事，並據悉曾共同舉辦飯局。",
+     "time_hkt": "2026-12-31T03:20:38+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/01偵查/60427531/飛鵝山工傷-吳傑莊與被捕者王丁本任同公司董事-據悉曾組飯局"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "金正恩：2027年要更重視發展與中國關係",
+     "summary": "朝中社報道，金正恩表示2027年要更重視發展與中國的關係，並把朝中關係加強為戰略關係列為朝鮮對外政策的首項戰略任務。",
+     "time_hkt": "2026-12-31T01:11:05+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883447-20261231.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60427541/金正恩-2027年要更加重視發展朝中關係"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231011352506-1231_00822_001.html"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "巴西前總統博爾索納羅要求減刑　最高法院駁回",
+     "summary": "巴西最高法院大法官德莫賴斯駁回前總統博爾索納羅的減刑請求，指他在政變案中扮演主導角色，不符合相關減刑條件。",
+     "time_hkt": "2026-12-31T03:49:16+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60427544/巴西前總統博爾索納羅要求減刑-最高法院駁回"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "美股走勢｜道指跌逾500點　失守5萬關",
+     "summary": "聯儲局公布12月議息紀錄後，美股跌幅擴大，道指一度跌516點並失守5萬點；截至本港時間凌晨3時04分，道指報49965點，跌490點或0.97%。",
+     "time_hkt": "2026-12-31T03:18:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4604287"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "聯儲局議息紀錄：所有與會者支持加息　幾乎所有人認為宜續加息",
+     "summary": "聯儲局公布12月8日至9日議息會議紀錄，指所有與會者支持當月加息0.25厘，幾乎所有人都認為繼續加息可能是適當行動。",
+     "time_hkt": "2026-12-31T03:11:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4604286"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "歐股收市升0.16%　德股全年收官漲8.6%",
+     "summary": "歐洲股市收市上升，泛歐Stoxx 600指數升0.16%報663點，連續第9個交易日走高；德國DAX指數升0.35%，2026年累計升8.6%。",
+     "time_hkt": "2026-12-31T01:58:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4604283"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "恒指夜期收報22599點　低水125點",
+     "summary": "恒指夜市期指收報22599點，跌168點，較昨日恒指收市22723點低水125點，成交8431張。",
+     "time_hkt": "2026-12-31T03:40:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/hongkong/article/4604289"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "SpaceX工程師據報蒸餾Anthropic AI模型訓練Grok　馬斯克稱影響微不足道",
+     "summary": "報道指SpaceX工程師曾秘密使用Anthropic的人工智能模型訓練Grok，其後SpaceX及特斯拉員工失去相關使用權限；馬斯克則稱來自Anthropic的資料在Grok訓練規模中微不足道。",
+     "time_hkt": "2026-12-31T00:53:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4604280"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60427539/美媒-spacex蒸餾anthropic模型訓練grok-馬斯克-影響微不足道"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "Anthropic據報遭遇網絡攻擊　黑客未得逞",
+     "summary": "路透引述消息稱，Anthropic偵測到並阻止了針對其系統的入侵企圖，攻擊手法與谷歌此前披露的事件類似，目前沒有跡象顯示有資料被竊取。",
+     "time_hkt": "2026-12-31T02:50:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4604285"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
