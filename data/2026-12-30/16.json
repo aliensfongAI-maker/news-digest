@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-30",
+ "hour": "16",
+ "updatedAt": "2026-12-30T16:00:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "九龍塘站現可疑行李　爆炸品處理課檢查後確認內有兩個外置充電器　部分出入口一度關閉",
+     "summary": "港鐵九龍塘站大堂發現可疑行李，A1、A2及E出入口一度關閉，警方爆炸品處理課出動拆彈車檢查，其後確認物品沒有可疑、內有兩個外置充電器，相關出入口已重開。",
+     "time_hkt": "2026-12-30T12:07:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883387-20261230.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427305/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-%E6%8B%86%E5%BD%88%E8%BB%8A%E6%8B%86%E9%96%8B%E6%AA%A2%E6%9F%A5-%E6%8F%AD%E5%85%A7%E8%97%8F%E5%85%A9%E5%80%8B%E5%85%85%E9%9B%BB%E5%AF%B6"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3653325/%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E9%A9%9A%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-EOD%E6%8B%86%E5%BD%88%E6%8F%AD%E5%85%A7%E8%97%8F2%E5%85%85%E9%9B%BB%E5%AF%B6-%E9%83%A8%E5%88%86%E5%87%BA%E5%85%A5%E5%8F%A3%E4%B8%80%E5%BA%A6%E9%97%9C%E9%96%89"
+      },
+      {
+       "name": "香港經濟日報",
+       "url": "https://news.hket.com/article/4248346/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%EF%B8%B1%E7%99%BC%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E%E3%80%80%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99A1%E3%80%81A2%E5%8F%8AE%E5%87%BA%E5%85%A5%E5%8F%A3%E4%B8%80%E5%BA%A6%E9%97%9C%E9%96%89"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "社區藥物名冊即日起推出　涵蓋151項藥物　家庭醫生稱可更精準處方",
+     "summary": "社區藥物名冊今日起推出，涵蓋151項藥物，較原有的基本藥物名單多38項；第一層非專利藥物每項每星期2元，有家庭醫生認為名冊讓醫生有更多選擇，可更精準為病人處方藥物。",
+     "time_hkt": "2026-12-30T12:36:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883389-20261230.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "香港海關於機場檢獲約370萬元懷疑可卡因　20歲男子被捕",
+     "summary": "香港海關昨日在香港國際機場偵破一宗行李藏毒案，一名20歲本地男子從馬來西亞吉隆坡飛抵本港，手提行李內被發現約5.4公斤懷疑可卡因，估計市值約370萬元，他已被拘捕。",
+     "time_hkt": "2026-12-30T15:13:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000399.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427375/20%E6%AD%B2%E7%94%B7%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E9%A3%9B%E5%9B%9E%E6%B8%AF-%E6%B5%B7%E9%97%9C%E6%8F%AD%E6%89%8B%E6%8F%90%E8%A1%8C%E8%97%8F-370%E8%90%AC%E5%8F%AF%E5%8D%A1%E5%9B%A0%E6%8B%89%E4%BA%BA"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "安理會商美軍事打擊古巴　外交部促美正視國際強烈呼聲避免局勢升級",
+     "summary": "外交部發言人毛寧回應聯合國安理會就美國軍事打擊古巴召開緊急會議，敦促美方正視國際社會的強烈呼聲，避免緊張局勢進一步升級，並回到對話協商的正確軌道。",
+     "time_hkt": "2026-12-30T15:47:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883395-20261230.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "韓國總統府稱將推動重啟朝美對話　並全力緩解韓朝緊張局勢",
+     "summary": "韓國總統府回應朝鮮領導人金正恩的施政演說，表示韓方將在韓美合作的基礎上推動重啟朝美對話，並在半島不生戰和無核化的目標下全力緩解韓朝緊張局勢。",
+     "time_hkt": "2026-12-30T13:47:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883386-20261230.htm"
+      },
+      {
+       "name": "韓聯社",
+       "url": "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/view/ACK20261230002900881"
+      },
+      {
+       "name": "聯合早報",
+       "url": "https://www.zaobao.com.sg/news/world/story20261230-10224377"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "解放軍南部戰區及海警在黃岩島領海及周邊戰備警巡及執法巡查",
+     "summary": "解放軍南部戰區今日在黃岩島領海領空及周邊海空域展開戰備警巡，中國海警同日在相關海域展開執法巡查，稱要維護國家主權安全和海洋權益。",
+     "time_hkt": "2026-12-30T15:43:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883394-20261230.htm"
+      },
+      {
+       "name": "聯合早報",
+       "url": "https://www.zaobao.com.sg/news/china/story20261230-10223859"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "日股今年最後交易日升0.5%　日經收報61060點　全年累升逾21%",
+     "summary": "日股在今年最後一個交易日上升，日經平均指數收報61060點，升304點，升幅0.5%，今年累計上升逾21%，連續4年上升。",
+     "time_hkt": "2026-12-30T14:56:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883390-20261230.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "滬深股市收市變動不大　上證升0.59%",
+     "summary": "滬深股市收市個別發展但升跌幅度不大，上證綜合指數收報3583點，升21點，升幅0.59%；深證成份指數升0.06%，創業板指數跌0.19%。",
+     "time_hkt": "2026-12-30T15:09:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "韓股今年最後交易日低收逾1%　全年累升近23%",
+     "summary": "韓國股市在今年最後一個交易日下跌，首爾綜合指數收市報5177點，跌60點，跌幅1.16%，全年仍上升近23%。",
+     "time_hkt": "2026-12-30T14:57:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "台股高收約0.8%　加權指數收報39075點",
+     "summary": "台灣股市連升兩日，加權指數收市報39075點，升301點，升幅0.78%。",
+     "time_hkt": "2026-12-30T13:44:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883385-20261230.htm"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "恒指半日升212點　汽車及電池股向好",
+     "summary": "港股延續上日升勢，恒生指數半日收市報22709點，升212點，升幅近1%；內地支持新能源車以舊換新，比亞迪升逾4%，人工智能大模型股MINIMAX則跌近15%。",
+     "time_hkt": "2026-12-30T12:20:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883377-20261230.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17492267-%e5%8d%8a%e6%97%a5%e6%94%b6%e5%b8%82%ef%b8%b1%e4%bd%8e%e9%96%8b%e9%ab%98%e8%b5%b0-%e6%81%92%e6%8c%87%e5%8d%8a%e6%97%a5%e5%8d%87212%e9%bb%9e%e5%a0%b122709%e9%bb%9e-%e8%bb%8a%e8%82%a1%e8%b7%91%e5%87%ba"
+      },
+      {
+       "name": "am730",
+       "url": "https://www.am730.com.hk/article/1071726"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "《環看天下》：OpenAI總裁疑建末日堡壘　AI安全惹關注",
+     "summary": "據報OpenAI行政總裁奧特曼斥資改建旗下莊園，安裝獨立供電系統並興建疑似防輻射地下避難設施，引發外界揣測是否為「AI末日」作準備；OpenAI表示有關消息純屬揣測，工程是因應保安需要。",
+     "time_hkt": "2026-12-30T13:15:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883382-20261230.htm"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
