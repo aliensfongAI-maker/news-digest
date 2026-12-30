@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-31",
+ "hour": "08",
+ "updatedAt": "2026-12-31T07:55:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "將軍澳住宅單位闢毒窟　警檢約476萬元毒品　32歲男子被捕",
+     "summary": "荃灣警區人員昨日下午在將軍澳一住宅單位檢獲約10.13公斤冰毒、76克懷疑霹靂可卡因及包裝工具，毒品總值約476萬元，一名32歲本地男子涉嫌販運危險藥物被捕。",
+     "time_hkt": "2026-12-31T05:10:21+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231051021139-1231_00822_001.html"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/突發/60427547/將軍澳住宅變販毒中心-警檢-476萬毒品-32歲男被捕"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3653595/將軍澳住宅單位淪毒品中心-警檢476萬元毒品-32歲男被捕"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "特朗普簽署《箭豬法案》　加速對台軍售流程",
+     "summary": "白宮表示特朗普已簽署加速對台軍售的《箭豬法案》，台灣相關軍售將享有「北約+」待遇，國會認證程序縮至15天。",
+     "time_hkt": "2026-12-31T07:17:22+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261231/bkn-20261231071722833-1231_00992_001.html"
+      },
+      {
+       "name": "中央社",
+       "url": "https://www.cna.com.tw/news/aipl/202612310016.aspx"
+      },
+      {
+       "name": "TVBS",
+       "url": "https://news.tvbs.com.tw/world/4073126"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "美國再延長古巴部分空域飛行限制　至東岸時間1月1日下午",
+     "summary": "美國聯邦航空局延長古巴東部部分空域飛行限制，至美國東岸時間2027年1月1日下午，受限制區域包括聖地亞哥市和關塔那摩灣等地上空。",
+     "time_hkt": "2026-12-31T05:07:44+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883457-20261231.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261231/bkn-20261231051322046-1231_00992_001.html"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "特朗普與國安團隊開會　評估是否恢復軍事打擊伊朗",
+     "summary": "美國傳媒引述消息指，特朗普在海湖莊園與國安團隊開會，正評估是否在數日內恢復對伊朗的軍事打擊，但目前未有決定。",
+     "time_hkt": "2026-12-31T06:03:41+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261231/bkn-20261231060341801-1231_00992_001.html"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "據報法國正研究在烏克蘭領空攔截俄羅斯導彈",
+     "summary": "法國《費加羅報》報道，法國正研究在烏克蘭領空攔截俄羅斯導彈的可行性，希望提高北約東翼防空能力，同時避免衝突升級。",
+     "time_hkt": "2026-12-31T04:46:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883453-20261231.htm"
+      }
+     ],
+     "rank": 4
+    },
+    {
+     "headline": "白宮正式去信國會　通知有關對古巴軍事行動",
+     "summary": "白宮正式去信國會，通知特朗普下令對古巴採取軍事行動，信中指美軍以精準打擊摧毀古巴發展和儲存武器的設施，包括哈瓦那海軍造船廠。",
+     "time_hkt": "2026-12-31T07:00:24+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261231/bkn-20261231070024231-1231_00992_001.html"
+      }
+     ],
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "道指低收493點　聯儲局會議紀錄釋放鷹派立場",
+     "summary": "美股三大指數連跌三日，道指收市報49962點，跌493點或近1%，納指及標普500指數均跌約0.8%，聯儲局議息紀錄發放鷹派信號。",
+     "time_hkt": "2026-12-31T05:55:51+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883460-20261231.htm"
+      },
+      {
+       "name": "經濟通",
+       "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=us&newsid=422364"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "國際油價低收近3%或以上",
+     "summary": "國際油價收市下跌近3%或以上，倫敦布蘭特期油報每桶87.03美元，跌2.6%；紐約期油報每桶76.36美元，跌近3.3%，美國原油庫存升幅高於預期。",
+     "time_hkt": "2026-12-31T06:20:54+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883462-20261231.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "金價在5周低位附近　因美元上升",
+     "summary": "金價下跌並在5星期低位附近，受美元上升拖累；現貨金較早時報每盎司3521.59美元，跌近0.6%，紐約2月期金收市報3533.6美元，跌近0.9%。",
+     "time_hkt": "2026-12-31T06:50:37+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883466-20261231.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "港股ADR普遍較本港收市下跌",
+     "summary": "港股美國預託證券普遍較本港收市下跌，友邦和滙控的ADR較本港收市跌近1%或以上，科技股ATMXJ的ADR則跌逾1%至2%。",
+     "time_hkt": "2026-12-31T06:53:53+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883467-20261231.htm"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "法國國民議會網站遭入侵　總理指AI網攻浪潮前所未見",
+     "summary": "黑客入侵導致法國國民議會網站癱瘓，法國總理勒科爾尼警告，法國正面臨前所未見、由人工智能驅動的網絡攻擊浪潮。",
+     "time_hkt": "2026-12-31T05:07:29+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261231/bkn-20261231050729247-1231_00992_001.html"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "HKTVmall客戶記錄疑遭兜售　賣家稱有地址及訂單資料",
+     "summary": "網上帖文聲稱兜售逾200萬筆HKTVmall客戶記錄，包括姓名、地址及訂單資料，資料真偽未經獨立核實，HKTVmall亦未公開確認外洩。",
+     "time_hkt": "2026-12-31T06:34:46+08:00",
+     "sources": [
+      {
+       "name": "unwire",
+       "url": "https://unwire.hk/2026/12/31/hktvmall-customer-records-alleged-sale/tech-secure/"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
