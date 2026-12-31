@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-31",
+ "hour": "20",
+ "updatedAt": "2026-12-31T19:55:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "政府委任樓宇維修支援及服務局董事局成員　盧偉國出任主席",
+     "summary": "發展局公布，經行政長官批准，委任盧偉國為樓宇維修支援及服務局董事局主席，並委任六名官方及九名非官方成員，任期三年，明日起生效；該局負責為進行大維修的業主代辦招標評標，以減低圍標風險。",
+     "time_hkt": "2026-12-31T16:30:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100476.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883539-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4604970"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/港聞/article/20261231/s00001/1798706747575/政府公布樓宇維修支援及服務局董事局名單-​盧偉國任主席-非官方董事包括謝偉銓-林筱魯-鄧家彪等"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/政情/60427841/棄選-7字頭-議員再有公職-盧偉國掌樓宇維修局-謝偉銓做董事"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "維港午夜上演歷來最大規模跨年煙花　尖沙咀海旁現人潮　港鐵尖沙咀站及尖東站多個出口暫關",
+     "summary": "除夕午夜維港將上演香港歷來規模最大的跨年煙花音樂匯演，大批市民及旅客提前到尖沙咀海旁等候；港鐵表示，為配合警方人潮管制，尖沙咀站及尖東站多個出入口暫時關閉，安排會按現場客流調整。",
+     "time_hkt": "2026-12-31T18:49:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883555-20261231.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883562-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605181"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/港聞/article/20261231/s00001/1798714740227/尖沙嘴海旁大批市民遊客等候煙花匯演-有市民凌晨3時到場「霸位」"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "破邊洲段明日後日預約全日額滿　漁護署封閉附近非正式山徑",
+     "summary": "節慶安排跨部門工作小組公布，萬宜地質步道破邊洲段明日及後日預約已全日額滿，1月3日亦接近額滿；漁護署已封閉連接破邊洲段與萬宜水庫副壩的非正式山徑及周邊範圍，違者可被檢控。",
+     "time_hkt": "2026-12-31T18:12:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100514.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883553-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605210"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/港聞/article/20261231/s00001/1798713604343/破邊洲元旦及1月2日預約額滿-當局提醒遊人勿經封閉範圍進入"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "1951至77年出生香港居民明日起合資格參加大腸癌篩查計劃",
+     "summary": "衞生署衞生防護中心宣布，1951至1977年出生的香港居民明日起符合資格參加政府資助的大腸癌篩查計劃，參加者須先約見家庭醫生接受大便免疫化學測試，結果呈陽性會獲轉介大腸鏡檢查。",
+     "time_hkt": "2026-12-31T16:57:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100517.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883558-20261231.htm"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "印控克什米爾大規模雪崩　當局估計約60人遇難",
+     "summary": "印控克什米爾古雷茲地區凌晨發生大規模雪崩，村莊房屋被掩埋；首席部長奧馬爾·阿卜杜拉估計約60人死亡，印度傳媒則報道28人死亡、63人失蹤，救援工作仍在進行。",
+     "time_hkt": "2026-12-31T17:25:00+08:00",
+     "sources": [
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/國際/article/20261231/s00005/1798707124517/印控克什米爾雪崩-估計約60人遇難【短片】"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883563-20261231.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "習近平新年賀詞：祖國是港澳長期繁榮穩定堅實依託",
+     "summary": "國家主席習近平發表2027年新年賀詞，表示2026年「十五五」開局良好，祖國是港澳長期繁榮穩定的堅實依託，並希望更多台灣同胞參與兩岸和平發展和祖國統一大業；他提到2027年將召開中共二十一大。",
+     "time_hkt": "2026-12-31T19:17:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883559-20261231.htm"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/兩岸/article/20261231/s00004/1798716303821/國家主席習近平發表2027年新年賀詞（全文）"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時中國/60427850/習近平新年賀詞-祖國是港澳繁榮依託-希望台灣同胞參與統一大業"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "全國政協舉行新年茶話會　習近平向全國人民及港澳台同胞致新年祝福",
+     "summary": "全國政協今日舉行新年茶話會，習近平出席並發表講話，向全國各族人民、港澳台同胞、海外僑胞及各國朋友致以新年祝福，並指2027年將召開中共二十一大，要以實際行動迎接大會召開。",
+     "time_hkt": "2026-12-31T17:47:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883549-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605078"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "中方就日本政府日前通過新版安保三文件向日方提出嚴正交涉",
+     "summary": "國防部新聞發言人張曉剛表示，中方強烈不滿日本政府日前通過新版「安保三文件」，已向日方提出嚴正交涉，並批評日方加速推進再軍事化，釋放危險信號。",
+     "time_hkt": "2026-12-31T19:22:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883561-20261231.htm"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "美國明年起對進口精煉銅徵收15%關稅　一年後升至30%",
+     "summary": "美國總統特朗普宣布，自2027年1月1日起對精煉銅徵收15%進口關稅，並自2028年1月1日起將稅率升至30%，同時表示有必要與貿易夥伴談判調整銅製品進口。",
+     "time_hkt": "2026-12-31T18:00:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4605090"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "在岸人民幣兌美元今年升4.8%　創6年最大升幅",
+     "summary": "在岸人民幣收市報6.6688兌1美元，較上日跌62點子；據路透測算，人民幣今年累計升4.8%，創6年以來最大年度升幅，中國外匯交易中心同時調整CFETS人民幣匯率指數貨幣籃子權重，明日起生效。",
+     "time_hkt": "2026-12-31T18:17:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883551-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/china/article/4604985"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "碧桂園暫停償付境外債務　委財務及法律顧問制定解決方案",
+     "summary": "碧桂園公告，自2026年12月30日起不再支付境外融資債務項下已到期或將到期的本金、贖回款項及利息，並已委聘中金為財務顧問、年利達律師事務所為法律顧問，探索境外債務全面解決方案。",
+     "time_hkt": "2026-12-31T18:35:00+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261231/bkn-20261231185822668-1231_00842_001.html"
+      },
+      {
+       "name": "明報財經",
+       "url": "https://finance.mingpao.com/fin/instantf/20261231/1798713325237/碧桂園-暫停支付境外債務-委聘中金及年利達探索解決方案"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "政府本財年首8個月錄得盈餘82億元",
+     "summary": "政府公布，截至11月底，本財政年度首8個月錄得盈餘82億港元，期內開支及收入分別為5040億元及4224億元，財政儲備為6737億元。",
+     "time_hkt": "2026-12-31T16:30:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100319.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883544-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/hongkong/article/4604899"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/港聞/article/20261231/s00001/1798710936786/政府本財政年度首8個月錄82億港元盈餘"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "本港11月外匯基金總資產增384億元",
+     "summary": "金管局公布，截至11月底外匯基金總資產為43,677億港元，按月增加384億元。",
+     "time_hkt": "2026-12-31T16:30:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100478.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/hongkong/article/4605067"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261231/bkn-20261231163829620-1231_00842_001.html"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "本港二手樓價按周跌近0.2%　今年以來累計升9.5%",
+     "summary": "中原城市領先指數最新報157.81，按周跌0.16%，結束兩星期升勢；今年以來CCL累計升9.51%，中原地產預期短期樓價繼續緩緩向下調整。",
+     "time_hkt": "2026-12-31T17:31:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883548-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/property/article/4604832"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261231/bkn-20261231161601237-1231_00842_001.html"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "離岸人民幣隔夜拆息創近兩年新高　分析料明年視乎內地資金流向",
+     "summary": "離岸人民幣隔夜拆息升至約3.863厘，急升236點子，創近兩年新高；港元隔夜拆息在年結日亦升至逾5.33厘，創兩年新高，分析認為年結過後資金緊張情況相信會回落。",
+     "time_hkt": "2026-12-31T18:21:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883552-20261231.htm"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "香港加密稅務新規元旦生效　交易所須每年申報客戶交易",
+     "summary": "香港自2027年1月1日起實施經合組織加密資產申報框架，符合規定的加密貨幣交易所、經紀商及其他服務提供者須收集客戶身分及交易資料，並每年向稅務局申報，跨境資料交換則計劃於2028年啟動。",
+     "time_hkt": "2026-12-31T18:05:00+08:00",
+     "sources": [
+      {
+       "name": "區塊客",
+       "url": "https://blockcast.it/2026/12/31/hong-kong-crypto-tax-reporting-carf-2027/"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
