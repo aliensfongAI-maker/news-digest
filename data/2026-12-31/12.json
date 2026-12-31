@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-31",
+ "hour": "12",
+ "updatedAt": "2026-12-31T11:55:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "粉嶺軍地北村倉庫起火　一度傳爆炸聲　約20人疏散",
+     "summary": "今日上午約11時，粉嶺軍地北村一個倉庫起火並冒出大量濃煙，其間多次傳出爆炸聲，消防開喉灌救，約20人自行疏散，暫未接獲受傷報告，起火原因有待調查。",
+     "time_hkt": "2026-12-31T11:04:08+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231110408856-1231_00822_001.html"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/港聞/article/20261231/s00001/1798687381716/粉嶺軍地一倉庫起火-曾傳爆炸聲-20人疏散"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3653653/粉嶺軍地北村貨倉大火-濃煙席捲半空"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883499-20261231.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/突發/60427623/有片-粉嶺軍地北村倉庫起火一度傳爆炸聲-黑色濃煙席捲半空"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "飛鵝山塌山泥命案　5名內地男子涉違反逗留條件提堂　還押至明年2月12日",
+     "summary": "飛鵝山芙蓉泌村斜坡倒塌致死案中，5名持雙程證的內地男子各被控一項違反逗留條件罪，今日在觀塘裁判法院提堂，暫毋須答辯，案件押後至明年2月12日再訊，5人須還押候訊。",
+     "time_hkt": "2026-12-31T11:31:18+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231113118582-1231_00822_001.html"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883498-20261231.htm"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3653509/飛鵝山黑工活埋死5內地黑工被控違逗留條件1231提堂-公司男董事仍被扣查"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "小西灣海濱花園女子墮海　送院搶救後不治",
+     "summary": "今晨約7時，小西灣海濱花園岸邊遺下背包及鞋等物品，救援人員其後在海中救起一名昏迷女子，她送往東區醫院搶救後不治；警方證實死者為52歲姓莊女子，死因有待驗屍。",
+     "time_hkt": "2026-12-31T08:35:26+08:00",
+     "sources": [
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3653606/小西灣海濱花園女子遺個人物墮海-送院不治"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231074311566-1231_00822_001.html"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/港聞/article/20261231/s00001/1798678546596/女子小西灣墮海-昏迷送院"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "古特雷斯卸任聯合國秘書長在即　告別紐約總部並感謝人員及外交官奉獻",
+     "summary": "即將卸任的聯合國秘書長古特雷斯在紐約總部發表簡短講話，感謝工作人員及外交官在困難時期的奉獻，其後啟程返回葡萄牙，並將於里斯本履行最後一日職務。",
+     "time_hkt": "2026-12-31T08:18:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883474-20261231.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "中俄兩國元首互致新年賀電　習近平稱雙邊貿易額再創歷史新高",
+     "summary": "國家主席習近平與俄羅斯總統普京互致新年賀電，習近平表示中俄雙邊貿易額在2026年再創歷史新高，並願在2027年與普京繼續密切交往。",
+     "time_hkt": "2026-12-31T10:14:08+08:00",
+     "sources": [
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/兩岸/article/20261231/s00004/1798683076983/中俄兩國元首互致新年賀電-習近平-2027年願同普京續密切交往"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883490-20261231.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "日本新潟市3車相撞　中國人家庭3死1傷　死者包括4歲女童",
+     "summary": "日本新潟市周三晚在結冰路面發生3車相撞，一輛車上4名中國籍乘客中，一名73歲男子、一名67歲女子及一名4歲女童身亡，另一名38歲男子骨折重傷。",
+     "time_hkt": "2026-12-31T10:00:41+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231100041074-1231_00822_001.html"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60427587/日本新潟縣3車相撞-3名中國籍乘客身亡-年紀最小僅4歲"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/兩岸/article/20261231/s00004/1798684137909/日本新潟3車相撞-3名中國籍乘客亡包括4歲女童"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "古巴否認與美國談判　國家主席稱特朗普指控荒謬",
+     "summary": "古巴否認目前與美國進行談判，國家主席批評特朗普的指控荒謬，並表示不會向美國投降屈膝。",
+     "time_hkt": "2026-12-31T11:24:30+08:00",
+     "sources": [
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/國際/article/20261231/s00005/1798685367292/古巴否認與美國談判-國家主席-特朗普指控荒謬-不會向美投降屈膝"
+      }
+     ],
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "內地12月官方製造業PMI升至49.5　連續三個月處於收縮區間",
+     "summary": "國家統計局公布內地12月製造業PMI為49.5，按月升0.1個百分點並符合預期，但仍低於50；大型企業PMI升至50.8，非製造業商務活動指數升至50。",
+     "time_hkt": "2026-12-31T09:32:16+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261231/bkn-20261231093216802-1231_00842_001.html"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883486-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/china/article/4604409"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/macroeconomics/3653637/內地12月製造業PMI升至495符預期-大型企業重返擴張區間"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "比特幣重上5萬美元　開發者更新量子升級方案",
+     "summary": "比特幣重返5萬美元以上，報道指最新報約50,728美元、升5.35%，市場關注核心開發者更新Waystone量子升級方案，預期有助各方達致初步共識。",
+     "time_hkt": "2026-12-31T09:35:26+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261231/bkn-20261231093526643-1231_00842_001.html"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "人行開展9935億元人民幣隔夜逆回購　創一個月最大規模",
+     "summary": "人民銀行公開市場開展9935億元人民幣隔夜逆回購，利率維持1.25厘，為12月1日以來最大單日規模，對沖到期量後單日淨投放7820億元。",
+     "time_hkt": "2026-12-31T09:52:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883484-20261231.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "港股除夕半日市低開　恒指競價時段跌150點報22573點",
+     "summary": "港股在今年最後一個交易日只有半日市，恒生指數競價時段低開150點或0.66%，報22573點，科技指數跌31點或0.91%，報3493點。",
+     "time_hkt": "2026-12-31T09:27:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883482-20261231.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/stock/article/4604398"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261231/bkn-20261231092010343-1231_00842_001.html"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/stock-market/3653620/美加息預期升溫-除夕半日市-恒指低開150點-智譜逆市升逾3-港股開市"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "科技",
+   "items": [
+    {
+     "headline": "蘋果據報同意三星明年移動DRAM加價三成　SK海力士亦計劃加價",
+     "summary": "市場報道指蘋果同意三星電子明年將手機用DRAM供貨價上調約30%，SK海力士亦計劃加價，記憶體成本上升或影響新機定價。",
+     "time_hkt": "2026-12-31T11:22:34+08:00",
+     "sources": [
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/realtime-finance/3653654/蘋果傳同意三星DRAM加價30-SK海力士也計劃加價"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "國際航空運輸協會元旦起收緊外置充電器攜帶安排　每人限帶兩個",
+     "summary": "國際航空運輸協會由2027年1月1日起規定乘客及機組人員不得攜帶超過100Wh的外置充電器上機，每人限帶兩個，飛行途中亦不得為外置充電器充電。",
+     "time_hkt": "2026-12-31T11:37:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883500-20261231.htm"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
