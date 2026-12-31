@@ -1,0 +1,121 @@
+{
+ "date": "2027-01-01",
+ "hour": "04",
+ "updatedAt": "2027-01-01T03:52:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "觀塘碼頭對開觀光船引擎過熱起火　船上14人全部獲救",
+     "summary": "除夕夜晚上11時許，一艘觀光船在觀塘碼頭對開海面懷疑引擎過熱起火，水警救出船上全部14人，包括3名船員及11名乘客，當時船上準備舉行跨年倒數活動，其中一人報稱不適。",
+     "time_hkt": "2027-01-01T00:02:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883596-20270101.htm"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883606-20270101.htm"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3653900/"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60427923/%E9%99%A4%E5%A4%95%E5%A4%9C%E8%A7%80%E5%A1%98%E8%A7%80%E5%85%89%E8%88%B9%E8%B5%B7%E7%81%AB-%E4%B9%98%E5%AE%A2%E9%81%8E%E8%88%B9%E9%A0%86%E4%BE%BF%E6%AC%A3%E8%B3%9E%E7%85%99%E8%8A%B1-%E6%86%B6%E8%BF%B0-%E7%9D%87%E5%9F%8B%E6%9E%B6%E8%88%B9%E7%87%92"
+      },
+      {
+       "name": "東方日報",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101001322155-0101_00822_001.html"
+      },
+      {
+       "name": "無綫新聞",
+       "url": "https://news.tvb.com/tc/1214835"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605498"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "伊朗外長稱已做好應對戰爭準備　警告敵人不要發出威脅",
+     "summary": "伊朗外長阿拉格齊在米納卜市一所小學前發表新年講話，表示伊朗已做好應對戰爭的準備，警告敵人不要發出威脅，並稱任何新的攻擊都會威脅整個中東地區。",
+     "time_hkt": "2027-01-01T00:14:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883597-20270101.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605501"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427924/%E7%BE%8E%E5%AA%92%E7%A8%B1%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E9%87%8D%E5%95%9F%E5%B0%8D%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%89%93%E6%93%8A-%E5%BE%B7%E9%BB%91%E8%98%AD-%E5%B7%B2%E5%81%9A%E5%A5%BD%E6%87%89%E6%88%B0%E6%BA%96%E5%82%99"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "特朗普稱尚未決定是否重啟對伊朗大規模軍事打擊",
+     "summary": "美國總統特朗普接受訪問時表示，尚未決定是否重啟對伊朗的大規模軍事打擊；美國官員透露他正考慮日內對伊朗發動新的軍事行動，但未作出決定。",
+     "time_hkt": "2027-01-01T02:51:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883617-20270101.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605505"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "美股跌幅擴大　道指瀉逾580點　紐約期油一度飆6.9%",
+     "summary": "市場憂慮美國可能再次對伊朗採取軍事行動，紐約期油一度飆升6.9%；截至本港時間凌晨零時53分，道指報49376點、跌585點，納指跌1.51%，標普500指數跌1.26%。",
+     "time_hkt": "2027-01-01T01:02:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4605499"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "歐股全年升逾11%　英股連續6年上漲",
+     "summary": "歐洲股市周四變動不大，泛歐Stoxx 600指數收市微跌0.05%，2026年全年累計升11.2%；英國富時100指數全年累計上漲10.4%，連續6年上漲。",
+     "time_hkt": "2027-01-01T02:14:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4605503"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
