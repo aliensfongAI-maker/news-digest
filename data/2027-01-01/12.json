@@ -1,0 +1,145 @@
+{
+ "date": "2027-01-01",
+ "hour": "12",
+ "updatedAt": "2027-01-01T12:06:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "去年訪港入境旅客逾5500萬人次　創疫情後新高",
+     "summary": "入境處表示，2026年總出入境人次超過3.6億，按年升逾9%，創新高；全年訪港旅客入境人次超過5500萬，創疫情後新高，並較2025年的4990萬人次增長約一成。",
+     "time_hkt": "2027-01-01T10:45:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883654-20270101.htm"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20270101/s00001/1798773151384/2026%e5%b9%b4%e8%a8%aa%e6%b8%af%e6%97%85%e5%ae%a2%e8%b6%85%e9%81%8e5500%e8%90%ac%e4%ba%ba%e6%ac%a1-%e5%89%b5%e7%96%ab%e5%be%8c%e6%96%b0%e9%ab%98-%e6%8e%a5%e8%bf%912019%e5%b9%b4%e6%b0%b4%e5%b9%b3"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/society/3653995/2026年出入境人次破36億創歷史新高-訪港旅客超5500萬再創疫後新高"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "港澳辦發表「港澳平」文章　稱香港回歸30年取得巨大發展成就",
+     "summary": "中央港澳辦、國務院港澳辦發表署名「港澳平」、題為「『三十而立』　更加堅定自信」的文章，表示香港回歸30年取得的巨大發展成就值得驕傲自豪，並呼籲香港以改革精神打破利益固化藩籬。",
+     "time_hkt": "2027-01-01T10:03:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60427959/2027%E5%85%83%E6%97%A6-%E6%B8%AF%E6%BE%B3%E5%B9%B3-%E9%A6%99%E6%B8%AF%E4%B8%89%E5%8D%81%E8%80%8C%E7%AB%8B%E6%9B%B4%E5%A0%85%E5%AE%9A%E8%87%AA%E4%BF%A1-%E4%BB%A5%E6%94%B9%E9%9D%A9%E7%A0%B4%E5%88%A9%E7%9B%8A%E8%97%A9%E7%B1%AC"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883655-20270101.htm"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "李家超：親自指示特區政府全力籌備回歸30周年　已籌劃逾千項慶祝活動",
+     "summary": "行政長官李家超接受《大公報》專訪時表示，2027年是香港回歸祖國30周年，他親自指示特區政府全力籌備慶祝活動，目前已籌劃逾千項多元化活動，數目史無前例，以增強市民對國家的認同與歸屬感。",
+     "time_hkt": "2027-01-01T09:20:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883644-20270101.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605518"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "歐盟正式停止從俄羅斯進口液化天然氣",
+     "summary": "歐盟自周四午夜起停止進口俄羅斯液化天然氣，以進一步擺脫對俄羅斯能源的依賴；俄羅斯天然氣仍可經管道輸往歐盟，直至2027年底。",
+     "time_hkt": "2027-01-01T08:45:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883658-20270101.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "金正恩向古巴國家主席致賀電　冀古巴維護國家自主權和安全",
+     "summary": "朝鮮國務委員會委員長金正恩向古巴國家主席迪亞斯—卡內爾致賀電，祝賀古巴革命68周年，並希望古巴面對敵對勢力的入侵威脅和施壓時，堅定維護國家自主權和安全。",
+     "time_hkt": "2027-01-01T09:46:00+08:00",
+     "sources": [
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20270101/s00005/1798773253277/%e9%87%91%e6%ad%a3%e6%81%a9%e8%87%b4%e9%9b%bb%e5%8f%a4%e5%b7%b4%e5%9c%8b%e5%ae%b6%e4%b8%bb%e5%b8%ad-%e6%94%af%e6%8c%81%e7%b6%ad%e8%ad%b7%e5%9c%8b%e5%ae%b6%e8%87%aa%e4%b8%bb%e6%ac%8a%e5%92%8c%e5%ae%89%e5%85%a8"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "廣州中級人民法院裁定恒大地產集團破產",
+     "summary": "廣州中級人民法院裁定宣告恒大地產集團有限公司破產；法院公告指，恒大地產不能清償到期債務，資產不足以清償全部債務，且無人提出重整或和解申請。",
+     "time_hkt": "2027-01-01T08:10:00+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101081052306-0101_00822_001.html"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20270101/s00004/1798763988598/%e5%bb%a3%e5%b7%9e%e6%b3%95%e9%99%a2%e8%a3%81%e6%81%92%e5%a4%a7%e5%9c%b0%e7%94%a2%e7%a0%b4%e7%94%a2"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/china/article/4605524"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/realtime-china/3653960/廣州法院除夕裁定-恆大地產破產"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883663-20270101.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "韓國去年出口創53年最大升幅　12月出口達1413億美元創新高",
+     "summary": "韓國2026年出口按年增長68.2%，達到約1.19萬億美元，創53年以來最大年度升幅；12月出口按年增長1.03倍至1413億美元，創單月新高，主要受人工智能投資推動晶片銷售。",
+     "time_hkt": "2027-01-01T11:49:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883662-20270101.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/international/article/4605526"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
