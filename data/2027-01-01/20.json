@@ -1,0 +1,135 @@
+{
+ "date": "2027-01-01",
+ "hour": "20",
+ "updatedAt": "2027-01-01T19:55:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "食環署巡視149個網購包裹阻街重點地點　發六張定額罰款通知書",
+     "summary": "食環署今日起展開打擊網購包裹阻街的「方圓行動」，截至下午1時巡視149個重點地點，大部分情況已有改善，並向問題持續的6個地點發出六張6000元定額罰款通知書。",
+     "time_hkt": "2027-01-01T17:54:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883704-20270101.htm"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605554"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "截至下午4時近74.6萬人次出入境　入境內地訪客近18萬人次",
+     "summary": "元旦長周末首日，截至下午4時本港累計約74萬6千人次出入境，當中出境佔41萬3千多人次、入境近33萬3千人次，入境內地訪客近18萬人次。",
+     "time_hkt": "2027-01-01T17:37:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883698-20270101.htm"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270101/bkn-20270101173737489-0101_00822_001.html"
+      },
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/current/article/4605552"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "伊朗否認向古巴提供無人機及進攻性武器",
+     "summary": "伊朗外交部發言人巴加埃表示，以色列向美國散布有關伊朗向古巴運送無人機的虛假信息，美方以此作為襲擊古巴的藉口，批評有關說法毫無國際法依據。",
+     "time_hkt": "2027-01-01T19:48:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883707-20270101.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "古巴革命領袖勞爾稱國家將團結一致克服一切障礙",
+     "summary": "古巴革命領袖勞爾發表致古巴人民的信，表示國家將團結一致克服一切障礙，並堅信古巴能夠迎來更美好的2027年。",
+     "time_hkt": "2027-01-01T16:22:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883690-20270101.htm"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "id": "finance-global",
+   "title": "財經（全球）",
+   "items": [
+    {
+     "headline": "比亞迪去年銷量逾460萬輛　海外年銷量首次突破180萬輛",
+     "summary": "比亞迪公布2026年銷售約460.58萬輛，按年增長0.07%，海外年銷量首次突破180萬輛、按年增長76.5%，12月銷售48.39萬輛、按年上升15.1%。",
+     "time_hkt": "2027-01-01T17:43:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www.hkej.com/instantnews/china/article/4605550"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/finance/20270101/bkn-20270101193429197-0101_00842_001.html"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "id": "finance-hk",
+   "title": "財經（香港）",
+   "items": [
+    {
+     "headline": "許正宇：將緊貼香港首個五年規劃　以金融力量支持北都和創科發展",
+     "summary": "財經事務及庫務局局長許正宇表示，會緊貼香港第一個五年規劃，並指黃金中央清算及結算系統將於今季正式運作，以金融力量支持北部都會區和創科發展。",
+     "time_hkt": "2027-01-01T17:40:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883697-20270101.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "美股實施23小時交易　券商指未見資金由港股大規模分流",
+     "summary": "美股實施23小時交易近1個月，盈立證券李建翰認為延長交易吸引部分新客在香港日間投資美股，但未見資金由港股大規模分流，並指散戶較多參與新增時段而流動性不足。",
+     "time_hkt": "2027-01-01T19:44:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883705-20270101.htm"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
