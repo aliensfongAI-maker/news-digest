@@ -1,0 +1,77 @@
+{
+ "date": "2027-01-02",
+ "hour": "04",
+ "updatedAt": "2027-01-02T03:55:00+08:00",
+ "sections": [
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "美情報機構稱古巴去年更積極研發無人機　並依靠中俄協助",
+     "summary": "美國情報機構去信國會，指古巴過去一年更積極研發無人機，以防範美國可能採取的軍事行動，並依靠中俄協助；古巴其後帶記者參觀被美軍空襲的設施，證實至少一幢被毀建築物是無人機製造設施，但稱有關無人機純用於防禦。",
+     "time_hkt": "2027-01-02T00:28:00+08:00",
+     "sources": [
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2667024"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883720-20270102.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60428152/美情報機構-古巴為防美國攻擊積極研發無人機-依賴中俄提供支援"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883719-20270102.htm"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "美國紐約市有貨車爆炸至少8傷",
+     "summary": "美國紐約曼哈頓一輛貨車於當地星期五中午發生爆炸，至少8人受傷，其中2人重傷，附近建築物窗戶被震碎，當局初步循意外方向調查。",
+     "time_hkt": "2027-01-02T02:47:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883724-20270102.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60428159/美國紐約曼哈頓貨車爆炸8傷-現場一片狼藉-周邊建築窗戶遭震碎"
+      },
+      {
+       "name": "星島日報",
+       "url": "https://www.singtaousa.com/2027/01/01/news/usa/box-truck-explodes-on-east-village-street-injuring-8-as-nearby-buildings-are-checked-for-stability/"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2667028"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "以軍空襲加沙增至最少20死　巴方要求以方遵守停火協議",
+     "summary": "以色列軍方在元旦日空襲加沙，死亡人數增至最少20人，是以色列總理艾森科特上月上台以來死亡人數最多的一日；巴勒斯坦副總統謝赫譴責以方持續襲擊，並要求以色列遵守停火協議。",
+     "time_hkt": "2027-01-02T02:40:00+08:00",
+     "sources": [
+      {
+       "name": "信報",
+       "url": "https://www2.hkej.com/instantnews/current/article/4605690/加沙元旦日遭以軍空襲+至少20人死"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883725-20270102.htm"
+      }
+     ],
+     "rank": 3
+    }
+   ]
+  }
+ ]
+}
