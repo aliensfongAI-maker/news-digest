@@ -1,0 +1,167 @@
+{
+ "date": "2027-01-03",
+ "hour": "00",
+ "updatedAt": "2027-01-02T23:55:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "foodpanda香港送遞員註冊系統遭未經授權存取　逾6.1萬人個人資料或外洩",
+     "summary": "私隱專員公署表示，外賣平台foodpanda香港的送遞員註冊系統遭未經授權存取，逾6.1萬名送遞員及申請人的個人資料或外洩，可能包括身份證號碼及銀行資料。",
+     "time_hkt": "2027-01-02T21:48:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883797-20270102.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60428330/foodpanda%E7%B3%BB%E7%B5%B1%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-18%E6%97%A5%E5%BE%8C%E5%A7%8B%E5%85%AC%E5%B8%83-%E6%B6%89%E9%80%BE6%E8%90%AC%E9%80%81%E9%81%9E%E5%93%A1%E8%B3%87%E6%96%99"
+      },
+      {
+       "name": "明報",
+       "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20270102/s00001/1798901857110/foodpanda%e9%80%81%e9%81%9e%e5%93%a1%e8%a8%bb%e5%86%8a%e7%b3%bb%e7%b5%b1%e9%81%ad%e5%85%a5%e4%be%b5-%e5%bd%b1%e9%9f%bf%e9%80%be6-1%e8%90%ac%e5%90%8d%e9%80%81%e9%81%9e%e5%93%a1%e5%8f%8a%e5%85%b6%e7%94%b3%e8%ab%8b%e4%ba%ba"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102220050609-0102_00822_001.html"
+      },
+      {
+       "name": "am730",
+       "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1072235/foodpanda%E9%80%BE6.1%E8%90%AC%E5%A4%96%E8%B3%A3%E5%93%A1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%89%E8%BA%AB%E4%BB%BD%E8%AD%89%E5%8F%8A%E9%8A%80%E8%A1%8C%E8%B3%87%E6%96%99"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "六合彩新年金多寶頭獎3注中　每注派逾4159萬元",
+     "summary": "六合彩新年金多寶攪珠結果為19、20、23、26、27、40，特別號碼37，頭獎3注中，每注派彩41,590,130港元。",
+     "time_hkt": "2027-01-02T21:33:00+08:00",
+     "sources": [
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102185235983-0102_00822_001.html"
+      },
+      {
+       "name": "am730",
+       "url": "https://www.am730.com.hk/%E8%B2%A1%E7%B6%93/1071219/1.28%E5%84%84%E5%85%83%E5%85%AD%E5%90%88%E5%BD%A9-%E6%96%B0%E5%B9%B4%E9%87%91%E5%A4%9A%E5%AF%B6%E6%94%AA%E7%8F%A0%E7%B5%90%E6%9E%9C%E5%87%BA%E7%88%90-%E9%A0%AD%E7%8D%8E3%E6%B3%A8%E4%B8%AD%E6%AF%8F%E6%B3%A8%E6%B4%BE%E9%80%BE4159%E8%90%AC"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17512692-%e5%85%ad%e5%90%88%e5%bd%a9%e6%96%b0%e5%b9%b4%e9%87%91%e5%a4%9a%e5%af%b6%e9%a0%ad%e5%a5%ac%e4%b8%89%e6%b3%a8%e4%b8%ad-%e6%af%8f%e6%b3%a8%e6%b4%be4159%e8%90%ac%e9%a4%98%e5%85%83"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "尖沙咀諾士佛臺酒吧廚房起火　消防救熄無人受傷",
+     "summary": "尖沙咀諾士佛臺一間酒吧廚房晚上起火，消防列作二級火警並將火救熄，事件中無人受傷。",
+     "time_hkt": "2027-01-02T20:27:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/local/2667123"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102210116767-0102_00822_001.html"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17512572-%E5%B0%96%E6%B2%99%E5%92%80%E8%AB%BE%E5%A3%AB%E4%BD%9B%E8%87%BA%E9%85%92%E5%90%A7%E5%BB%9A%E6%88%BF%E8%B5%B7%E7%81%AB-%E6%B6%88%E9%98%B2%E5%88%97%E4%BA%8C%E7%B4%9A%E7%81%AB10%E5%88%86%E9%90%98"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "天后八旬婦失12萬元燕窩　疑被前外傭偷走　警方列作盜竊案",
+     "summary": "天后一名83歲女子報稱3盒共值約12萬元的燕窩懷疑被前外傭盜去，警方列作盜竊案處理，暫時未有人被捕。",
+     "time_hkt": "2027-01-02T19:59:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883792-20270102.htm"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/local/2667126"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102195048279-0102_00822_001.html"
+      },
+      {
+       "name": "am730",
+       "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1072236/%E5%A4%A9%E5%90%8E%E5%85%AB%E6%97%AC%E5%A9%A6%E5%A4%B112%E8%90%AC%E5%85%83%E7%87%95%E7%AA%A9-%E8%AD%A6%E7%B7%9D44%E6%AD%B2%E5%89%8D%E5%8D%B0%E5%82%AD"
+      }
+     ],
+     "rank": 4
+    },
+    {
+     "headline": "將軍澳新都城中心商場中年婦跌倒　頭傷昏迷送院搶救",
+     "summary": "將軍澳新都城中心商場一名中年婦人離開升降機時跌倒，頭部受傷昏迷，送院搶救。",
+     "time_hkt": "2027-01-02T23:01:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60428336/%E5%B0%87%E8%BB%8D%E6%BE%B3%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4%E4%B8%AD%E5%B9%B4%E5%A9%A6%E5%80%92%E8%87%A5%E8%B2%A8%F0%A8%8B%A2%E5%B0%8D%E9%96%8B-%E9%A0%AD%E5%82%B7%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%90%B6%E6%95%91"
+      },
+      {
+       "name": "on.cc東網",
+       "url": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102225332642-0102_00822_001.html"
+      }
+     ],
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "特朗普：美軍將繼續打擊伊朗　直至達成所有軍事目標",
+     "summary": "美國總統特朗普在佛羅里達州海湖莊園舉行記者會，表示美軍將繼續打擊伊朗，直至達成所有軍事目標並摧毀伊朗的戰爭機器，並稱伊朗永遠不會擁有核武。",
+     "time_hkt": "2027-01-02T22:55:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883798-20270102.htm"
+      },
+      {
+       "name": "巴士的報",
+       "url": "https://www.bastillepost.com/hongkong/article/17512867-%e7%89%b9%e6%9c%97%e6%99%ae%ef%b9%95%e6%91%a7%e6%af%80%e6%88%b0%e7%88%ad%e6%a9%9f%e5%99%a8%e5%89%8d-%e7%89%b9%e6%9c%97%e6%99%ae%ef%b9%95%e6%91%a7%e6%af%80%e4%bc%8a%e6%9c%97"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "伊朗伊斯蘭革命衛隊總司令否認最高領袖遇襲喪生報道",
+     "summary": "伊朗伊斯蘭革命衛隊總司令瓦希迪否認最高領袖穆傑塔巴在美以襲擊中喪生的報道，以色列政府則表示目前無法確定其生死。",
+     "time_hkt": "2027-01-02T21:05:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883794-20270102.htm"
+      },
+      {
+       "name": "香港文匯報",
+       "url": "https://www.wenweipo.com/a/202701/02/AP6b38f0bee4b0ab208cde8dfd.html"
+      },
+      {
+       "name": "商業電台",
+       "url": "https://www.881903.com/news/international/2667112"
+      }
+     ],
+     "rank": 2
+    }
+   ]
+  }
+ ]
+}
