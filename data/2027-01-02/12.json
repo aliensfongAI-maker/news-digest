@@ -1,0 +1,151 @@
+{
+ "date": "2027-01-02",
+ "hour": "12",
+ "updatedAt": "2027-01-02T11:55:00+08:00",
+ "sections": [
+  {
+   "id": "local",
+   "title": "本地／香港",
+   "items": [
+    {
+     "headline": "青衣西草灣路單車男遭重型貨車撞倒輾過　送院不治",
+     "summary": "青衣西草灣路近一間貨場今日早上8時許發生致命車禍，一名騎單車男子遭重型貨車撞倒後被輾過，重傷昏迷送往仁濟醫院搶救後不治，警方正調查意外起因。",
+     "time_hkt": "2027-01-02T08:53:00+08:00",
+     "sources": [
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3654265/青衣西草灣路單車男捱貨車撞-昏迷送院亡"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/突發/60428183/青衣西草灣路單車漢遭重型貨車撞倒輾過-昏迷送院不治"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883741-20270102.htm"
+      },
+      {
+       "name": "無綫新聞",
+       "url": "https://news.tvb.com/tc/1214986-青衣西草灣道有重型貨車輾過騎單車男子送院後不治"
+      },
+      {
+       "name": "南華早報",
+       "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area"
+      }
+     ],
+     "rank": 1
+    },
+    {
+     "headline": "警方發現偽冒反詐騙協調中心網站　呼籲市民勿點擊或提供資料",
+     "summary": "警方今日表示發現一個偽冒警務處反詐騙協調中心的虛假網站，誘騙市民提供個人資料，強調官方網址為www.adcc.gov.hk，呼籲市民切勿點擊相關超連結或向該網站提供資料。",
+     "time_hkt": "2027-01-02T09:00:00+08:00",
+     "sources": [
+      {
+       "name": "香港政府新聞公報",
+       "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200069.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/社會新聞/60428186/詐騙-反詐騙協調中心也遭偽冒-警方呼籲提防-勿點擊相關超連結"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3654272/警方呼籲市民提防偽冒反詐騙協調中心網站-切勿點擊相關超連結"
+      },
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883747-20270102.htm"
+      },
+      {
+       "name": "南華早報",
+       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre"
+      }
+     ],
+     "rank": 2
+    },
+    {
+     "headline": "專營巴士票價調整明日生效　陳美寶鼓勵營辦商推出更多優惠",
+     "summary": "新一輪專營巴士票價調整明日生效，運輸及物流局局長陳美寶表示加價決定從不容易，會繼續推動巴士營辦商提供更多票價優惠，並提升候車設施和車隊。",
+     "time_hkt": "2027-01-02T10:50:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883751-20270102.htm"
+      },
+      {
+       "name": "香港文匯報",
+       "url": "https://www.wenweipo.com/a/202701/02/AP6b386c24e4b0ab208cde7e64.html"
+      }
+     ],
+     "rank": 3
+    },
+    {
+     "headline": "中環堅尼地道專線小巴撞壆翻側　無人受傷交通一度受阻",
+     "summary": "中環堅尼地道近波老道交界今日早上8時許，一輛28號專線小巴懷疑失控撞壆向右翻側，車上司機及一名乘客無人受傷，現場交通一度受阻，警方列作交通意外跟進。",
+     "time_hkt": "2027-01-02T09:19:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/突發/60428184/中環堅尼地道專線小巴撞壆翻側-來往行車線一度受阻"
+      },
+      {
+       "name": "星島頭條",
+       "url": "https://www.stheadline.com/breaking-news/3654297/中環堅尼地道專線小巴自炒撞壆翻側-交通一度擠塞"
+      }
+     ],
+     "rank": 4
+    },
+    {
+     "headline": "葵涌永基路挖掘工程期間爆炸　兩人受傷疑涉及煤氣喉",
+     "summary": "葵涌永基路55號嘉里貨運中心對開今日早上10時52分，工人進行挖掘工作時發生爆炸，兩人受傷，其中一名32歲男工面部及手部燒傷，初步調查疑涉及煤氣喉。",
+     "time_hkt": "2027-01-02T11:22:00+08:00",
+     "sources": [
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/突發/60428199/葵涌永基路挖掘工程期間發生爆炸-3人受傷-疑涉及煤氣喉"
+      }
+     ],
+     "rank": 5
+    },
+    {
+     "headline": "元旦長周末首日逾130萬人次出入境　羅湖口岸最繁忙",
+     "summary": "昨日元旦長周末首日，本港入境約63萬7千人次、出境約67萬3千人次，合計逾130萬人次，其中入境內地訪客近20萬7千人次，羅湖口岸最繁忙，有近25萬8千人次出入境。",
+     "time_hkt": "2027-01-02T10:47:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883749-20270102.htm"
+      },
+      {
+       "name": "香港文匯報",
+       "url": "https://www.wenweipo.com/a/202701/02/AP6b386aa4e4b0ab208cde7e4a.html"
+      }
+     ],
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "id": "international",
+   "title": "國際",
+   "items": [
+    {
+     "headline": "以色列聲稱伊朗最高領袖穆傑塔巴已身亡　目前無法確認　顧問賈利利據報喪生",
+     "summary": "美以空襲伊朗後，據報伊朗最高領袖穆傑塔巴位於馬什哈德的地堡遇襲，以色列聲稱穆傑塔巴已經身亡但目前無法確認；伊朗傳媒並報道伊斯蘭革命領袖高級顧問賈利利及其家人在襲擊中喪生。",
+     "time_hkt": "2027-01-02T11:18:00+08:00",
+     "sources": [
+      {
+       "name": "香港電台",
+       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883752-20270102.htm"
+      },
+      {
+       "name": "香港01",
+       "url": "https://www.hk01.com/即時國際/60428171/美軍以色列空襲伊朗-特朗普-穆傑塔巴-或有7成機會喪生"
+      }
+     ],
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
